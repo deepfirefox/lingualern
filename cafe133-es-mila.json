@@ -1,0 +1,518 @@
+{
+ "language": "es",
+ "speaker": "mila",
+ "clips": 128,
+ "duration": 345.283,
+ "bytes": 2417421,
+ "sha256": "6c3199683daae11fdbe0bf9220f39f240f92df8a0010d41dc530a5dcff773ef5",
+ "segments": {
+  "Buenas tardes, Mila.": [
+   0,
+   1.48
+  ],
+  "La lluvia es fuerte.": [
+   1.88,
+   3.68
+  ],
+  "Me alegro de estar aquí.": [
+   4.08,
+   6.36
+  ],
+  "Siéntate, por favor.": [
+   6.76,
+   8.32
+  ],
+  "Hola, Finn.": [
+   8.72,
+   9.88
+  ],
+  "La mesa junto a la ventana está libre.": [
+   10.28,
+   13.08
+  ],
+  "La luz es preciosa.": [
+   13.48,
+   15.64
+  ],
+  "¿Cómo fue tu día?": [
+   16.04,
+   17.92
+  ],
+  "Te he echado de menos.": [
+   18.32,
+   20.64
+  ],
+  "Pareces feliz.": [
+   21.04,
+   22.56
+  ],
+  "Toma asiento, por favor.": [
+   22.96,
+   24.8
+  ],
+  "¿Quieres agua?": [
+   25.2,
+   26.52
+  ],
+  "Quisiera un chocolate caliente.": [
+   26.92,
+   29.64
+  ],
+  "Con leche, por favor.": [
+   30.04,
+   32.04
+  ],
+  "Sin azúcar, por favor.": [
+   32.44,
+   34.48
+  ],
+  "Esto huele de maravilla.": [
+   34.88,
+   37.16
+  ],
+  "¿Hay pastel hoy?": [
+   37.56,
+   39.12
+  ],
+  "Tomaré un trozo de tarta de manzana.": [
+   39.52,
+   42.2
+  ],
+  "Y una taza de café, por favor.": [
+   42.6,
+   45.56
+  ],
+  "Todo junto, por favor.": [
+   45.96,
+   47.84
+  ],
+  "Tengo un poco de hambre.": [
+   276.04,
+   278.28
+  ],
+  "¿Hay una sopa caliente?": [
+   51.08,
+   53.4
+  ],
+  "La sopa de tomate suena bien.": [
+   53.8,
+   56.44
+  ],
+  "¿Puedo tener pan con eso?": [
+   56.84,
+   58.96
+  ],
+  "¿Qué música te gusta?": [
+   59.36,
+   61.36
+  ],
+  "Me gusta tocar la guitarra.": [
+   61.76,
+   63.96
+  ],
+  "¿También cantas?": [
+   64.36,
+   65.96
+  ],
+  "La música me hace feliz.": [
+   66.36,
+   68.52
+  ],
+  "¿Vives en esta ciudad?": [
+   68.92,
+   70.96
+  ],
+  "Vivo en un pueblo pequeño.": [
+   71.36,
+   74.08
+  ],
+  "¿Tienes hermanos?": [
+   74.48,
+   75.92
+  ],
+  "Mi hermana se llama Anna.": [
+   76.32,
+   78.6
+  ],
+  "¿A qué te dedicas?": [
+   79.0,
+   81.64
+  ],
+  "Aprendo algo nuevo cada día.": [
+   82.04,
+   84.32
+  ],
+  "¿Te gusta trabajar con personas?": [
+   84.72,
+   87.4
+  ],
+  "Tu trabajo suena interesante.": [
+   87.8,
+   90.88
+  ],
+  "¡Oh no, la cuchara!": [
+   91.28,
+   93.44
+  ],
+  "No te preocupes, traeré una nueva.": [
+   93.84,
+   96.24
+  ],
+  "Lo siento mucho.": [
+   96.64,
+   98.16
+  ],
+  "No es grave.": [
+   98.56,
+   100.0
+  ],
+  "Perdón, esta no es mi bebida.": [
+   100.4,
+   102.92
+  ],
+  "Tienes razón, lo siento.": [
+   103.32,
+   105.32
+  ],
+  "Te traeré el té correcto.": [
+   105.72,
+   108.0
+  ],
+  "Muchas gracias por tu ayuda.": [
+   108.4,
+   110.52
+  ],
+  "El viento apagó la vela.": [
+   110.92,
+   113.24
+  ],
+  "La encenderé otra vez.": [
+   113.64,
+   115.76
+  ],
+  "Ten cuidado con el vaso, por favor.": [
+   116.16,
+   118.52
+  ],
+  "Ahora todo está bien otra vez.": [
+   118.92,
+   121.72
+  ],
+  "El año pasado estuve en las montañas.": [
+   122.12,
+   125.76
+  ],
+  "El camino era empinado.": [
+   126.16,
+   128.4
+  ],
+  "Vimos un lago.": [
+   128.8,
+   130.68
+  ],
+  "El aire era fresco y claro.": [
+   131.08,
+   133.68
+  ],
+  "Visité una ciudad antigua.": [
+   134.08,
+   136.4
+  ],
+  "Las calles eran estrechas y bonitas.": [
+   136.8,
+   140.2
+  ],
+  "Vimos un castillo.": [
+   140.6,
+   142.52
+  ],
+  "Quiero volver allí.": [
+   142.92,
+   144.84
+  ],
+  "Fuimos en barco.": [
+   145.24,
+   147.0
+  ],
+  "El agua estaba tranquila.": [
+   147.4,
+   149.6
+  ],
+  "Un pez saltó.": [
+   150.0,
+   151.6
+  ],
+  "La puesta de sol era dorada.": [
+   152.0,
+   154.96
+  ],
+  "Sueño con una casa pequeña.": [
+   155.36,
+   157.96
+  ],
+  "Allí hay un jardín grande.": [
+   158.36,
+   160.8
+  ],
+  "Bebemos té bajo los árboles.": [
+   161.2,
+   163.84
+  ],
+  "Eso sería maravilloso.": [
+   164.24,
+   166.44
+  ],
+  "Quiero aprender muchos idiomas.": [
+   166.84,
+   169.6
+  ],
+  "Cada día aprendo una palabra nueva.": [
+   170.0,
+   172.8
+  ],
+  "Un día hablaré con fluidez.": [
+   173.2,
+   175.72
+  ],
+  "Seguro que lo conseguirás.": [
+   176.12,
+   178.12
+  ],
+  "Quiero ayudar a otras personas.": [
+   178.52,
+   181.28
+  ],
+  "Quizás abra un café pequeño.": [
+   181.68,
+   184.32
+  ],
+  "Allí todos son bienvenidos.": [
+   184.72,
+   187.24
+  ],
+  "Tu sueño es muy bonito.": [
+   187.64,
+   190.0
+  ],
+  "El río brilla en la luz.": [
+   190.4,
+   192.6
+  ],
+  "El aire es suave hoy.": [
+   193.0,
+   195.36
+  ],
+  "¿Escuchas la música de allí?": [
+   195.76,
+   197.64
+  ],
+  "Sigamos caminando despacio.": [
+   198.04,
+   200.48
+  ],
+  "Esta calle es muy antigua.": [
+   200.88,
+   203.12
+  ],
+  "Las casas tienen ventanas de colores.": [
+   203.52,
+   206.52
+  ],
+  "Allí hay una fuente pequeña.": [
+   206.92,
+   209.52
+  ],
+  "Me gusta mucho este lugar.": [
+   209.92,
+   212.28
+  ],
+  "¡Mira, la primera estrella!": [
+   212.68,
+   215.08
+  ],
+  "La luna está redonda hoy.": [
+   215.48,
+   217.84
+  ],
+  "Hay mucha calma aquí.": [
+   218.24,
+   220.68
+  ],
+  "Disfruto este momento.": [
+   221.08,
+   223.48
+  ],
+  "Fue una tarde bonita.": [
+   223.88,
+   226.52
+  ],
+  "Me he alegrado mucho.": [
+   226.92,
+   229.16
+  ],
+  "Llega bien a casa.": [
+   229.56,
+   231.84
+  ],
+  "Nos veremos pronto otra vez.": [
+   232.24,
+   234.48
+  ],
+  "¿Cuándo nos vemos otra vez?": [
+   234.88,
+   237.48
+  ],
+  "Quizás el viernes por la tarde.": [
+   237.88,
+   240.72
+  ],
+  "Traeré un libro.": [
+   241.12,
+   242.52
+  ],
+  "Eso suena como un plan.": [
+   242.92,
+   245.04
+  ],
+  "Ya es tarde.": [
+   245.44,
+   247.08
+  ],
+  "Tengo que irme ahora.": [
+   247.48,
+   249.32
+  ],
+  "Duerme bien y sueña bonito.": [
+   249.72,
+   252.64
+  ],
+  "Hasta la próxima, Mila.": [
+   253.04,
+   254.68
+  ],
+  "Qué tarde tan bonita.": [
+   255.08,
+   256.8
+  ],
+  "Aquí se está muy a gusto.": [
+   257.2,
+   259.84
+  ],
+  "Tenía ganas de que llegara hoy.": [
+   260.24,
+   262.96
+  ],
+  "Las luces brillan fuera.": [
+   263.36,
+   265.6
+  ],
+  "Hoy me apetece algo caliente.": [
+   266.0,
+   268.88
+  ],
+  "La carta parece deliciosa.": [
+   269.28,
+   271.92
+  ],
+  "Aquí huele a canela y pastel.": [
+   272.32,
+   275.64
+  ],
+  "Quiero conocerte mejor.": [
+   278.68,
+   280.88
+  ],
+  "Cuéntame algo de ti.": [
+   281.28,
+   283.64
+  ],
+  "Eso me interesa de verdad.": [
+   284.04,
+   286.8
+  ],
+  "Tenemos tanto de qué hablar.": [
+   287.2,
+   289.36
+  ],
+  "¡Oh, cuidado!": [
+   289.76,
+   291.2
+  ],
+  "No te preocupes, eso pasa.": [
+   291.6,
+   293.84
+  ],
+  "Déjame ayudarte.": [
+   294.24,
+   295.76
+  ],
+  "No es tan grave.": [
+   296.16,
+   297.8
+  ],
+  "Me encantan las historias de lugares lejanos.": [
+   298.2,
+   301.6
+  ],
+  "Me gusta recordarlo.": [
+   302.0,
+   304.08
+  ],
+  "Fue un día especial.": [
+   304.48,
+   306.96
+  ],
+  "Cuéntame tu viaje.": [
+   307.36,
+   309.2
+  ],
+  "A veces sueño despierta.": [
+   309.6,
+   312.24
+  ],
+  "El futuro parece luminoso.": [
+   312.64,
+   315.32
+  ],
+  "Tengo un gran deseo.": [
+   315.72,
+   317.76
+  ],
+  "Los sueños hacen la vida bonita.": [
+   318.16,
+   320.88
+  ],
+  "El aire de la tarde sienta muy bien.": [
+   321.28,
+   324.24
+  ],
+  "Caminemos un poco más.": [
+   324.64,
+   326.6
+  ],
+  "Aquí hay mucha paz.": [
+   327.0,
+   329.08
+  ],
+  "Mira estas luces.": [
+   329.48,
+   330.96
+  ],
+  "El tiempo pasó muy rápido.": [
+   331.36,
+   333.84
+  ],
+  "Todavía no quiero irme.": [
+   334.24,
+   336.44
+  ],
+  "Fue de verdad una tarde bonita.": [
+   336.84,
+   339.4
+  ],
+  "Veámonos pronto otra vez.": [
+   339.8,
+   342.04
+  ]
+ }
+}

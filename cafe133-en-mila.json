@@ -1,0 +1,518 @@
+{
+ "language": "en",
+ "speaker": "mila",
+ "clips": 128,
+ "duration": 331.523,
+ "bytes": 2321157,
+ "sha256": "33d54018bd7ef9d3ebc4bd8f63271a636cd61a15c0afdd29d240857f84954d2e",
+ "segments": {
+  "Good evening, Mila.": [
+   0,
+   1.6
+  ],
+  "The rain is heavy.": [
+   2.0,
+   4.0
+  ],
+  "I am glad to be here.": [
+   4.4,
+   6.32
+  ],
+  "Please sit down.": [
+   6.72,
+   8.04
+  ],
+  "Hello, Finn.": [
+   8.44,
+   9.52
+  ],
+  "The table by the window is free.": [
+   9.92,
+   12.56
+  ],
+  "The light is beautiful.": [
+   12.96,
+   15.4
+  ],
+  "How was your day?": [
+   15.8,
+   17.28
+  ],
+  "I missed you.": [
+   17.68,
+   18.88
+  ],
+  "You look happy.": [
+   19.28,
+   21.28
+  ],
+  "Please take a seat.": [
+   21.68,
+   23.6
+  ],
+  "Would you like some water?": [
+   24.0,
+   26.0
+  ],
+  "I would like a hot chocolate.": [
+   26.4,
+   29.08
+  ],
+  "With milk, please.": [
+   29.48,
+   31.28
+  ],
+  "Without sugar, please.": [
+   31.68,
+   33.24
+  ],
+  "That smells wonderful.": [
+   33.64,
+   35.4
+  ],
+  "Is there cake today?": [
+   35.8,
+   37.8
+  ],
+  "I will have a piece of apple cake.": [
+   38.2,
+   40.76
+  ],
+  "And a cup of coffee, please.": [
+   41.16,
+   43.36
+  ],
+  "Everything together, please.": [
+   43.76,
+   45.68
+  ],
+  "I am a little hungry.": [
+   263.12,
+   264.92
+  ],
+  "Is there a warm soup?": [
+   48.32,
+   50.68
+  ],
+  "The tomato soup sounds good.": [
+   51.08,
+   53.44
+  ],
+  "Can I have bread with it?": [
+   53.84,
+   55.44
+  ],
+  "What music do you like?": [
+   55.84,
+   57.44
+  ],
+  "I like playing the guitar.": [
+   57.84,
+   59.72
+  ],
+  "Do you sing too?": [
+   60.12,
+   61.44
+  ],
+  "Music makes me happy.": [
+   61.84,
+   63.72
+  ],
+  "Do you live in this town?": [
+   64.12,
+   66.04
+  ],
+  "I live in a small village.": [
+   66.44,
+   68.92
+  ],
+  "Do you have siblings?": [
+   69.32,
+   70.84
+  ],
+  "My sister is called Anna.": [
+   71.24,
+   73.6
+  ],
+  "What do you do for work?": [
+   74.0,
+   75.64
+  ],
+  "I learn something new every day.": [
+   76.04,
+   78.28
+  ],
+  "Do you like working with people?": [
+   78.68,
+   80.96
+  ],
+  "Your job sounds interesting.": [
+   81.36,
+   84.12
+  ],
+  "Oh no, the spoon!": [
+   84.52,
+   86.56
+  ],
+  "Do not worry, I will get a new one.": [
+   86.96,
+   89.64
+  ],
+  "I am really sorry.": [
+   90.04,
+   91.96
+  ],
+  "It is not bad.": [
+   92.36,
+   93.84
+  ],
+  "Excuse me, this is not my drink.": [
+   94.24,
+   96.64
+  ],
+  "You are right, I am sorry.": [
+   97.04,
+   99.28
+  ],
+  "I will bring you the right tea.": [
+   99.68,
+   101.72
+  ],
+  "Thank you very much for your help.": [
+   102.12,
+   104.24
+  ],
+  "The wind blew out the candle.": [
+   104.64,
+   106.96
+  ],
+  "I will light it again.": [
+   107.36,
+   109.08
+  ],
+  "Please be careful with the glass.": [
+   109.48,
+   112.12
+  ],
+  "Now everything is fine again.": [
+   112.52,
+   115.04
+  ],
+  "Last year I was in the mountains.": [
+   115.44,
+   117.76
+  ],
+  "The path was steep.": [
+   118.16,
+   119.72
+  ],
+  "We saw a beautiful lake.": [
+   120.12,
+   122.56
+  ],
+  "The air was fresh and clear.": [
+   122.96,
+   125.8
+  ],
+  "I visited an old town.": [
+   126.2,
+   128.48
+  ],
+  "The streets were narrow and beautiful.": [
+   128.88,
+   132.12
+  ],
+  "We saw a castle.": [
+   132.52,
+   134.4
+  ],
+  "I want to go back there.": [
+   134.8,
+   136.44
+  ],
+  "We went by boat.": [
+   136.84,
+   138.32
+  ],
+  "The water was calm.": [
+   138.72,
+   140.6
+  ],
+  "A fish jumped.": [
+   141.0,
+   142.36
+  ],
+  "The sunset was golden.": [
+   142.76,
+   144.88
+  ],
+  "I dream of a small house.": [
+   145.28,
+   148.12
+  ],
+  "There is a big garden there.": [
+   148.52,
+   150.72
+  ],
+  "We drink tea under the trees.": [
+   151.12,
+   153.84
+  ],
+  "That would be wonderful.": [
+   154.24,
+   156.56
+  ],
+  "I want to learn many languages.": [
+   156.96,
+   159.24
+  ],
+  "Every day I learn a new word.": [
+   159.64,
+   161.96
+  ],
+  "One day I will speak freely.": [
+   162.36,
+   164.84
+  ],
+  "You will surely manage it.": [
+   165.24,
+   167.64
+  ],
+  "I want to help other people.": [
+   168.04,
+   170.84
+  ],
+  "Maybe I will open a small café.": [
+   171.24,
+   174.0
+  ],
+  "Everyone is welcome there.": [
+   174.4,
+   176.16
+  ],
+  "Your dream is very beautiful.": [
+   176.56,
+   179.28
+  ],
+  "The river sparkles in the light.": [
+   179.68,
+   182.24
+  ],
+  "The air is mild today.": [
+   182.64,
+   185.2
+  ],
+  "Can you hear the music from over there?": [
+   185.6,
+   188.24
+  ],
+  "Let us walk on slowly.": [
+   188.64,
+   191.0
+  ],
+  "This street is very old.": [
+   191.4,
+   193.8
+  ],
+  "The houses have colourful windows.": [
+   194.2,
+   196.64
+  ],
+  "There is a small fountain over there.": [
+   197.04,
+   199.84
+  ],
+  "I like this place very much.": [
+   200.24,
+   202.4
+  ],
+  "Look, the first star!": [
+   202.8,
+   204.96
+  ],
+  "The moon is round today.": [
+   205.36,
+   208.04
+  ],
+  "It is so quiet here.": [
+   208.44,
+   210.6
+  ],
+  "I am enjoying this moment.": [
+   211.0,
+   213.6
+  ],
+  "It was a lovely evening.": [
+   214.0,
+   216.04
+  ],
+  "I was very happy.": [
+   216.44,
+   218.16
+  ],
+  "Get home safely.": [
+   218.56,
+   220.24
+  ],
+  "We will see each other again soon.": [
+   220.64,
+   223.28
+  ],
+  "When shall we meet again?": [
+   223.68,
+   225.92
+  ],
+  "Maybe on Friday evening.": [
+   226.32,
+   229.0
+  ],
+  "I will bring a book.": [
+   229.4,
+   230.92
+  ],
+  "That sounds like a plan.": [
+   231.32,
+   233.16
+  ],
+  "It is already late.": [
+   233.56,
+   235.72
+  ],
+  "I have to go now.": [
+   236.12,
+   237.48
+  ],
+  "Sleep well and dream beautifully.": [
+   237.88,
+   240.72
+  ],
+  "Until next time, Mila.": [
+   241.12,
+   242.88
+  ],
+  "What a lovely evening.": [
+   243.28,
+   245.28
+  ],
+  "It is really cosy here.": [
+   245.68,
+   248.0
+  ],
+  "I was looking forward to today.": [
+   248.4,
+   250.44
+  ],
+  "The lights are sparkling outside.": [
+   250.84,
+   253.32
+  ],
+  "Today I feel like something warm.": [
+   253.72,
+   256.68
+  ],
+  "The menu looks delicious.": [
+   257.08,
+   259.28
+  ],
+  "It smells of cinnamon and cake here.": [
+   259.68,
+   262.72
+  ],
+  "I would like to get to know you better.": [
+   265.32,
+   268.36
+  ],
+  "Tell me something about yourself.": [
+   268.76,
+   271.64
+  ],
+  "That really interests me.": [
+   272.04,
+   274.16
+  ],
+  "We have so much to talk about.": [
+   274.56,
+   277.2
+  ],
+  "Oh, watch out!": [
+   277.6,
+   279.08
+  ],
+  "Do not worry, that happens.": [
+   279.48,
+   281.88
+  ],
+  "Let me help you.": [
+   282.28,
+   284.04
+  ],
+  "It is not that bad.": [
+   284.44,
+   286.28
+  ],
+  "I love stories of faraway places.": [
+   286.68,
+   289.36
+  ],
+  "I like remembering that.": [
+   289.76,
+   291.4
+  ],
+  "That was a special day.": [
+   291.8,
+   293.6
+  ],
+  "Tell me about your journey.": [
+   294.0,
+   296.04
+  ],
+  "Sometimes I dream during the day.": [
+   296.44,
+   299.28
+  ],
+  "The future feels bright.": [
+   299.68,
+   302.04
+  ],
+  "I have a big wish.": [
+   302.44,
+   304.64
+  ],
+  "Dreams make life beautiful.": [
+   305.04,
+   307.48
+  ],
+  "The evening air feels so good.": [
+   307.88,
+   310.2
+  ],
+  "Let us walk a little further.": [
+   310.6,
+   313.08
+  ],
+  "It is so peaceful here.": [
+   313.48,
+   315.8
+  ],
+  "Look at these lights.": [
+   316.2,
+   317.92
+  ],
+  "Time passed so quickly.": [
+   318.32,
+   320.44
+  ],
+  "I do not want to go yet.": [
+   320.84,
+   322.76
+  ],
+  "That was truly a lovely evening.": [
+   323.16,
+   325.96
+  ],
+  "Let us meet again soon.": [
+   326.36,
+   328.28
+  ]
+ }
+}

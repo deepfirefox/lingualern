@@ -1,0 +1,514 @@
+{
+ "language": "id",
+ "speaker": "mila",
+ "clips": 128,
+ "duration": 362.923,
+ "bytes": 2540901,
+ "sha256": "08fdccdb9f34d25248bcc71c38e142a71e84ca6e8b0bf8a90b17366c58348d21",
+ "segments": {
+  "Selamat malam, Mila.": [
+   0,
+   1.88
+  ],
+  "Hujannya deras.": [
+   2.28,
+   4.16
+  ],
+  "Aku senang berada di sini.": [
+   4.56,
+   6.96
+  ],
+  "Silakan duduk.": [
+   22.92,
+   24.28
+  ],
+  "Halo, Finn.": [
+   9.32,
+   10.44
+  ],
+  "Meja di dekat jendela kosong.": [
+   10.84,
+   13.4
+  ],
+  "Cahayanya sangat indah.": [
+   13.8,
+   15.92
+  ],
+  "Bagaimana harimu?": [
+   16.32,
+   17.64
+  ],
+  "Aku merindukanmu.": [
+   18.04,
+   19.96
+  ],
+  "Kamu terlihat bahagia.": [
+   20.36,
+   22.52
+  ],
+  "Mau air?": [
+   24.68,
+   26.2
+  ],
+  "Saya mau cokelat panas.": [
+   26.6,
+   29.08
+  ],
+  "Dengan susu, tolong.": [
+   29.48,
+   31.64
+  ],
+  "Tanpa gula, tolong.": [
+   32.04,
+   34.0
+  ],
+  "Baunya harum sekali.": [
+   34.4,
+   36.52
+  ],
+  "Apakah hari ini ada kue?": [
+   36.92,
+   39.4
+  ],
+  "Saya mau seiris kue apel.": [
+   39.8,
+   42.64
+  ],
+  "Dan secangkir kopi, tolong.": [
+   43.04,
+   45.48
+  ],
+  "Semuanya bersama, tolong.": [
+   45.88,
+   48.12
+  ],
+  "Aku sedikit lapar.": [
+   287.04,
+   289.6
+  ],
+  "Apakah ada sup hangat?": [
+   51.48,
+   53.76
+  ],
+  "Sup tomatnya terdengar enak.": [
+   54.16,
+   56.92
+  ],
+  "Bolehkah saya minta roti juga?": [
+   57.32,
+   60.4
+  ],
+  "Musik apa yang kamu suka?": [
+   60.8,
+   62.84
+  ],
+  "Aku suka bermain gitar.": [
+   63.24,
+   65.68
+  ],
+  "Apakah kamu juga bernyanyi?": [
+   66.08,
+   68.56
+  ],
+  "Musik membuatku bahagia.": [
+   68.96,
+   71.28
+  ],
+  "Apakah kamu tinggal di kota ini?": [
+   71.68,
+   74.28
+  ],
+  "Aku tinggal di desa kecil.": [
+   74.68,
+   77.16
+  ],
+  "Apakah kamu punya saudara?": [
+   77.56,
+   79.96
+  ],
+  "Kakakku bernama Anna.": [
+   80.36,
+   82.28
+  ],
+  "Apa pekerjaanmu?": [
+   82.68,
+   84.4
+  ],
+  "Aku belajar hal baru setiap hari.": [
+   84.8,
+   87.52
+  ],
+  "Apakah kamu suka bekerja dengan orang?": [
+   87.92,
+   90.72
+  ],
+  "Pekerjaanmu terdengar menarik.": [
+   91.12,
+   93.88
+  ],
+  "Oh tidak, sendoknya!": [
+   94.28,
+   96.68
+  ],
+  "Jangan khawatir, aku ambilkan yang baru.": [
+   97.08,
+   99.84
+  ],
+  "Aku benar-benar minta maaf.": [
+   100.24,
+   102.8
+  ],
+  "Tidak apa-apa.": [
+   103.2,
+   104.44
+  ],
+  "Maaf, ini bukan minumanku.": [
+   104.84,
+   107.88
+  ],
+  "Kamu benar, maafkan aku.": [
+   108.28,
+   110.52
+  ],
+  "Aku bawakan teh yang benar untukmu.": [
+   110.92,
+   113.84
+  ],
+  "Terima kasih banyak atas bantuanmu.": [
+   114.24,
+   116.88
+  ],
+  "Angin memadamkan lilinnya.": [
+   117.28,
+   119.48
+  ],
+  "Aku nyalakan lagi.": [
+   119.88,
+   121.52
+  ],
+  "Hati-hati dengan gelasnya, ya.": [
+   121.92,
+   124.08
+  ],
+  "Sekarang semuanya baik lagi.": [
+   124.48,
+   126.92
+  ],
+  "Tahun lalu aku pergi ke pegunungan.": [
+   127.32,
+   130.12
+  ],
+  "Jalannya curam.": [
+   130.52,
+   132.08
+  ],
+  "Kami melihat sebuah danau.": [
+   132.48,
+   134.8
+  ],
+  "Udaranya segar dan bersih.": [
+   135.2,
+   137.76
+  ],
+  "Aku mengunjungi kota tua.": [
+   138.16,
+   140.44
+  ],
+  "Jalan-jalannya sempit dan indah.": [
+   140.84,
+   143.76
+  ],
+  "Kami melihat sebuah istana.": [
+   144.16,
+   146.84
+  ],
+  "Aku ingin kembali ke sana.": [
+   147.24,
+   150.0
+  ],
+  "Kami naik perahu.": [
+   150.4,
+   152.4
+  ],
+  "Airnya tenang.": [
+   152.8,
+   154.72
+  ],
+  "Seekor ikan melompat.": [
+   155.12,
+   157.44
+  ],
+  "Matahari terbenamnya keemasan.": [
+   157.84,
+   160.68
+  ],
+  "Aku bermimpi tentang rumah kecil.": [
+   161.08,
+   164.16
+  ],
+  "Di sana ada taman yang besar.": [
+   164.56,
+   167.56
+  ],
+  "Kita minum teh di bawah pohon.": [
+   167.96,
+   170.64
+  ],
+  "Itu akan sangat indah.": [
+   171.04,
+   173.2
+  ],
+  "Aku ingin belajar banyak bahasa.": [
+   173.6,
+   176.52
+  ],
+  "Setiap hari aku belajar kata baru.": [
+   176.92,
+   179.56
+  ],
+  "Suatu hari aku akan berbicara dengan lancar.": [
+   179.96,
+   183.44
+  ],
+  "Kamu pasti bisa.": [
+   183.84,
+   185.4
+  ],
+  "Aku ingin membantu orang lain.": [
+   185.8,
+   188.8
+  ],
+  "Mungkin aku akan membuka kafe kecil.": [
+   189.2,
+   192.24
+  ],
+  "Di sana semua orang diterima.": [
+   192.64,
+   195.32
+  ],
+  "Mimpimu sangat indah.": [
+   195.72,
+   198.16
+  ],
+  "Sungainya berkilau dalam cahaya.": [
+   198.56,
+   201.36
+  ],
+  "Udaranya sejuk hari ini.": [
+   201.76,
+   203.92
+  ],
+  "Apakah kamu mendengar musik dari sana?": [
+   204.32,
+   207.0
+  ],
+  "Ayo berjalan perlahan.": [
+   207.4,
+   209.64
+  ],
+  "Jalan ini sangat tua.": [
+   210.04,
+   212.36
+  ],
+  "Rumah-rumahnya punya jendela berwarna-warni.": [
+   212.76,
+   216.04
+  ],
+  "Di sana ada air mancur kecil.": [
+   216.44,
+   219.6
+  ],
+  "Aku sangat suka tempat ini.": [
+   220.0,
+   222.08
+  ],
+  "Lihat, bintang pertama!": [
+   222.48,
+   224.84
+  ],
+  "Bulannya bulat hari ini.": [
+   225.24,
+   227.6
+  ],
+  "Di sini sangat tenang.": [
+   228.0,
+   230.6
+  ],
+  "Aku menikmati momen ini.": [
+   231.0,
+   233.56
+  ],
+  "Malam ini sangat menyenangkan.": [
+   233.96,
+   236.56
+  ],
+  "Aku sangat senang.": [
+   236.96,
+   238.56
+  ],
+  "Hati-hati di jalan pulang.": [
+   238.96,
+   241.8
+  ],
+  "Kita akan bertemu lagi segera.": [
+   242.2,
+   244.64
+  ],
+  "Kapan kita bertemu lagi?": [
+   245.04,
+   247.08
+  ],
+  "Mungkin Jumat malam.": [
+   247.48,
+   249.68
+  ],
+  "Aku akan membawa buku.": [
+   250.08,
+   252.0
+  ],
+  "Itu terdengar seperti rencana yang bagus.": [
+   252.4,
+   255.48
+  ],
+  "Sudah larut.": [
+   255.88,
+   257.32
+  ],
+  "Aku harus pergi sekarang.": [
+   257.72,
+   260.24
+  ],
+  "Tidur yang nyenyak dan mimpi yang indah.": [
+   260.64,
+   263.76
+  ],
+  "Sampai jumpa lagi, Mila.": [
+   264.16,
+   266.28
+  ],
+  "Malam yang indah.": [
+   266.68,
+   268.48
+  ],
+  "Di sini sangat nyaman.": [
+   268.88,
+   270.72
+  ],
+  "Aku sudah menantikan hari ini.": [
+   271.12,
+   273.52
+  ],
+  "Lampu-lampu di luar berkelap-kelip.": [
+   273.92,
+   276.52
+  ],
+  "Hari ini aku ingin sesuatu yang hangat.": [
+   276.92,
+   280.08
+  ],
+  "Menunya terlihat lezat.": [
+   280.48,
+   282.96
+  ],
+  "Di sini baunya kayu manis dan kue.": [
+   283.36,
+   286.64
+  ],
+  "Aku ingin mengenalmu lebih baik.": [
+   290.0,
+   293.12
+  ],
+  "Ceritakan sesuatu tentang dirimu.": [
+   293.52,
+   296.44
+  ],
+  "Itu benar-benar menarik bagiku.": [
+   296.84,
+   299.44
+  ],
+  "Kita punya banyak hal untuk dibicarakan.": [
+   299.84,
+   302.76
+  ],
+  "Oh, hati-hati!": [
+   303.16,
+   304.92
+  ],
+  "Jangan khawatir, itu biasa terjadi.": [
+   305.32,
+   308.56
+  ],
+  "Biar aku membantumu.": [
+   308.96,
+   311.28
+  ],
+  "Tidak seburuk itu.": [
+   311.68,
+   313.44
+  ],
+  "Aku suka cerita dari tempat yang jauh.": [
+   313.84,
+   316.84
+  ],
+  "Aku suka mengingatnya.": [
+   317.24,
+   319.28
+  ],
+  "Itu hari yang istimewa.": [
+   319.68,
+   322.4
+  ],
+  "Ceritakan perjalananmu.": [
+   322.8,
+   324.88
+  ],
+  "Kadang aku bermimpi di siang hari.": [
+   325.28,
+   328.28
+  ],
+  "Masa depan terasa cerah.": [
+   328.68,
+   331.32
+  ],
+  "Aku punya harapan besar.": [
+   331.72,
+   333.92
+  ],
+  "Mimpi membuat hidup indah.": [
+   334.32,
+   336.72
+  ],
+  "Udara malam terasa enak.": [
+   337.12,
+   340.0
+  ],
+  "Ayo jalan sedikit lagi.": [
+   340.4,
+   342.48
+  ],
+  "Di sini sangat damai.": [
+   342.88,
+   345.52
+  ],
+  "Lihat lampu-lampu ini.": [
+   345.92,
+   348.12
+  ],
+  "Waktu berlalu begitu cepat.": [
+   348.52,
+   351.16
+  ],
+  "Aku belum ingin pergi.": [
+   351.56,
+   353.68
+  ],
+  "Malam ini benar-benar menyenangkan.": [
+   354.08,
+   356.92
+  ],
+  "Ayo bertemu lagi segera.": [
+   357.32,
+   359.68
+  ]
+ }
+}

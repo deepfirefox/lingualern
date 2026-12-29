@@ -1,0 +1,519 @@
+{
+ "voice": "avocado_v2:MAI_01_de_de_65b9ed32",
+ "language": "de",
+ "speaker": "mila",
+ "clips": 128,
+ "duration": 308.683,
+ "bytes": 2161221,
+ "sha256": "dc35563c34a46c9d76d1efe0710781f4ec27ab409888b93148bffc1a5d255ea1",
+ "segments": {
+  "Guten Abend, Mila.": [
+   0,
+   1.32
+  ],
+  "Der Regen ist stark.": [
+   1.72,
+   3.96
+  ],
+  "Ich bin froh, hier zu sein.": [
+   4.36,
+   6.2
+  ],
+  "Setz dich bitte.": [
+   6.6,
+   7.64
+  ],
+  "Hallo, Finn.": [
+   8.04,
+   8.72
+  ],
+  "Der Tisch am Fenster ist frei.": [
+   9.12,
+   11.44
+  ],
+  "Das Licht ist wunderschön.": [
+   11.84,
+   13.84
+  ],
+  "Wie war dein Tag?": [
+   14.24,
+   15.96
+  ],
+  "Ich habe dich vermisst.": [
+   16.36,
+   18.08
+  ],
+  "Du siehst glücklich aus.": [
+   18.48,
+   20.04
+  ],
+  "Nimm bitte Platz.": [
+   20.44,
+   21.44
+  ],
+  "Möchtest du Wasser?": [
+   21.84,
+   23.36
+  ],
+  "Ich hätte gern eine heiße Schokolade.": [
+   23.76,
+   26.24
+  ],
+  "Mit Milch, bitte.": [
+   26.64,
+   28.16
+  ],
+  "Ohne Zucker, bitte.": [
+   28.56,
+   29.96
+  ],
+  "Das riecht wunderbar.": [
+   30.36,
+   32.28
+  ],
+  "Gibt es heute Kuchen?": [
+   32.68,
+   34.56
+  ],
+  "Ich nehme ein Stück Apfelkuchen.": [
+   34.96,
+   37.6
+  ],
+  "Und eine Tasse Kaffee, bitte.": [
+   38.0,
+   40.0
+  ],
+  "Alles zusammen, bitte.": [
+   40.4,
+   41.8
+  ],
+  "Ich habe ein bisschen Hunger.": [
+   245.24,
+   247.6
+  ],
+  "Gibt es eine warme Suppe?": [
+   44.76,
+   46.96
+  ],
+  "Die Tomatensuppe klingt gut.": [
+   47.36,
+   49.72
+  ],
+  "Kann ich Brot dazu haben?": [
+   50.12,
+   52.12
+  ],
+  "Welche Musik magst du?": [
+   52.52,
+   54.12
+  ],
+  "Ich spiele gern Gitarre.": [
+   54.52,
+   56.44
+  ],
+  "Singst du auch?": [
+   56.84,
+   57.8
+  ],
+  "Musik macht mich glücklich.": [
+   58.2,
+   60.32
+  ],
+  "Wohnst du in dieser Stadt?": [
+   60.72,
+   62.64
+  ],
+  "Ich wohne in einem kleinen Dorf.": [
+   63.04,
+   65.4
+  ],
+  "Hast du Geschwister?": [
+   65.8,
+   67.16
+  ],
+  "Meine Schwester heißt Anna.": [
+   67.56,
+   69.52
+  ],
+  "Was machst du beruflich?": [
+   69.92,
+   71.84
+  ],
+  "Ich lerne jeden Tag etwas Neues.": [
+   72.24,
+   74.68
+  ],
+  "Arbeitest du gern mit Menschen?": [
+   75.08,
+   76.96
+  ],
+  "Dein Beruf klingt interessant.": [
+   77.36,
+   79.72
+  ],
+  "Oh nein, der Löffel!": [
+   80.12,
+   81.76
+  ],
+  "Keine Sorge, ich hole einen neuen.": [
+   82.16,
+   84.16
+  ],
+  "Das tut mir wirklich leid.": [
+   84.56,
+   86.28
+  ],
+  "Es ist nicht schlimm.": [
+   86.68,
+   88.24
+  ],
+  "Entschuldigung, das ist nicht mein Getränk.": [
+   88.64,
+   91.12
+  ],
+  "Du hast recht, es tut mir leid.": [
+   91.52,
+   93.52
+  ],
+  "Ich bringe dir den richtigen Tee.": [
+   93.92,
+   96.16
+  ],
+  "Vielen Dank für deine Hilfe.": [
+   96.56,
+   98.56
+  ],
+  "Der Wind hat die Kerze ausgemacht.": [
+   98.96,
+   101.4
+  ],
+  "Ich zünde sie wieder an.": [
+   101.8,
+   103.12
+  ],
+  "Pass bitte auf das Glas auf.": [
+   103.52,
+   105.96
+  ],
+  "Jetzt ist alles wieder gut.": [
+   106.36,
+   108.28
+  ],
+  "Letztes Jahr war ich in den Bergen.": [
+   108.68,
+   111.32
+  ],
+  "Der Weg war steil.": [
+   111.72,
+   113.36
+  ],
+  "Wir haben einen See gesehen.": [
+   113.76,
+   115.84
+  ],
+  "Die Luft war frisch und klar.": [
+   116.24,
+   118.08
+  ],
+  "Ich habe eine alte Stadt besucht.": [
+   118.48,
+   121.0
+  ],
+  "Die Straßen waren eng und schön.": [
+   121.4,
+   124.12
+  ],
+  "Wir haben ein Schloss gesehen.": [
+   124.52,
+   126.64
+  ],
+  "Ich möchte dorthin zurück.": [
+   127.04,
+   128.64
+  ],
+  "Wir sind mit einem Boot gefahren.": [
+   129.04,
+   131.48
+  ],
+  "Das Wasser war ruhig.": [
+   131.88,
+   133.64
+  ],
+  "Ein Fisch ist gesprungen.": [
+   134.04,
+   135.64
+  ],
+  "Der Sonnenuntergang war golden.": [
+   136.04,
+   138.76
+  ],
+  "Ich träume von einem kleinen Haus.": [
+   139.16,
+   141.68
+  ],
+  "Dort gibt es einen großen Garten.": [
+   142.08,
+   144.2
+  ],
+  "Wir trinken Tee unter den Bäumen.": [
+   144.6,
+   147.04
+  ],
+  "Das wäre wunderschön.": [
+   147.44,
+   149.24
+  ],
+  "Ich möchte viele Sprachen lernen.": [
+   149.64,
+   152.04
+  ],
+  "Jeden Tag lerne ich ein neues Wort.": [
+   152.44,
+   155.2
+  ],
+  "Eines Tages spreche ich frei.": [
+   155.6,
+   157.72
+  ],
+  "Du schaffst das bestimmt.": [
+   158.12,
+   159.84
+  ],
+  "Ich möchte anderen Menschen helfen.": [
+   160.24,
+   162.76
+  ],
+  "Vielleicht öffne ich ein kleines Café.": [
+   163.16,
+   165.76
+  ],
+  "Dort ist jeder willkommen.": [
+   166.16,
+   167.92
+  ],
+  "Dein Traum ist sehr schön.": [
+   168.32,
+   170.6
+  ],
+  "Der Fluss glitzert im Licht.": [
+   171.0,
+   172.92
+  ],
+  "Die Luft ist heute mild.": [
+   173.32,
+   175.64
+  ],
+  "Hörst du die Musik von dort?": [
+   176.04,
+   178.08
+  ],
+  "Lass uns langsam weitergehen.": [
+   178.48,
+   180.72
+  ],
+  "Diese Straße ist sehr alt.": [
+   181.12,
+   183.12
+  ],
+  "Die Häuser haben bunte Fenster.": [
+   183.52,
+   185.72
+  ],
+  "Dort steht ein kleiner Brunnen.": [
+   186.12,
+   188.08
+  ],
+  "Ich mag diesen Ort sehr.": [
+   188.48,
+   190.32
+  ],
+  "Schau, der erste Stern!": [
+   190.72,
+   192.76
+  ],
+  "Der Mond ist heute rund.": [
+   193.16,
+   195.68
+  ],
+  "Es ist so ruhig hier.": [
+   196.08,
+   197.76
+  ],
+  "Ich genieße diesen Moment.": [
+   198.16,
+   200.0
+  ],
+  "Es war ein schöner Abend.": [
+   200.4,
+   202.52
+  ],
+  "Ich habe mich sehr gefreut.": [
+   202.92,
+   204.72
+  ],
+  "Komm gut nach Hause.": [
+   205.12,
+   206.56
+  ],
+  "Wir sehen uns bald wieder.": [
+   206.96,
+   208.76
+  ],
+  "Wann treffen wir uns wieder?": [
+   209.16,
+   210.92
+  ],
+  "Vielleicht am Freitagabend.": [
+   211.32,
+   213.08
+  ],
+  "Ich bringe ein Buch mit.": [
+   213.48,
+   215.68
+  ],
+  "Das klingt nach einem Plan.": [
+   216.08,
+   217.64
+  ],
+  "Es ist schon spät.": [
+   218.04,
+   219.64
+  ],
+  "Ich muss jetzt gehen.": [
+   220.04,
+   221.24
+  ],
+  "Schlaf gut und träum schön.": [
+   221.64,
+   223.68
+  ],
+  "Bis zum nächsten Mal, Mila.": [
+   224.08,
+   225.8
+  ],
+  "Was für ein schöner Abend.": [
+   226.2,
+   228.2
+  ],
+  "Hier ist es richtig gemütlich.": [
+   228.6,
+   230.76
+  ],
+  "Ich habe mich auf heute gefreut.": [
+   231.16,
+   233.12
+  ],
+  "Draußen funkeln die Lichter.": [
+   233.52,
+   235.6
+  ],
+  "Heute habe ich Lust auf etwas Warmes.": [
+   236.0,
+   238.76
+  ],
+  "Die Karte sieht lecker aus.": [
+   239.16,
+   241.48
+  ],
+  "Es riecht hier nach Zimt und Kuchen.": [
+   241.88,
+   244.84
+  ],
+  "Ich möchte dich besser kennenlernen.": [
+   248.0,
+   250.36
+  ],
+  "Erzähl mir etwas von dir.": [
+   250.76,
+   252.68
+  ],
+  "Das interessiert mich wirklich.": [
+   253.08,
+   254.96
+  ],
+  "Wir haben so viel zu besprechen.": [
+   255.36,
+   257.6
+  ],
+  "Oh, pass auf!": [
+   258.0,
+   259.04
+  ],
+  "Keine Sorge, das passiert.": [
+   259.44,
+   261.4
+  ],
+  "Lass mich dir helfen.": [
+   261.8,
+   263.44
+  ],
+  "Alles ist halb so schlimm.": [
+   263.84,
+   265.48
+  ],
+  "Ich liebe Geschichten von fernen Orten.": [
+   265.88,
+   268.76
+  ],
+  "Daran erinnere ich mich gern.": [
+   269.16,
+   271.08
+  ],
+  "Das war ein besonderer Tag.": [
+   271.48,
+   273.84
+  ],
+  "Erzähl mir von deiner Reise.": [
+   274.24,
+   276.44
+  ],
+  "Manchmal träume ich am Tag.": [
+   276.84,
+   278.92
+  ],
+  "Die Zukunft fühlt sich hell an.": [
+   279.32,
+   281.6
+  ],
+  "Ich habe einen großen Wunsch.": [
+   282.0,
+   284.28
+  ],
+  "Träume machen das Leben schön.": [
+   284.68,
+   286.68
+  ],
+  "Die Abendluft tut so gut.": [
+   287.08,
+   289.12
+  ],
+  "Lass uns noch ein Stück gehen.": [
+   289.52,
+   291.48
+  ],
+  "Hier ist es so friedlich.": [
+   291.88,
+   293.56
+  ],
+  "Schau dir diese Lichter an.": [
+   293.96,
+   295.8
+  ],
+  "Die Zeit ist so schnell vergangen.": [
+   296.2,
+   298.16
+  ],
+  "Ich möchte noch nicht gehen.": [
+   298.56,
+   300.52
+  ],
+  "Das war wirklich ein schöner Abend.": [
+   300.92,
+   303.28
+  ],
+  "Lass uns bald wieder treffen.": [
+   303.68,
+   305.44
+  ]
+ }
+}
