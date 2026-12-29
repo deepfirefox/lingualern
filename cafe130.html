@@ -223,12 +223,13 @@ function whenSpeechDone(cb){if(!_saying&&!_sayQueue.length)cb();else _speechWait
 function sayPair(social,text,lang,who,mood,el){if(social)say(social,lang,who,mood,el,null,true);say(text,lang,who,mood,el,null,true)}
 function cafe130Play(text,lang,who,el,finish){let m133=(typeof CAFE133_AUDIO!=="undefined")?CAFE133_AUDIO[lang+"-"+who]:null;let use133=!!(m133&&m133[text]);let m=use133?m133:CAFE130_AUDIO[lang+"-"+who];if(!m||!m[text])return false;
  try{clearTimeout(_cafeTimer);if(_cafeAudio){try{_cafeAudio.pause()}catch(e){}}
-  _cafeAudio=new Audio((use133?"cafe133-":"cafe130-")+lang+"-"+who+".mp3");_cafeAudio.preload="auto";
+  _cafeAudio=new Audio((location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+(use133?"cafe133-":"cafe130-")+lang+"-"+who+".mp3");_cafeAudio.preload="auto";
   let seg=m[text];let seek=function(){try{_cafeAudio.currentTime=seg[0]}catch(e){}};
   if(_cafeAudio.readyState>=1)seek();else _cafeAudio.addEventListener("loadedmetadata",seek,{once:true});
   if(el)el.classList.add("speaking");_voiceState={tried:true,started:true,error:"",native:false};
+  let started=false;_cafeAudio.addEventListener("playing",function(){if(started)return;started=true;clearTimeout(_cafeTimer);_cafeTimer=setTimeout(function(){try{_cafeAudio.pause()}catch(e){}finish()},Math.max(300,(seg[1]-seg[0])*1000+120))},{once:true});
   let pr=_cafeAudio.play();if(pr&&pr.catch)pr.catch(function(){finish()});
-  _cafeTimer=setTimeout(function(){try{_cafeAudio.pause()}catch(e){}finish()},Math.max(300,(seg[1]-seg[0])*1000+120));
+  _cafeTimer=setTimeout(function(){if(!started)finish()},8000);
   return true}catch(e){return false}}
 function say(text,lang,who,mood,el,after,queue){
  who=who||"mila";
