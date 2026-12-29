@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Das Café der tausend Worte – Vorschau</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#160d1e;color:#fff7e8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{display:flex;flex-direction:column;min-height:100dvh}
+#stage{position:relative;width:100%;aspect-ratio:4/3;background:#2a1830;overflow:hidden;flex:none}
+#scene{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.dusk{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(38,24,84,.10),transparent 35%,transparent 72%,rgba(20,8,28,.16));mix-blend-mode:multiply}
+.spark{position:absolute;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle,#fffbe8 0,#ffd977 45%,rgba(255,190,80,0) 72%);pointer-events:none;animation:tw 2.6s ease-in-out infinite;filter:drop-shadow(0 0 6px #ffcf7a)}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.55)}50%{opacity:1;transform:scale(1.25)}}
+#candle{position:absolute;left:49.6%;top:69.5%;width:9%;height:12%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,130,.55),rgba(255,170,60,.18) 45%,transparent 70%);pointer-events:none;animation:flick 1.7s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.65;transform:translate(-50%,-50%) scale(1)}45%{opacity:1;transform:translate(-51%,-52%) scale(1.08)}70%{opacity:.8;transform:translate(-49%,-50%) scale(.96)}}
+.steam{position:absolute;width:3.2%;height:13%;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.5),transparent 68%);filter:blur(3px);pointer-events:none;animation:rise 3.4s ease-in-out infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(8%) scaleX(1)}35%{opacity:.75}100%{opacity:0;transform:translateY(-46%) translateX(18%) scaleX(1.5)}}
+.hot{position:absolute;border:3px solid transparent;background:transparent;border-radius:50%;cursor:pointer;padding:0}
+.hot.on{border-color:rgba(255,217,119,.0)}.hot.on:hover,.hot.on:focus{border-color:#ffd977;background:rgba(255,217,119,.18)}
+#panel{flex:1;padding:14px 16px 92px;max-width:860px;width:100%;margin:0 auto}
+h1{font-size:clamp(22px,5vw,34px);margin:4px 0 2px;color:#ffe9b8}.sub{opacity:.85;margin:0 0 12px}
+.card{background:linear-gradient(160deg,rgba(84,45,74,.92),rgba(43,25,58,.96));border:1px solid rgba(255,217,150,.35);border-radius:20px;padding:16px;box-shadow:0 12px 34px rgba(0,0,0,.35)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}select,button{font:inherit}
+select{background:#2c1b3d;color:#fff7e8;border:1px solid #a97c50;border-radius:12px;padding:10px}
+.btn{display:block;width:100%;text-align:left;margin:9px 0;padding:14px 16px;border-radius:16px;border:1px solid rgba(255,217,150,.4);background:rgba(255,244,214,.08);color:#fff7e8;cursor:pointer;font-size:17px}
+.btn:hover{background:rgba(255,217,150,.2)}.btn.good{background:#2e7d4f;border-color:#9be3b2}.btn.bad{background:#8c3b46;border-color:#ffb3ab}
+.main{background:linear-gradient(135deg,#e8a34c,#c95d7b);border:0;color:white;font-weight:700;text-align:center}
+.chap{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.chap button{padding:13px;border-radius:16px;border:1px solid rgba(255,217,150,.35);background:rgba(255,244,214,.07);color:#fff7e8;cursor:pointer;text-align:left}
+.chap button:disabled{opacity:.45;cursor:default}.stars{color:#ffd977;letter-spacing:2px}
+.bubble{background:#fff7e8;color:#3a2430;border-radius:18px;padding:13px 15px;font-size:18px;margin:10px 0;position:relative}
+.bubble b{color:#9a4a6b}.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;opacity:.95}
+.pill{background:rgba(255,217,150,.16);border:1px solid rgba(255,217,150,.35);padding:5px 11px;border-radius:999px}
+.word{display:inline-block;margin:5px;padding:11px 14px;border-radius:13px;border:1px solid #d9a05b;background:#3a2547;color:#fff7e8;cursor:pointer;font-size:17px}
+.word:disabled{opacity:.3}.built{min-height:52px;border:2px dashed rgba(255,217,150,.5);border-radius:14px;padding:8px;margin:10px 0;font-size:18px}
+.fb{border-radius:14px;padding:12px 14px;margin:12px 0;display:none}.fb.ok{display:block;background:rgba(46,125,79,.35);border:1px solid #9be3b2}.fb.no{display:block;background:rgba(160,70,70,.32);border:1px solid #ffb3ab}
+#bar{position:fixed;left:0;right:0;bottom:0;background:rgba(24,13,34,.96);border-top:1px solid rgba(255,217,150,.3);display:flex;justify-content:space-around;padding:6px 2px calc(6px + env(safe-area-inset-bottom));z-index:5}
+#bar div{text-align:center;font-size:11px;opacity:.65;min-width:44px}#bar .act{opacity:1;color:#ffd977;font-weight:700}
+#bar img{width:34px;height:34px;object-fit:contain;display:block;margin:0 auto 1px;border-radius:9px}
+#bar .dot{width:34px;height:34px;margin:0 auto 1px;border-radius:50%;background:rgba(255,244,214,.14);display:flex;align-items:center;justify-content:center;font-size:16px}
+@media(min-width:900px) and (orientation:landscape){#app{flex-direction:row}#stage{width:64%;height:100dvh;aspect-ratio:auto}#scene{object-fit:cover}#panel{overflow-y:auto;height:100dvh}}
+
+/* --- V2: Antwort-Design, Stimmen, kein Refresh --- */
+.prompt{font-size:18px;font-weight:700;color:#ffe9b8;margin:14px 2px 4px}
+.answers{display:grid;gap:12px;margin:12px 0}
+.ans{position:relative;display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:15px 16px 15px 14px;border-radius:22px 22px 22px 7px;border:2px solid rgba(255,255,255,.35);color:#fff;cursor:pointer;font-size:18px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,opacity .18s ease;animation:ansIn .45s cubic-bezier(.2,1.4,.4,1) both}
+.ans:nth-child(2){animation-delay:.07s}.ans:nth-child(3){animation-delay:.14s}
+@keyframes ansIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.ans.v0{background:linear-gradient(135deg,#c95d7b,#e8a34c)}
+.ans.v1{background:linear-gradient(135deg,#0f766e,#2ec4c9)}
+.ans.v2{background:linear-gradient(135deg,#6d4ac8,#b565a7)}
+.ans.v3{background:linear-gradient(135deg,#b45309,#84cc16)}
+.ans::after{content:"";position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);transition:left .55s ease;pointer-events:none}
+.ans:hover{transform:translateY(-2px) scale(1.012);box-shadow:0 16px 32px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.4)}
+.ans:hover::after,.ans.speaking::after{left:115%}
+.ans:active{transform:scale(.985)}
+.ans .medal{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.24);border:1.5px solid rgba(255,255,255,.6);font-size:21px;box-shadow:inset 0 2px 6px rgba(255,255,255,.35),0 4px 10px rgba(0,0,0,.25)}
+.ans .txt{flex:1;line-height:1.35;font-weight:650;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.ans .moodtag{position:absolute;top:7px;right:12px;font-size:11px;letter-spacing:.04em;opacity:.85;font-style:italic}
+.ans .spk{flex:none;font-size:20px;opacity:.95}
+.eq{display:none;gap:3px;align-items:flex-end;height:19px;flex:none}
+.eq i{width:4px;height:8px;background:#fff;border-radius:2px;animation:eqb .65s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}.eq i:nth-child(4){animation-delay:.45s}
+@keyframes eqb{0%,100%{height:6px}50%{height:18px}}
+.speaking .eq{display:flex}.speaking .spk{display:none}
+.ans.speaking{filter:brightness(1.13);outline:3px solid rgba(255,233,184,.85);outline-offset:2px}
+.ans.good{outline:3px solid #9be3b2;filter:brightness(1.1)}
+.ans.bad{filter:grayscale(.55) brightness(.75);opacity:.65}
+.ans.dim{opacity:.45;filter:saturate(.55)}
+.ans:disabled{cursor:default}
+.bubble{cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.bubble:hover{transform:translateY(-1px)}
+.bubble.mila{background:linear-gradient(150deg,#fff7e8,#ffe3ec);border-left:6px solid #0f766e}
+.bubble.finn{background:linear-gradient(150deg,#fff7e8,#ffe8c7);border-left:6px solid #e8762d}
+.bubble .who{display:inline-block;font-weight:800;color:#9a4a6b;margin-right:6px}
+.bubble.finn .who{color:#c2571b}
+.bubble .moodtag{float:right;font-size:12px;font-style:italic;opacity:.65;color:#3a2430}
+.bubble .spk{float:right;margin-left:8px}
+.bubble .eq{float:right;margin-left:8px}
+.ans{padding-top:25px}
+.bubble.speaking{outline:3px solid rgba(255,217,119,.9);outline-offset:2px}
+.listen{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:10px 0;padding:14px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.4);background:linear-gradient(135deg,#0f766e,#2ec4c9);color:#fff;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.35);transition:transform .15s ease,filter .15s ease}
+.listen.finn{background:linear-gradient(135deg,#e8762d,#e8a34c)}
+.listen:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.listen.speaking{outline:3px solid rgba(255,233,184,.85);outline-offset:2px}
+.word{border-width:2px;font-weight:700;box-shadow:0 6px 14px rgba(0,0,0,.3);transition:transform .18s ease,opacity .25s ease,filter .18s ease}
+.word:hover{transform:translateY(-2px) rotate(0deg)!important;filter:brightness(1.12)}
+.word.v0{background:linear-gradient(135deg,#c95d7b,#e8a34c);color:#fff}
+.word.v1{background:linear-gradient(135deg,#0f766e,#2ec4c9);color:#fff}
+.word.v2{background:linear-gradient(135deg,#6d4ac8,#b565a7);color:#fff}
+.word.v3{background:linear-gradient(135deg,#92400e,#d97706);color:#fff}
+.word.used{opacity:0;transform:scale(.55);pointer-events:none}
+.word.speaking{outline:3px solid rgba(255,233,184,.9);outline-offset:2px}
+.built{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:linear-gradient(160deg,rgba(122,72,40,.55),rgba(62,36,52,.75));border:2px dashed rgba(255,217,150,.65)}
+.built .ph{opacity:.65;font-style:italic;font-size:15px}
+.chip{display:inline-block;padding:9px 13px;border-radius:13px;background:linear-gradient(135deg,#fff3d6,#ffd977);color:#4a2c14;font-weight:800;cursor:pointer;border:1.5px solid #e8a34c;box-shadow:0 5px 12px rgba(0,0,0,.3);animation:chipIn .35s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes chipIn{from{opacity:0;transform:translateY(10px) scale(.8)}to{opacity:1;transform:none}}
+.fly{position:fixed;z-index:50;pointer-events:none;padding:9px 13px;border-radius:13px;background:linear-gradient(135deg,#fff3d6,#ffd977);color:#4a2c14;font-weight:800;border:1.5px solid #e8a34c;box-shadow:0 12px 24px rgba(0,0,0,.4);transition:all .55s cubic-bezier(.3,1.2,.4,1)}
+.burst{position:fixed;z-index:50;pointer-events:none;color:#ffd977;font-size:20px;text-shadow:0 0 10px #ff9ec4;animation:burstUp 1.1s ease-out both}
+@keyframes burstUp{from{opacity:1;transform:translateY(0) scale(.8)}to{opacity:0;transform:translateY(-90px) scale(1.35) rotate(18deg)}}
+.fb{animation:fbIn .35s ease both}
+@keyframes fbIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.voicerow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.voicerow .listen{flex:1;min-width:150px;margin:0}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffd977;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.spark,.steam,#candle,.ans,.chip,.fb{animation:none}.eq i{animation:none}}
+/* --- V3: fluessiges Einsetzen, Auto-Weiter, Stimmen-Diagnose --- */
+*{ -webkit-tap-highlight-color:transparent }
+button{touch-action:manipulation}
+.built{min-height:66px;align-content:flex-start}
+.word{transition:transform .16s ease,opacity .18s ease,filter .16s ease;will-change:transform}
+.word.used{opacity:0;transform:scale(.6);pointer-events:none}
+.chip{animation:none;transition:transform .16s ease,opacity .16s ease;will-change:transform}
+.chip.pop{animation:chipPop .32s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes chipPop{from{transform:scale(.75)}60%{transform:scale(1.08)}to{transform:scale(1)}}
+.chip.wait{visibility:hidden}
+.fly{transition:none;will-change:transform,opacity;margin:0}
+.built.shake{animation:trayShake .4s ease}
+@keyframes trayShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}55%{transform:translateX(5px)}80%{transform:translateX(-3px)}}
+.autowrap{margin-top:10px;font-size:14px;opacity:.92}
+.autobar{height:6px;border-radius:99px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:6px}
+.autobar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#ffd977,#ff9ec4);animation:autoFill linear forwards}
+@keyframes autoFill{from{width:0}to{width:100%}}
+.voicestatus{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(20,12,30,.55);border:1px solid rgba(255,217,150,.35);font-size:14px;line-height:1.55}
+.voicestatus b{color:#ffe9b8}
+@media(prefers-reduced-motion:reduce){.chip.pop,.built.shake,.autobar i{animation:none}}
+#bar{display:none!important}#panel{padding-bottom:24px!important}</style></head><body><div id="app">
+<div id="stage"><img id="scene" alt="Finn und Mila im Abendcafé" src="cafe130-scene.webp"><div class="dusk"></div><div id="candle"></div>
+<div class="steam" style="left:36.5%;top:52%"></div><div class="steam" style="left:58.5%;top:52%;animation-delay:1.4s"></div>
+<div id="sparks"></div><div id="hots"></div></div>
+<main id="panel"></main></div>
+<nav id="bar"></nav>
+<script>
+"use strict";
+const LANGS={de:"Deutsch",en:"English",es:"Español",id:"Bahasa Indonesia",ja:"日本語",fr:"Français",it:"Italiano"};
+const UI={de:{start:"Kapitel wählen",hearts:"Herzfunken",listen:"Anhören",next:"Weiter",check:"Prüfen",clear:"Zurücksetzen",right:"Richtig! Mila lacht und die Kerze leuchtet heller.",wrong:"Fast! Ein lustiges Missverständnis – versuch es noch einmal.",hint:"Tipp",speak:"Sprich den Satz nach",mic:"Mit Mikrofon sprechen",nomic:"Ohne Mikrofon weiter",tapobj:"Tippe den Gegenstand im Bild an:",build:"Baue den Satz in der richtigen Reihenfolge:",choose:"Was sagt Finn am besten?",hear:"Mila sagt etwas. Was meint sie?",detective:"Finn sagt etwas Falsches. Korrigiere ihn!",done:"Kapitel geschafft!",album:"Erinnerungsstück",back:"Zu den Kapiteln",ispeak:"Ich spreche",ilearn:"Ich lerne",locked:"Erst das Kapitel davor schaffen"},
+en:{start:"Choose a chapter",hearts:"Heart sparks",listen:"Listen",next:"Next",check:"Check",clear:"Reset",right:"Right! Mila laughs and the candle glows brighter.",wrong:"Almost! A funny misunderstanding – try again.",hint:"Hint",speak:"Repeat the sentence",mic:"Speak with microphone",nomic:"Continue without microphone",tapobj:"Tap the object in the picture:",build:"Build the sentence in the right order:",choose:"What should Finn say?",hear:"Mila says something. What does she mean?",detective:"Finn says something wrong. Correct him!",done:"Chapter complete!",album:"Keepsake",back:"Back to chapters",ispeak:"I speak",ilearn:"I learn",locked:"Finish the previous chapter first"}};
+function ui(k){return (UI[S.src]||UI.en)[k]||UI.en[k]||k}
+const CH=[
+{t:{de:"Ankommen",en:"Arriving",es:"Llegada",id:"Kedatangan",ja:"到着",fr:"Arrivée",it:"Arrivo"},p:[
+{de:"Guten Abend!",en:"Good evening!",es:"¡Buenas tardes!",id:"Selamat malam!",ja:"こんばんは！",fr:"Bonsoir !",it:"Buonasera!"},
+{de:"Schön, dich zu sehen.",en:"Nice to see you.",es:"Qué bien verte.",id:"Senang bertemu denganmu.",ja:"会えてうれしいです。",fr:"Content de te voir.",it:"Felice di vederti."},
+{de:"Ich heiße Finn.",en:"My name is Finn.",es:"Me llamo Finn.",id:"Namaku Finn.",ja:"私はフィンです。",fr:"Je m'appelle Finn.",it:"Mi chiamo Finn."},
+{de:"Wie heißt du?",en:"What is your name?",es:"¿Cómo te llamas?",id:"Siapa namamu?",ja:"お名前は？",fr:"Comment t'appelles-tu ?",it:"Come ti chiami?"}]},
+{t:{de:"Bestellen",en:"Ordering",es:"Pedir",id:"Memesan",ja:"注文",fr:"Commander",it:"Ordinare"},p:[
+{de:"Ich hätte gern einen Tee.",en:"I would like a tea.",es:"Quisiera un té.",id:"Saya mau teh.",ja:"お茶をください。",fr:"Je voudrais un thé.",it:"Vorrei un tè."},
+{de:"Bitte ein Stück Kuchen.",en:"A piece of cake, please.",es:"Un trozo de pastel, por favor.",id:"Seiris kue, tolong.",ja:"ケーキを一切れください。",fr:"Une part de gâteau, s'il vous plaît.",it:"Una fetta di torta, per favore."},
+{de:"Was empfiehlst du?",en:"What do you recommend?",es:"¿Qué recomiendas?",id:"Apa rekomendasimu?",ja:"おすすめは何ですか？",fr:"Que recommandes-tu ?",it:"Cosa consigli?"},
+{de:"Die Rechnung, bitte.",en:"The bill, please.",es:"La cuenta, por favor.",id:"Minta tagihannya.",ja:"お会計をお願いします。",fr:"L'addition, s'il vous plaît.",it:"Il conto, per favore."}]},
+{t:{de:"Kennenlernen",en:"Getting to know you",es:"Conocerse",id:"Berkenalan",ja:"知り合う",fr:"Se connaître",it:"Conoscersi"},p:[
+{de:"Woher kommst du?",en:"Where do you come from?",es:"¿De dónde eres?",id:"Kamu berasal dari mana?",ja:"どこから来ましたか？",fr:"D'où viens-tu ?",it:"Di dove sei?"},
+{de:"Ich liebe Geschichten.",en:"I love stories.",es:"Me encantan las historias.",id:"Aku suka cerita.",ja:"物語が大好きです。",fr:"J'adore les histoires.",it:"Adoro le storie."},
+{de:"Was ist dein Hobby?",en:"What is your hobby?",es:"¿Cuál es tu afición?",id:"Apa hobimu?",ja:"趣味は何ですか？",fr:"Quel est ton passe-temps ?",it:"Qual è il tuo hobby?"},
+{de:"Erzähl mir mehr.",en:"Tell me more.",es:"Cuéntame más.",id:"Ceritakan lebih banyak.",ja:"もっと聞かせて。",fr:"Raconte-moi la suite.",it:"Raccontami di più."}]},
+{t:{de:"Missgeschick",en:"The mishap",es:"El percance",id:"Kecelakaan kecil",ja:"小さな失敗",fr:"Le petit accident",it:"Il piccolo incidente"},p:[
+{de:"Entschuldigung, der Tee!",en:"Sorry, the tea!",es:"¡Perdón, el té!",id:"Maaf, tehnya!",ja:"ごめんなさい、お茶が！",fr:"Pardon, le thé !",it:"Scusa, il tè!"},
+{de:"Kein Problem.",en:"No problem.",es:"No hay problema.",id:"Tidak apa-apa.",ja:"大丈夫です。",fr:"Pas de problème.",it:"Nessun problema."},
+{de:"Kann ich helfen?",en:"Can I help?",es:"¿Puedo ayudar?",id:"Bolehkah aku membantu?",ja:"手伝いましょうか？",fr:"Je peux aider ?",it:"Posso aiutare?"},
+{de:"Alles ist gut.",en:"Everything is fine.",es:"Todo está bien.",id:"Semuanya baik-baik saja.",ja:"もう大丈夫です。",fr:"Tout va bien.",it:"Va tutto bene."}]},
+{t:{de:"Reisegeschichten",en:"Travel stories",es:"Historias de viaje",id:"Cerita perjalanan",ja:"旅の話",fr:"Histoires de voyage",it:"Storie di viaggio"},p:[
+{de:"Ich war am Meer.",en:"I was at the sea.",es:"Estuve en el mar.",id:"Aku pernah ke laut.",ja:"海へ行きました。",fr:"J'étais à la mer.",it:"Sono stato al mare."},
+{de:"Die Reise war lang.",en:"The journey was long.",es:"El viaje fue largo.",id:"Perjalanannya panjang.",ja:"旅は長かったです。",fr:"Le voyage était long.",it:"Il viaggio è stato lungo."},
+{de:"Wir fuhren mit dem Zug.",en:"We travelled by train.",es:"Viajamos en tren.",id:"Kami naik kereta.",ja:"電車で行きました。",fr:"Nous avons pris le train.",it:"Abbiamo preso il treno."},
+{de:"Der Ort war wunderschön.",en:"The place was beautiful.",es:"El lugar era precioso.",id:"Tempatnya sangat indah.",ja:"とても美しい場所でした。",fr:"L'endroit était magnifique.",it:"Il posto era bellissimo."}]},
+{t:{de:"Träume",en:"Dreams",es:"Sueños",id:"Mimpi",ja:"夢",fr:"Rêves",it:"Sogni"},p:[
+{de:"Ich möchte die Welt sehen.",en:"I want to see the world.",es:"Quiero ver el mundo.",id:"Aku ingin melihat dunia.",ja:"世界を見たいです。",fr:"Je veux voir le monde.",it:"Voglio vedere il mondo."},
+{de:"Morgen wird ein guter Tag.",en:"Tomorrow will be a good day.",es:"Mañana será un buen día.",id:"Besok akan menjadi hari yang baik.",ja:"明日はいい日になります。",fr:"Demain sera une belle journée.",it:"Domani sarà una bella giornata."},
+{de:"Ich träume von Sternen.",en:"I dream of stars.",es:"Sueño con las estrellas.",id:"Aku bermimpi tentang bintang.",ja:"星の夢を見ます。",fr:"Je rêve d'étoiles.",it:"Sogno le stelle."},
+{de:"Was wünschst du dir?",en:"What do you wish for?",es:"¿Qué deseas?",id:"Apa harapanmu?",ja:"何を願いますか？",fr:"Que souhaites-tu ?",it:"Cosa desideri?"}]},
+{t:{de:"Spaziergang im Gespräch",en:"A walk in words",es:"Paseo en palabras",id:"Jalan-jalan dalam kata",ja:"言葉の散歩",fr:"Promenade en paroles",it:"Passeggiata in parole"},p:[
+{de:"Der Abend ist wunderschön.",en:"The evening is beautiful.",es:"La tarde es preciosa.",id:"Malam ini sangat indah.",ja:"美しい夕べですね。",fr:"La soirée est magnifique.",it:"La serata è bellissima."},
+{de:"Deine Geschichten sind toll.",en:"Your stories are wonderful.",es:"Tus historias son maravillosas.",id:"Ceritamu luar biasa.",ja:"あなたの物語は素敵です。",fr:"Tes histoires sont merveilleuses.",it:"Le tue storie sono meravigliose."},
+{de:"Gehen wir spazieren?",en:"Shall we go for a walk?",es:"¿Vamos a pasear?",id:"Mau jalan-jalan?",ja:"散歩に行きましょうか？",fr:"On va se promener ?",it:"Andiamo a passeggiare?"},
+{de:"Die Lichter funkeln.",en:"The lights are sparkling.",es:"Las luces brillan.",id:"Lampu-lampunya berkelap-kelip.",ja:"灯りがきらめいています。",fr:"Les lumières scintillent.",it:"Le luci scintillano."}]},
+{t:{de:"Abschied",en:"Farewell",es:"Despedida",id:"Perpisahan",ja:"お別れ",fr:"Au revoir",it:"Saluti"},p:[
+{de:"Danke für den Abend.",en:"Thank you for the evening.",es:"Gracias por la tarde.",id:"Terima kasih untuk malam ini.",ja:"素敵な夜をありがとう。",fr:"Merci pour cette soirée.",it:"Grazie per la serata."},
+{de:"Bis bald!",en:"See you soon!",es:"¡Hasta pronto!",id:"Sampai jumpa lagi!",ja:"また会いましょう！",fr:"À bientôt !",it:"A presto!"},
+{de:"Treffen wir uns wieder?",en:"Shall we meet again?",es:"¿Nos vemos otra vez?",id:"Maukah kita bertemu lagi?",ja:"また会えますか？",fr:"On se revoit ?",it:"Ci rivediamo?"},
+{de:"Gute Nacht, Mila.",en:"Good night, Mila.",es:"Buenas noches, Mila.",id:"Selamat malam, Mila.",ja:"おやすみなさい、ミラ。",fr:"Bonne nuit, Mila.",it:"Buonanotte, Mila."}]}];
+const OBJ=[
+{k:"spoon",x:33,y:75,w:9,h:6,n:{de:"der Löffel",en:"the spoon",es:"la cuchara",id:"sendok",ja:"スプーン",fr:"la cuillère",it:"il cucchiaio"}},
+{k:"cup",x:38,y:68,w:11,h:10,n:{de:"die Tasse",en:"the cup",es:"la taza",id:"cangkir",ja:"カップ",fr:"la tasse",it:"la tazza"}},
+{k:"candle",x:49.6,y:69,w:7,h:10,n:{de:"die Kerze",en:"the candle",es:"la vela",id:"lilin",ja:"ろうそく",fr:"la bougie",it:"la candela"}},
+{k:"cake",x:50,y:79,w:16,h:9,n:{de:"das Gebäck",en:"the pastry",es:"el pastel",id:"kue",ja:"お菓子",fr:"la pâtisserie",it:"il dolce"}},
+{k:"flower",x:49,y:59,w:10,h:11,n:{de:"die Blumen",en:"the flowers",es:"las flores",id:"bunga",ja:"花",fr:"les fleurs",it:"i fiori"}},
+{k:"napkin",x:64,y:77,w:11,h:7,n:{de:"die Serviette",en:"the napkin",es:"la servilleta",id:"serbet",ja:"ナプキン",fr:"la serviette",it:"il tovagliolo"}}];
+let S={src:"de",tgt:"en",hearts:0,stars:{},unlocked:1};try{let _p=JSON.parse(localStorage.getItem("lingualern-v1")||"{}");if(_p.src)S.src=_p.src;if(_p.tgt)S.tgt=_p.tgt}catch(e){}
+try{Object.assign(S,JSON.parse(localStorage.getItem("cafe-preview")||"{}"))}catch(e){}
+let cur=null,task=0,errors=0,streak=0,built=[],hotCb=null,_solved=false,_busy=false;
+const $=id=>document.getElementById(id),panel=$("panel");
+function save(){try{localStorage.setItem("cafe-preview",JSON.stringify(S))}catch(e){}}
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+/* Stimmen: Finn = jugendlich-warm, Mila = charmant-weiblich; Stimmung aendert Tonhoehe/Tempo/Lautstaerke */
+const LOC={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"};
+const MOOD={
+ begeistert:{p:.14,r:.07,v:1,de:"begeistert",en:"excited"},
+ warm:{p:.04,r:-.03,v:.97,de:"warm",en:"warm"},
+ schuechtern:{p:.07,r:-.13,v:.8,de:"schüchtern",en:"shy"},
+ neugierig:{p:.1,r:.02,v:.95,de:"neugierig",en:"curious"},
+ hoeflich:{p:.02,r:-.06,v:.92,de:"höflich",en:"polite"},
+ traeumerisch:{p:.05,r:-.11,v:.88,de:"träumerisch",en:"dreamy"},
+ staunend:{p:.12,r:-.05,v:.95,de:"staunend",en:"amazed"},
+ sanft:{p:.03,r:-.1,v:.85,de:"sanft",en:"gentle"},
+ nachdenklich:{p:-.02,r:-.09,v:.9,de:"nachdenklich",en:"thoughtful"}};
+const MOODMAP=[["begeistert","warm","schuechtern","neugierig"],["hoeflich","begeistert","neugierig","hoeflich"],["neugierig","begeistert","neugierig","warm"],["schuechtern","warm","warm","warm"],["traeumerisch","nachdenklich","begeistert","staunend"],["traeumerisch","warm","traeumerisch","neugierig"],["warm","begeistert","schuechtern","staunend"],["warm","begeistert","schuechtern","sanft"]];
+function moodFor(ph){if(cur===null||!ph)return"warm";let i=CH[cur].p.indexOf(ph);return MOODMAP[cur][i<0?1:i]||"warm"}
+function moodLabel(m){return (MOOD[m]||MOOD.warm)[S.src==="de"?"de":"en"]}
+const PRAISE={de:"Wunderbar, Finn!",en:"Wonderful, Finn!",es:"¡Maravilloso, Finn!",id:"Luar biasa, Finn!",ja:"すごい、フィン！",fr:"Magnifique, Finn !",it:"Meraviglioso, Finn!"};
+const GENTLE={de:"Fast! Versuch es noch einmal.",en:"Almost! Try again.",es:"¡Casi! Inténtalo otra vez.",id:"Hampir! Coba lagi ya.",ja:"惜しい！もう一度どうぞ。",fr:"Presque ! Essaie encore.",it:"Quasi! Riprova."};
+let _voices=[];
+function loadVoices(){try{_voices=speechSynthesis.getVoices()||[]}catch(e){_voices=[]}}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=()=>{loadVoices();updateVoiceStatus()}}
+document.addEventListener("pointerdown",()=>{try{speechSynthesis.resume();loadVoices()}catch(e){}},{once:true});
+function pickVoice(lang,who){
+ let loc=LOC[lang]||"en-GB",pre=loc.slice(0,2);
+ let cand=_voices.filter(v=>(v.lang||"").toLowerCase().startsWith(pre));
+ if(!cand.length)cand=_voices.slice();
+ let fem=/female|frau|zira|samantha|victoria|karen|moira|fiona|amelie|amélie|alice|elsa|katja|marlene|lucia|paulina|yuki|kyoko|damayanti/i;
+ let mal=/male|mann|david|daniel|markus|stefan|george|arthur|thomas|jorge|diego|luca|ichiro|otoya/i;
+ let score=v=>{let n=(v.name||"")+" "+(v.lang||"");let sc=0;
+  if((v.lang||"").toLowerCase()===loc.toLowerCase())sc+=40;
+  if(/natural|neural|premium|enhanced/i.test(n))sc+=25;
+  if(/google|microsoft/i.test(n))sc+=12;
+  if(who==="mila"&&fem.test(n))sc+=30;
+  if(who==="finn"&&mal.test(n))sc+=18;
+  if(who==="mila"&&mal.test(n))sc-=25;
+  if(v.default)sc+=4;return sc};
+ cand.sort((a,b)=>score(b)-score(a));return cand[0]||null}
+let _sayTimer=null,_voiceState={tried:false,started:false,error:"",native:false};
+function nativeBridge(){try{return window.AndroidBridge||null}catch(e){return null}}
+function updateVoiceStatus(){let el=$("voiceStatus");if(!el)return;loadVoices();
+ let sup="speechSynthesis" in window,nb=nativeBridge();
+ let fv=pickVoice(S.tgt,"finn"),mv=pickVoice(S.tgt,"mila");
+ let lines=[];
+ if(nb&&nb.speakText)lines.push("✅ <b>App-Stimmen aktiv</b> (Android-Sprachbrücke wie in LinguaLern).");
+ else if(!sup)lines.push("⚠️ <b>Diese Vorschau-Umgebung gibt keine Sprachausgabe frei</b> (speechSynthesis fehlt). Das liegt an der Vorschau über Muse, nicht an deinem Handy.");
+ else if(!_voices.length)lines.push("⚠️ <b>0 Stimmen gefunden.</b> Die Vorschau-Umgebung (WebView über Muse) stellt keine Stimmen bereit – auf deinem Handy selbst sind sehr wahrscheinlich Stimmen vorhanden. In der echten App spricht das Café über die Android-Stimmen wie der Rest von LinguaLern.");
+ else lines.push("✅ <b>"+_voices.length+" Stimmen gefunden.</b> Finn: "+esc(fv?fv.name+" ("+fv.lang+")":"–")+" · Mila: "+esc(mv?mv.name+" ("+mv.lang+")":"–"));
+ if(_voiceState.tried&&!_voiceState.started&&sup&&_voices.length)lines.push("⚠️ Letzter Sprechversuch wurde von der Umgebung blockiert"+(_voiceState.error?" ("+esc(_voiceState.error)+")":"")+". Tippe oben auf „Finn hören“ / „Mila hören“ zum Testen.");
+ if(_voiceState.started)lines.push("🔊 Letzter Sprechversuch: Stimme ist gestartet.");
+ el.innerHTML=lines.join("<br>")}
+const CAFE130_AUDIO={"de-finn": {"Guten Abend!": [0.0, 1.2], "Schön, dich zu sehen.": [1.6, 3.24], "Ich heiße Finn.": [3.64, 5.04], "Wie heißt du?": [5.44, 6.72], "Ich hätte gern einen Tee.": [7.12, 9.16], "Bitte ein Stück Kuchen.": [9.56, 11.72], "Was empfiehlst du?": [12.12, 13.64], "Die Rechnung, bitte.": [14.04, 15.76], "Woher kommst du?": [16.16, 17.88], "Ich liebe Geschichten.": [18.28, 20.12], "Was ist dein Hobby?": [20.52, 22.4], "Erzähl mir mehr.": [22.8, 24.12], "Entschuldigung, der Tee!": [24.52, 26.56], "Kein Problem.": [26.96, 28.12], "Kann ich helfen?": [28.52, 29.96], "Alles ist gut.": [30.36, 31.76], "Ich war am Meer.": [32.16, 34.04], "Die Reise war lang.": [34.44, 36.72], "Wir fuhren mit dem Zug.": [37.12, 39.56], "Der Ort war wunderschön.": [39.96, 42.36], "Ich möchte die Welt sehen.": [42.76, 44.92], "Morgen wird ein guter Tag.": [45.32, 47.72], "Ich träume von Sternen.": [48.12, 50.32], "Was wünschst du dir?": [50.72, 52.44], "Der Abend ist wunderschön.": [52.84, 55.0], "Deine Geschichten sind toll.": [55.4, 57.72], "Gehen wir spazieren?": [58.12, 59.92], "Die Lichter funkeln.": [60.32, 62.36], "Danke für den Abend.": [62.76, 64.76], "Bis bald!": [65.16, 66.48], "Treffen wir uns wieder?": [66.88, 68.52], "Gute Nacht, Mila.": [68.92, 70.6], "Wunderbar, Finn!": [71.0, 72.56], "Fast! Versuch es noch einmal.": [72.96, 75.08], "der Löffel": [75.48, 76.8], "die Tasse": [77.2, 78.24], "die Kerze": [78.64, 80.0], "das Gebäck": [80.4, 81.64], "die Blumen": [82.04, 83.2], "die Serviette": [83.6, 85.12]}, "de-mila": {"Guten Abend!": [0.0, 1.36], "Schön, dich zu sehen.": [1.76, 3.2], "Ich heiße Finn.": [3.6, 4.84], "Wie heißt du?": [5.24, 6.44], "Ich hätte gern einen Tee.": [6.84, 8.88], "Bitte ein Stück Kuchen.": [9.28, 11.24], "Was empfiehlst du?": [11.64, 13.32], "Die Rechnung, bitte.": [13.72, 15.16], "Woher kommst du?": [15.56, 17.0], "Ich liebe Geschichten.": [17.4, 18.92], "Was ist dein Hobby?": [19.32, 20.92], "Erzähl mir mehr.": [21.32, 22.16], "Entschuldigung, der Tee!": [22.56, 24.48], "Kein Problem.": [24.88, 25.76], "Kann ich helfen?": [26.16, 27.0], "Alles ist gut.": [27.4, 28.28], "Ich war am Meer.": [28.68, 30.4], "Die Reise war lang.": [30.8, 32.2], "Wir fuhren mit dem Zug.": [32.6, 34.24], "Der Ort war wunderschön.": [34.64, 36.64], "Ich möchte die Welt sehen.": [37.04, 39.08], "Morgen wird ein guter Tag.": [39.48, 41.56], "Ich träume von Sternen.": [41.96, 43.96], "Was wünschst du dir?": [44.36, 46.0], "Der Abend ist wunderschön.": [46.4, 48.24], "Deine Geschichten sind toll.": [48.64, 50.52], "Gehen wir spazieren?": [50.92, 52.56], "Die Lichter funkeln.": [52.96, 54.28], "Danke für den Abend.": [54.68, 56.64], "Bis bald!": [57.04, 57.6], "Treffen wir uns wieder?": [58.0, 59.12], "Gute Nacht, Mila.": [59.52, 60.48], "Wunderbar, Finn!": [60.88, 61.88], "Fast! Versuch es noch einmal.": [62.28, 64.4], "der Löffel": [64.8, 65.92], "die Tasse": [66.32, 67.28], "die Kerze": [67.68, 68.88], "das Gebäck": [69.28, 70.24], "die Blumen": [70.64, 71.76], "die Serviette": [72.16, 73.52]}, "en-finn": {"Good evening!": [0.0, 1.6], "Nice to see you.": [2.0, 3.0], "My name is Finn.": [3.4, 4.92], "What is your name?": [5.32, 7.48], "I would like a tea.": [7.88, 9.92], "A piece of cake, please.": [10.32, 12.48], "What do you recommend?": [12.88, 14.64], "The bill, please.": [15.04, 16.64], "Where do you come from?": [17.04, 18.8], "I love stories.": [19.2, 21.12], "What is your hobby?": [21.52, 23.72], "Tell me more.": [24.12, 25.24], "Sorry, the tea!": [25.64, 27.32], "No problem.": [27.72, 28.64], "Can I help?": [29.04, 30.64], "Everything is fine.": [31.04, 33.36], "I was at the sea.": [33.76, 36.0], "The journey was long.": [36.4, 38.88], "We travelled by train.": [39.28, 41.36], "The place was beautiful.": [41.76, 44.24], "I want to see the world.": [44.64, 47.08], "Tomorrow will be a good day.": [47.48, 49.96], "I dream of stars.": [50.36, 52.68], "What do you wish for?": [53.08, 54.8], "The evening is beautiful.": [55.2, 58.04], "Your stories are wonderful.": [58.44, 60.88], "Shall we go for a walk?": [61.28, 63.24], "The lights are sparkling.": [63.64, 66.08], "Thank you for the evening.": [66.48, 67.88], "See you soon!": [68.28, 69.32], "Shall we meet again?": [69.72, 71.36], "Good night, Mila.": [71.76, 73.08], "Wonderful, Finn!": [73.48, 74.92], "Almost! Try again.": [75.32, 77.04], "the spoon": [77.44, 78.76], "the cup": [79.16, 80.2], "the candle": [80.6, 82.0], "the pastry": [82.4, 83.88], "the flowers": [84.28, 85.68], "the napkin": [86.08, 87.2]}, "en-mila": {"Good evening!": [0.0, 1.12], "Nice to see you.": [1.52, 2.48], "My name is Finn.": [2.88, 4.6], "What is your name?": [5.0, 6.88], "I would like a tea.": [7.28, 9.4], "A piece of cake, please.": [9.8, 11.72], "What do you recommend?": [12.12, 13.76], "The bill, please.": [14.16, 15.52], "Where do you come from?": [15.92, 17.72], "I love stories.": [18.12, 20.48], "What is your hobby?": [20.88, 22.88], "Tell me more.": [23.28, 24.28], "Sorry, the tea!": [24.68, 25.92], "No problem.": [26.32, 27.32], "Can I help?": [27.72, 29.24], "Everything is fine.": [29.64, 31.52], "I was at the sea.": [31.92, 33.88], "The journey was long.": [34.28, 36.24], "We travelled by train.": [36.64, 38.52], "The place was beautiful.": [38.92, 41.44], "I want to see the world.": [41.84, 44.36], "Tomorrow will be a good day.": [44.76, 47.08], "I dream of stars.": [47.48, 49.64], "What do you wish for?": [50.04, 51.88], "The evening is beautiful.": [52.28, 54.64], "Your stories are wonderful.": [55.04, 57.6], "Shall we go for a walk?": [58.0, 59.88], "The lights are sparkling.": [60.28, 62.6], "Thank you for the evening.": [63.0, 64.56], "See you soon!": [64.96, 65.92], "Shall we meet again?": [66.32, 68.24], "Good night, Mila.": [68.64, 69.96], "Wonderful, Finn!": [70.36, 71.68], "Almost! Try again.": [72.08, 73.84], "the spoon": [74.24, 75.64], "the cup": [76.04, 77.12], "the candle": [77.52, 78.64], "the pastry": [79.04, 80.64], "the flowers": [81.04, 82.28], "the napkin": [82.68, 83.92]}};let _cafeAudio=null,_cafeTimer=null;function cafe130Play(text,lang,who,el,finish){let m=CAFE130_AUDIO[lang+"-"+who];if(!m||!m[text])return false;try{if(_cafeAudio){_cafeAudio.pause()}clearTimeout(_cafeTimer);_cafeAudio=new Audio("cafe130-"+lang+"-"+who+".mp3");_cafeAudio.currentTime=m[text][0];if(el)el.classList.add("speaking");_voiceState={tried:true,started:true,error:"",native:false};let pr=_cafeAudio.play();if(pr&&pr.catch)pr.catch(function(){finish()});_cafeTimer=setTimeout(function(){try{_cafeAudio.pause()}catch(e){}finish()},Math.max(300,(m[text][1]-m[text][0])*1000+80));return true}catch(e){return false}}
+function say(text,lang,who,mood,el,after,queue){
+ who=who||"mila";mood=mood||"warm";
+ let done=false;let finish=()=>{if(done)return;done=true;if(el)el.classList.remove("speaking");if(after)after()};
+ if(!text){finish();return}
+ if(cafe130Play(String(text),lang,who,el,finish))return;
+ /* In der echten App: native Android-Stimmen wie im Rest von LinguaLern */
+ let nb=nativeBridge();
+ if(nb&&nb.speakText){try{_voiceState={tried:true,started:true,error:"",native:true};
+   if(el)el.classList.add("speaking");
+   if(nb.speakTextVoice)nb.speakTextVoice(String(text),LOC[lang]||"en-GB",0,who==="mila"?"female":"male");
+   else nb.speakText(String(text),LOC[lang]||"en-GB",0);
+   setTimeout(finish,Math.max(900,String(text).length*65));updateVoiceStatus();return}catch(e){}}
+ if(!("speechSynthesis" in window)){_voiceState={tried:true,started:false,error:"keine Sprachausgabe in dieser Umgebung",native:false};updateVoiceStatus();finish();return}
+ try{
+  if(!queue)speechSynthesis.cancel();
+  speechSynthesis.resume();loadVoices();
+  let u=new SpeechSynthesisUtterance(String(text).replace(/[{}\[\]]/g,""));
+  u.lang=LOC[lang]||"en-GB";
+  let v=pickVoice(lang,who);if(v)u.voice=v;
+  let base=who==="finn"?{p:1.14,r:.97}:{p:1.27,r:.94};
+  let m=MOOD[mood]||MOOD.warm;
+  u.pitch=Math.min(2,Math.max(.5,base.p+m.p));
+  u.rate=Math.min(1.6,Math.max(.55,base.r+m.r));
+  u.volume=m.v;
+  if(el)el.classList.add("speaking");
+  _voiceState={tried:true,started:false,error:"",native:false};
+  u.onstart=()=>{_voiceState.started=true;updateVoiceStatus()};
+  u.onend=finish;u.onerror=e=>{_voiceState.error=(e&&e.error)||"Fehler";updateVoiceStatus();finish()};
+  if(!queue)clearTimeout(_sayTimer);
+  let _t=setTimeout(()=>{try{speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){finish()}
+   setTimeout(()=>{if(!_voiceState.started){try{if(speechSynthesis.speaking||speechSynthesis.pending)_voiceState.started=true}catch(e){}updateVoiceStatus()}},900)},queue?110:50);if(!queue)_sayTimer=_t;
+  setTimeout(finish,Math.max(3000,String(text).length*240));
+ }catch(e){finish()}}
+document.addEventListener("click",e=>{
+ let b=e.target.closest?e.target.closest("[data-say]"):null;
+ if(b&&!b.classList.contains("ans"))say(b.dataset.say,b.dataset.lang,b.dataset.who,b.dataset.mood,b)});
+document.addEventListener("keydown",e=>{
+ if((e.key==="Enter"||e.key===" ")&&e.target.dataset&&e.target.dataset.say&&!e.target.classList.contains("ans")){e.preventDefault();say(e.target.dataset.say,e.target.dataset.lang,e.target.dataset.who,e.target.dataset.mood,e.target)}});
+function eqHtml(){return '<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="spk" aria-hidden="true">🔊</span>'}
+function bubble(who,text,lang,mood){
+ return '<div class="bubble '+who+'" role="button" tabindex="0" data-say="'+esc(text)+'" data-lang="'+lang+'" data-who="'+who+'" data-mood="'+mood+'" title="Antippen zum Anhören"><span class="moodtag">'+esc(moodLabel(mood))+'</span><span class="who">'+(who==="finn"?"Finn":"Mila")+':</span>'+esc(text)+eqHtml()+'</div>'}
+const ANSICONS=["☕","♥","✦","♪","★","❀"];
+function ansBtn(text,ok,who,lang,mood,idx){
+ let v=(task+idx)%4,ic=ANSICONS[(task*2+idx)%ANSICONS.length];
+ return '<button class="ans v'+v+'" data-ok="'+(ok?1:0)+'" data-say="'+esc(text)+'" data-lang="'+lang+'" data-who="'+who+'" data-mood="'+mood+'" onclick="pick(this)"><span class="medal" aria-hidden="true">'+ic+'</span><span class="txt">'+esc(text)+'</span><span class="moodtag">'+esc(moodLabel(mood))+'</span>'+eqHtml()+'</button>'}
+function listenBtn(who,text,lang,mood){
+ return '<button class="listen '+(who==="finn"?"finn":"")+'" data-say="'+esc(text)+'" data-lang="'+lang+'" data-who="'+who+'" data-mood="'+mood+'">♪ '+(who==="finn"?"Finn":"Mila")+' · '+ui("listen")+eqHtml()+'</button>'}
+function burst(el){if(!el)return;let r=el.getBoundingClientRect();
+ for(let i=0;i<9;i++){let d=document.createElement("div");d.className="burst";d.textContent=i%3?"♥":"✦";
+  d.style.left=(r.left+r.width*(.15+.7*Math.random()))+"px";d.style.top=(r.top+6)+"px";
+  d.style.animationDelay=(i*.06)+"s";document.body.appendChild(d);setTimeout(()=>d.remove(),1500)}}
+
+// Funkelnde Lichter über Lichterkette, Laternen, Fenster und Kerze
+(function(){let pts=[[2,3],[6,2],[14,1.5],[22,2],[28,4],[33,6],[37,7],[41,8],[45,9],[26,16],[59,19],[64,20],[75,7],[83,28],[89,34],[96,10],[49.6,68],[38,63],[60,63]];
+pts.forEach((p,i)=>{let d=document.createElement("div");d.className="spark";d.style.left=p[0]+"%";d.style.top=p[1]+"%";d.style.animationDelay=(i*.37%2.6)+"s";$("sparks").appendChild(d)})})();
+// Tischsuche-Hotspots exakt auf dem unveränderten Bild
+OBJ.forEach(o=>{let b=document.createElement("button");b.className="hot";b.setAttribute("aria-label",o.k);b.style.left=(o.x-o.w/2)+"%";b.style.top=(o.y-o.h/2)+"%";b.style.width=o.w+"%";b.style.height=o.h+"%";b.onclick=()=>{if(hotCb)hotCb(o)};$("hots").appendChild(b)});
+function setHot(on){document.querySelectorAll(".hot").forEach(h=>h.classList.toggle("on",on));if(!on)hotCb=null}
+function bar(){$("bar").innerHTML=["Lernen","Gespräch","Üben","Springen"].map(x=>'<div><div class="dot">•</div>'+x+"</div>").join("")+
+'<div class="act"><img alt="" src="cafe130-cup.webp">Café</div>'+["Rang","Profil","Freunde"].map(x=>'<div><div class="dot">•</div>'+x+"</div>").join("")}
+function home(){clearTimeout(_autoTimer);_winToken++;cur=null;setHot(false);bar();
+let opts=l=>Object.keys(LANGS).map(k=>'<option value="'+k+'"'+(S[l]===k?" selected":"")+">"+LANGS[k]+"</option>").join("");
+panel.innerHTML='<h1>Das Café der tausend Worte</h1><p class="sub">Finn &amp; Mila · Abenddämmerung · Vorschau Phase 3 · V3</p>'+
+'<div class="card"><div class="row"><label>'+ui("ispeak")+' <select id="src">'+opts("src")+'</select></label><label>'+ui("ilearn")+' <select id="tgt">'+opts("tgt")+'</select></label>'+
+'<span class="pill">♥ '+ui("hearts")+": "+S.hearts+'</span></div><h2>'+ui("start")+'</h2><div class="chap">'+
+CH.map((c,i)=>'<button '+(i+1>S.unlocked?"disabled":"")+' onclick="startChap('+i+')"><b>'+(i+1)+". "+esc(c.t[S.src]||c.t.en)+'</b><br><span class="stars">'+("★".repeat(S.stars[i]||0)+"☆".repeat(3-(S.stars[i]||0)))+'</span>'+(i+1>S.unlocked?"<br>"+ui("locked"):"")+"</button>").join("")+
+'</div><div class="voicerow">'+
+'<button class="listen finn" data-say="'+esc(CH[0].p[0][S.tgt])+'" data-lang="'+S.tgt+'" data-who="finn" data-mood="begeistert">🦊 Finn · '+ui("listen")+eqHtml()+'</button>'+
+'<button class="listen" data-say="'+esc(CH[0].p[1][S.tgt])+'" data-lang="'+S.tgt+'" data-who="mila" data-mood="warm">🌸 Mila · '+ui("listen")+eqHtml()+'</button>'+
+'</div><p class="sub" style="margin-top:10px">'+(S.src==="de"?"Tippe jeden Satz und jedes Wort an – Finn und Mila lesen ihn dir vor. Die Seite bleibt dabei immer gleich. Wenn alles richtig ist, geht es automatisch zum nächsten Gespräch weiter – du musst nicht auf Weiter klicken.":"Tap any sentence or word – Finn and Mila will read it aloud. The page never refreshes. When everything is right, it continues to the next conversation automatically.")+'</p><div class="voicestatus" id="voiceStatus"></div></div>';updateVoiceStatus();setTimeout(updateVoiceStatus,600);
+$("src").onchange=e=>{S.src=e.target.value;if(S.src===S.tgt)S.tgt=S.src==="de"?"en":"de";save();home()};
+$("tgt").onchange=e=>{S.tgt=e.target.value;if(S.src===S.tgt)S.src=S.tgt==="de"?"en":"de";save();home()};}
+function tasksFor(ci){let p=CH[ci].p;return[
+{type:"choose",ph:p[0]},{type:"build",ph:p[1]},{type:"hear",ph:p[2]},
+{type:"table",obj:OBJ[ci%OBJ.length]},{type:ci%2?"tone":"detective",ph:p[3]},{type:"speak",ph:p[ci%4]}]}
+function startChap(i){clearTimeout(_autoTimer);_winToken++;cur=i;task=0;errors=0;streak=0;show()}
+function head(){return '<div class="meta"><span class="pill">'+(cur+1)+". "+esc(CH[cur].t[S.src]||CH[cur].t.en)+'</span><span class="pill">'+(task+1)+" / 6</span><span class=\"pill\">♥ "+S.hearts+"</span></div>"}
+let _autoTimer=null,_winToken=0;
+function fb(ok,extra,wait){let f=$("fb");if(!f)return;f.className="fb "+(ok?"ok":"no");f.innerHTML=(ok?ui("right"):ui("wrong"))+(extra?"<br>"+extra:"")+
+(ok?'<div class="autowrap">'+(S.src==="de"?"✨ Gleich geht es automatisch weiter …":"✨ Continuing automatically …")+'<div class="autobar"><i style="animation-duration:'+(wait||1700)+'ms"></i></div></div>':"")}
+function win(extra,el,wait,queuePraise){if(_solved)return;_solved=true;S.hearts+=2+Math.min(streak,3);streak++;save();wait=wait||1700;fb(true,extra,wait);burst(el||$("fb"));let h=document.querySelector(".meta .pill:last-child");if(h)h.textContent="♥ "+S.hearts;say(PRAISE[S.tgt],S.tgt,"mila","begeistert",null,null,!!queuePraise);
+ let tok=++_winToken;clearTimeout(_autoTimer);_autoTimer=setTimeout(()=>{if(tok===_winToken&&_solved)next()},wait)}
+function lose(hint,queueGentle){errors++;streak=0;fb(false,errors>=2?ui("hint")+": "+esc(hint):"");say(GENTLE[S.tgt],S.tgt,"mila","warm",null,null,!!queueGentle)}
+function next(){clearTimeout(_autoTimer);_winToken++;task++;if(task>=6)return finish();show()}
+function finish(){let st=errors===0?3:errors<=2?2:1;S.stars[cur]=Math.max(S.stars[cur]||0,st);S.unlocked=Math.max(S.unlocked,Math.min(8,cur+2));save();setHot(false);
+panel.innerHTML='<div class="card">'+head()+'<h2>'+ui("done")+'</h2><p class="stars" style="font-size:34px">'+("★".repeat(st)+"☆".repeat(3-st))+'</p><p>'+ui("album")+": "+esc(CH[cur].t[S.src]||CH[cur].t.en)+" · ♥ "+S.hearts+'</p><button class="btn main" onclick="home()">'+ui("back")+"</button></div>"}
+function show(){setHot(false);built=[];_solved=false;_busy=false;let t=tasksFor(cur)[task],ph=t.ph;
+let top='<div class="card">'+head();
+if(t.type==="choose"||t.type==="detective"||t.type==="tone"){
+ let wrong=CH[cur].p[(CH[cur].p.indexOf(ph)+1)%4][S.tgt];
+ let garbled=ph[S.tgt].replace(/[.!?¡¿。！？]/g,"").split(" ").reverse().join(" ")+".";
+ let opts=shuffle([{x:ph[S.tgt],ok:1},{x:wrong},{x:garbled}]);
+ let prompt=t.type==="choose"?ui("choose"):ui("detective");
+ if(t.type==="tone")prompt=ui("choose");
+ panel.innerHTML=top+bubble("mila",ph[S.src],S.src,moodFor(ph))+'<p class="prompt">'+prompt+'</p><div class="answers">'+
+ opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.tgt,moodFor(ph),i)).join("")+'</div>'+
+ listenBtn("finn",ph[S.tgt],S.tgt,moodFor(ph))+'<div id="fb" class="fb"></div></div>';
+ window._hint=ph[S.tgt];
+}else if(t.type==="build"){
+ let words=S.tgt==="ja"?ph.ja.replace(/[。！？]/g,"").match(/.{1,3}/g):ph[S.tgt].replace(/[.!?¡¿]/g,"").split(" ");
+ window._words=words;window._hint=ph[S.tgt];
+ window._mood=moodFor(ph);
+ panel.innerHTML=top+bubble("mila",ph[S.src],S.src,moodFor(ph))+'<p class="prompt">'+ui("build")+'</p><div class="built" id="built"><span class="ph" id="builtPh">'+(S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …")+'</span></div><div id="words">'+
+ shuffle(words.map((w,i)=>[w,i])).map((a,i)=>'<button class="word v'+((task+i)%4)+'" id="w'+a[1]+'" style="transform:rotate('+((i%3)-1)*1.6+'deg)" onclick="addWord('+a[1]+',this)">'+esc(a[0])+"</button>").join("")+'</div>'+
+ '<button class="btn" onclick="clearBuild()">'+ui("clear")+'</button><div id="fb" class="fb"></div></div>';
+}else if(t.type==="hear"){
+ let opts=shuffle([ph,CH[cur].p[(CH[cur].p.indexOf(ph)+1)%4],CH[cur].p[(CH[cur].p.indexOf(ph)+2)%4]]);
+ window._hint=ph[S.src];
+ panel.innerHTML=top+'<p class="prompt">'+ui("hear")+'</p>'+bubble("mila",ph[S.tgt],S.tgt,moodFor(ph))+
+ listenBtn("mila",ph[S.tgt],S.tgt,moodFor(ph))+'<div class="answers">'+
+ opts.map((o,i)=>ansBtn(o[S.src],o===ph,"mila",S.src,"warm",i)).join("")+'</div><div id="fb" class="fb"></div></div>';
+ say(ph[S.tgt],S.tgt,"mila",moodFor(ph),panel.querySelector(".bubble"));
+}else if(t.type==="table"){
+ window._hint=t.obj.n[S.tgt];
+ panel.innerHTML=top+bubble("mila",t.obj.n[S.tgt],S.tgt,"neugierig")+'<p class="prompt">'+ui("tapobj")+" <b>"+esc(t.obj.n[S.src])+'</b></p>'+listenBtn("mila",t.obj.n[S.tgt],S.tgt,"neugierig")+'<div id="fb" class="fb"></div></div>';
+ setHot(true);hotCb=o=>{if(_solved)return;
+  say(o.n[S.tgt],S.tgt,"mila",o.k===t.obj.k?"begeistert":"neugierig",null);
+  if(o.k===t.obj.k){setHot(false);win("",null,1900,true)}else lose(t.obj.n[S.tgt],true)};
+}else if(t.type==="speak"){
+ window._hint=ph[S.tgt];
+ panel.innerHTML=top+'<p class="prompt">'+ui("speak")+'</p>'+bubble("finn",ph[S.tgt],S.tgt,moodFor(ph))+
+ listenBtn("finn",ph[S.tgt],S.tgt,moodFor(ph))+
+ '<button class="btn main" onclick="mic()">🎤 '+ui("mic")+'</button><button class="btn" onclick="win()">'+ui("nomic")+'</button><div id="fb" class="fb"></div></div>';
+}}
+function pick(btn){if(_solved||btn.disabled)return;
+ let ok=btn.dataset.ok==="1";
+ btn.classList.add(ok?"good":"bad");
+ if(!ok)btn.disabled=true;
+ say(btn.dataset.say,btn.dataset.lang,btn.dataset.who,btn.dataset.mood,btn);
+ if(ok){document.querySelectorAll(".ans").forEach(a=>{a.disabled=true;if(a!==btn)a.classList.add("dim")});
+  win("",btn,Math.max(1900,Math.min(3200,900+btn.dataset.say.length*55)),true)}
+ else lose(window._hint,true)}
+function trayPlaceholder(){let b=$("built");if(!b)return;
+ let ph=$("builtPh");
+ if(!built.length&&!ph){let sp=document.createElement("span");sp.className="ph";sp.id="builtPh";
+  sp.textContent=S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …";b.appendChild(sp)}
+ if(built.length&&ph)ph.remove()}
+function renderBuilt(){trayPlaceholder()}
+function addWord(i,btn){if(_solved||built.includes(i))return;
+ built.push(i);
+ say(window._words[i],S.tgt,"finn",window._mood||"warm",btn);
+ let tray=$("built");if(!tray)return;
+ let chip=document.createElement("button");chip.className="chip wait";chip.title="Antippen: Wort zurück";
+ chip.textContent=window._words[i];chip.dataset.pos=built.length-1;
+ chip.onclick=()=>removeWord(chip);
+ tray.appendChild(chip);trayPlaceholder();
+ let r=btn.getBoundingClientRect(),c=chip.getBoundingClientRect();
+ btn.classList.add("used");
+ let reveal=()=>{chip.classList.remove("wait");chip.classList.add("pop")};
+ if(btn.animate&&Math.abs(c.left-r.left)+Math.abs(c.top-r.top)>4){
+  let fly=document.createElement("div");fly.className="fly";fly.textContent=window._words[i];
+  fly.style.left=r.left+"px";fly.style.top=r.top+"px";fly.style.width=r.width+"px";fly.style.height=r.height+"px";
+  fly.style.display="flex";fly.style.alignItems="center";fly.style.justifyContent="center";
+  document.body.appendChild(fly);
+  let dx=c.left-r.left,dy=c.top-r.top;
+  let anim=fly.animate([
+   {transform:"translate(0,0) scale(1) rotate(0deg)",opacity:1},
+   {transform:"translate("+(dx*.55)+"px,"+(dy*.55-26)+"px) scale(1.04) rotate(-2deg)",opacity:1,offset:.55},
+   {transform:"translate("+dx+"px,"+dy+"px) scale("+(c.width/Math.max(r.width,1))+") rotate(0deg)",opacity:.95}
+  ],{duration:340,easing:"cubic-bezier(.25,1.25,.4,1)",fill:"forwards"});
+  let done=false;let land=()=>{if(done)return;done=true;fly.remove();reveal()};
+  anim.onfinish=land;setTimeout(land,420);
+ }else reveal();
+ if(built.length===window._words.length)setTimeout(checkBuild,400)}
+function removeWord(chip){if(_solved||!chip)return;
+ let chips=[...document.querySelectorAll("#built .chip")];let pos=chips.indexOf(chip);
+ if(pos<0)return;let i=built[pos];if(i===undefined)return;
+ say(window._words[i],S.tgt,"finn","warm",chip);
+ built.splice(pos,1);chip.remove();
+ let w=$("w"+i);if(w){w.classList.remove("used");
+  if(w.animate)w.animate([{transform:"scale(.7)"},{transform:"scale(1.08)"},{transform:"scale(1)"}],{duration:260,easing:"ease-out"})}
+ trayPlaceholder();
+ let f=$("fb");if(f&&f.classList.contains("no")){f.className="fb";f.innerHTML=""}}
+function clearBuild(){if(_solved)return;built=[];
+ document.querySelectorAll(".word.used").forEach(w=>w.classList.remove("used"));
+ document.querySelectorAll("#built .chip").forEach(c=>c.remove());
+ trayPlaceholder();let f=$("fb");if(f){f.className="fb";f.innerHTML=""}}
+function checkBuild(){if(_solved)return;
+ if(built.length!==window._words.length)return;
+ let said=built.map(j=>window._words[j]).join(S.tgt==="ja"?"":" ");
+ let ok=built.every((v,i)=>v===i);
+ say(said,S.tgt,"finn",ok?"begeistert":"schuechtern",$("built"));
+ if(ok)win("",$("built"),Math.max(2000,Math.min(3300,1000+said.length*55)),true);
+ else{let tray=$("built");if(tray){tray.classList.remove("shake");void tray.offsetWidth;tray.classList.add("shake")}
+  lose(window._hint,true)}}
+function mic(){let ph=tasksFor(cur)[task].ph;let R=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!R){win();return}let r=new R();r.lang={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"}[S.tgt];
+ r.onresult=e=>{let said=e.results[0][0].transcript.toLowerCase();let want=ph[S.tgt].toLowerCase().replace(/[.!?¡¿。！？]/g,"");
+  if(said.includes(want.split(" ")[0]))win();else lose(ph[S.tgt])};
+ r.onerror=()=>lose(ph[S.tgt]);try{speechSynthesis.cancel();r.start()}catch(e){win()}}
+home();
+</script></body></html>
