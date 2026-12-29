@@ -1,0 +1,400 @@
+{
+ "version": "cafe130",
+ "language": "ja",
+ "speaker": "finn",
+ "voice_id": "avocado_v2:MAI_03",
+ "voice_name": "Helio",
+ "file": "cafe130-ja-finn.mp3",
+ "format": "mp3 mono 24000 Hz 56 kbit/s",
+ "gap_seconds": 0.4,
+ "clip_count": 40,
+ "total_duration": 81.862,
+ "size_bytes": 573453,
+ "sha256": "c455c111a587bc3f6fafd22230685505cdc9e1fa85d78d5bc1da4ac3846e0840",
+ "clips": [
+  {
+   "id": "c1s1",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 1,
+   "text": "こんばんは！",
+   "start": 0.0,
+   "end": 0.84,
+   "duration": 0.84
+  },
+  {
+   "id": "c1s2",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 2,
+   "text": "会えてうれしいです。",
+   "start": 1.24,
+   "end": 3.0,
+   "duration": 1.76
+  },
+  {
+   "id": "c1s3",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 3,
+   "text": "私はフィンです。",
+   "start": 3.4,
+   "end": 5.16,
+   "duration": 1.76
+  },
+  {
+   "id": "c1s4",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 4,
+   "text": "お名前は？",
+   "start": 5.56,
+   "end": 6.8,
+   "duration": 1.24
+  },
+  {
+   "id": "c2s1",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 1,
+   "text": "お茶をください。",
+   "start": 7.2,
+   "end": 8.48,
+   "duration": 1.28
+  },
+  {
+   "id": "c2s2",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 2,
+   "text": "ケーキを一切れください。",
+   "start": 8.88,
+   "end": 11.2,
+   "duration": 2.32
+  },
+  {
+   "id": "c2s3",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 3,
+   "text": "おすすめは何ですか？",
+   "start": 11.6,
+   "end": 13.68,
+   "duration": 2.08
+  },
+  {
+   "id": "c2s4",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 4,
+   "text": "お会計をお願いします。",
+   "start": 14.08,
+   "end": 16.08,
+   "duration": 2.0
+  },
+  {
+   "id": "c3s1",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 1,
+   "text": "どこから来ましたか？",
+   "start": 16.48,
+   "end": 18.28,
+   "duration": 1.8
+  },
+  {
+   "id": "c3s2",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 2,
+   "text": "物語が大好きです。",
+   "start": 18.68,
+   "end": 20.76,
+   "duration": 2.08
+  },
+  {
+   "id": "c3s3",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 3,
+   "text": "趣味は何ですか？",
+   "start": 21.16,
+   "end": 22.96,
+   "duration": 1.8
+  },
+  {
+   "id": "c3s4",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 4,
+   "text": "もっと聞かせて。",
+   "start": 23.36,
+   "end": 25.0,
+   "duration": 1.64
+  },
+  {
+   "id": "c4s1",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 1,
+   "text": "ごめんなさい、お茶が！",
+   "start": 25.4,
+   "end": 27.48,
+   "duration": 2.08
+  },
+  {
+   "id": "c4s2",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 2,
+   "text": "大丈夫です。",
+   "start": 27.88,
+   "end": 29.04,
+   "duration": 1.16
+  },
+  {
+   "id": "c4s3",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 3,
+   "text": "手伝いましょうか？",
+   "start": 29.44,
+   "end": 30.84,
+   "duration": 1.4
+  },
+  {
+   "id": "c4s4",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 4,
+   "text": "もう大丈夫です。",
+   "start": 31.24,
+   "end": 32.96,
+   "duration": 1.72
+  },
+  {
+   "id": "c5s1",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 1,
+   "text": "海へ行きました。",
+   "start": 33.36,
+   "end": 34.76,
+   "duration": 1.4
+  },
+  {
+   "id": "c5s2",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 2,
+   "text": "旅は長かったです。",
+   "start": 35.16,
+   "end": 37.2,
+   "duration": 2.04
+  },
+  {
+   "id": "c5s3",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 3,
+   "text": "電車で行きました。",
+   "start": 37.6,
+   "end": 39.16,
+   "duration": 1.56
+  },
+  {
+   "id": "c5s4",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 4,
+   "text": "とても美しい場所でした。",
+   "start": 39.56,
+   "end": 41.84,
+   "duration": 2.28
+  },
+  {
+   "id": "c6s1",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 1,
+   "text": "世界を見たいです。",
+   "start": 42.24,
+   "end": 44.16,
+   "duration": 1.92
+  },
+  {
+   "id": "c6s2",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 2,
+   "text": "明日はいい日になります。",
+   "start": 44.56,
+   "end": 46.84,
+   "duration": 2.28
+  },
+  {
+   "id": "c6s3",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 3,
+   "text": "星の夢を見ます。",
+   "start": 47.24,
+   "end": 49.12,
+   "duration": 1.88
+  },
+  {
+   "id": "c6s4",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 4,
+   "text": "何を願いますか？",
+   "start": 49.52,
+   "end": 51.24,
+   "duration": 1.72
+  },
+  {
+   "id": "c7s1",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 1,
+   "text": "美しい夕べですね。",
+   "start": 51.64,
+   "end": 53.92,
+   "duration": 2.28
+  },
+  {
+   "id": "c7s2",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 2,
+   "text": "あなたの物語は素敵です。",
+   "start": 54.32,
+   "end": 56.76,
+   "duration": 2.44
+  },
+  {
+   "id": "c7s3",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 3,
+   "text": "散歩に行きましょうか？",
+   "start": 57.16,
+   "end": 59.04,
+   "duration": 1.88
+  },
+  {
+   "id": "c7s4",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 4,
+   "text": "灯りがきらめいています。",
+   "start": 59.44,
+   "end": 61.64,
+   "duration": 2.2
+  },
+  {
+   "id": "c8s1",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 1,
+   "text": "素敵な夜をありがとう。",
+   "start": 62.04,
+   "end": 64.12,
+   "duration": 2.08
+  },
+  {
+   "id": "c8s2",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 2,
+   "text": "また会いましょう！",
+   "start": 64.52,
+   "end": 65.88,
+   "duration": 1.36
+  },
+  {
+   "id": "c8s3",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 3,
+   "text": "また会えますか？",
+   "start": 66.28,
+   "end": 67.88,
+   "duration": 1.6
+  },
+  {
+   "id": "c8s4",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 4,
+   "text": "おやすみなさい、ミラ。",
+   "start": 68.28,
+   "end": 70.08,
+   "duration": 1.8
+  },
+  {
+   "id": "praise",
+   "kind": "praise",
+   "text": "すごい、フィン！",
+   "start": 70.48,
+   "end": 72.08,
+   "duration": 1.6
+  },
+  {
+   "id": "gentle",
+   "kind": "gentle",
+   "text": "惜しい！もう一度どうぞ。",
+   "start": 72.48,
+   "end": 74.8,
+   "duration": 2.32
+  },
+  {
+   "id": "obj-spoon",
+   "kind": "object",
+   "text": "スプーン",
+   "start": 75.2,
+   "end": 76.16,
+   "duration": 0.96
+  },
+  {
+   "id": "obj-cup",
+   "kind": "object",
+   "text": "カップ",
+   "start": 76.56,
+   "end": 77.16,
+   "duration": 0.6
+  },
+  {
+   "id": "obj-candle",
+   "kind": "object",
+   "text": "ろうそく",
+   "start": 77.56,
+   "end": 78.48,
+   "duration": 0.92
+  },
+  {
+   "id": "obj-cake",
+   "kind": "object",
+   "text": "お菓子",
+   "start": 78.88,
+   "end": 79.6,
+   "duration": 0.72
+  },
+  {
+   "id": "obj-flower",
+   "kind": "object",
+   "text": "花",
+   "start": 80.0,
+   "end": 80.52,
+   "duration": 0.52
+  },
+  {
+   "id": "obj-napkin",
+   "kind": "object",
+   "text": "ナプキン",
+   "start": 80.92,
+   "end": 81.84,
+   "duration": 0.92
+  }
+ ]
+}

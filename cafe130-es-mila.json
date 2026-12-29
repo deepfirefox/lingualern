@@ -1,0 +1,400 @@
+{
+ "version": "cafe130",
+ "language": "es",
+ "speaker": "mila",
+ "voice_id": "avocado_v2:MAI_01",
+ "voice_name": "Aria",
+ "file": "cafe130-es-mila.mp3",
+ "format": "mp3 mono 24000 Hz 56 kbit/s",
+ "gap_seconds": 0.4,
+ "clip_count": 40,
+ "total_duration": 83.702,
+ "size_bytes": 586389,
+ "sha256": "295a234b4bf1c268570b345370a39395d021c52f084771ba823da21956653d27",
+ "clips": [
+  {
+   "id": "c1s1",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 1,
+   "text": "¡Buenas tardes!",
+   "start": 0.0,
+   "end": 1.36,
+   "duration": 1.36
+  },
+  {
+   "id": "c1s2",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 2,
+   "text": "Qué bien verte.",
+   "start": 1.76,
+   "end": 3.44,
+   "duration": 1.68
+  },
+  {
+   "id": "c1s3",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 3,
+   "text": "Me llamo Finn.",
+   "start": 3.84,
+   "end": 5.52,
+   "duration": 1.68
+  },
+  {
+   "id": "c1s4",
+   "kind": "sentence",
+   "chapter": 1,
+   "index": 4,
+   "text": "¿Cómo te llamas?",
+   "start": 5.92,
+   "end": 7.48,
+   "duration": 1.56
+  },
+  {
+   "id": "c2s1",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 1,
+   "text": "Quisiera un té.",
+   "start": 7.88,
+   "end": 9.48,
+   "duration": 1.6
+  },
+  {
+   "id": "c2s2",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 2,
+   "text": "Un trozo de pastel, por favor.",
+   "start": 9.88,
+   "end": 11.92,
+   "duration": 2.04
+  },
+  {
+   "id": "c2s3",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 3,
+   "text": "¿Qué recomiendas?",
+   "start": 12.32,
+   "end": 13.88,
+   "duration": 1.56
+  },
+  {
+   "id": "c2s4",
+   "kind": "sentence",
+   "chapter": 2,
+   "index": 4,
+   "text": "La cuenta, por favor.",
+   "start": 14.28,
+   "end": 16.08,
+   "duration": 1.8
+  },
+  {
+   "id": "c3s1",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 1,
+   "text": "¿De dónde eres?",
+   "start": 16.48,
+   "end": 18.04,
+   "duration": 1.56
+  },
+  {
+   "id": "c3s2",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 2,
+   "text": "Me encantan las historias.",
+   "start": 18.44,
+   "end": 21.04,
+   "duration": 2.6
+  },
+  {
+   "id": "c3s3",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 3,
+   "text": "¿Cuál es tu afición?",
+   "start": 21.44,
+   "end": 23.36,
+   "duration": 1.92
+  },
+  {
+   "id": "c3s4",
+   "kind": "sentence",
+   "chapter": 3,
+   "index": 4,
+   "text": "Cuéntame más.",
+   "start": 23.76,
+   "end": 24.72,
+   "duration": 0.96
+  },
+  {
+   "id": "c4s1",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 1,
+   "text": "¡Perdón, el té!",
+   "start": 25.12,
+   "end": 26.72,
+   "duration": 1.6
+  },
+  {
+   "id": "c4s2",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 2,
+   "text": "No hay problema.",
+   "start": 27.12,
+   "end": 28.52,
+   "duration": 1.4
+  },
+  {
+   "id": "c4s3",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 3,
+   "text": "¿Puedo ayudar?",
+   "start": 28.92,
+   "end": 30.12,
+   "duration": 1.2
+  },
+  {
+   "id": "c4s4",
+   "kind": "sentence",
+   "chapter": 4,
+   "index": 4,
+   "text": "Todo está bien.",
+   "start": 30.52,
+   "end": 31.96,
+   "duration": 1.44
+  },
+  {
+   "id": "c5s1",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 1,
+   "text": "Estuve en el mar.",
+   "start": 32.36,
+   "end": 34.0,
+   "duration": 1.64
+  },
+  {
+   "id": "c5s2",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 2,
+   "text": "El viaje fue largo.",
+   "start": 34.4,
+   "end": 36.56,
+   "duration": 2.16
+  },
+  {
+   "id": "c5s3",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 3,
+   "text": "Viajamos en tren.",
+   "start": 36.96,
+   "end": 38.6,
+   "duration": 1.64
+  },
+  {
+   "id": "c5s4",
+   "kind": "sentence",
+   "chapter": 5,
+   "index": 4,
+   "text": "El lugar era precioso.",
+   "start": 39.0,
+   "end": 41.24,
+   "duration": 2.24
+  },
+  {
+   "id": "c6s1",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 1,
+   "text": "Quiero ver el mundo.",
+   "start": 41.64,
+   "end": 43.76,
+   "duration": 2.12
+  },
+  {
+   "id": "c6s2",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 2,
+   "text": "Mañana será un buen día.",
+   "start": 44.16,
+   "end": 46.44,
+   "duration": 2.28
+  },
+  {
+   "id": "c6s3",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 3,
+   "text": "Sueño con las estrellas.",
+   "start": 46.84,
+   "end": 48.92,
+   "duration": 2.08
+  },
+  {
+   "id": "c6s4",
+   "kind": "sentence",
+   "chapter": 6,
+   "index": 4,
+   "text": "¿Qué deseas?",
+   "start": 49.32,
+   "end": 50.64,
+   "duration": 1.32
+  },
+  {
+   "id": "c7s1",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 1,
+   "text": "La tarde es preciosa.",
+   "start": 51.04,
+   "end": 53.36,
+   "duration": 2.32
+  },
+  {
+   "id": "c7s2",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 2,
+   "text": "Tus historias son maravillosas.",
+   "start": 53.76,
+   "end": 56.4,
+   "duration": 2.64
+  },
+  {
+   "id": "c7s3",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 3,
+   "text": "¿Vamos a pasear?",
+   "start": 56.8,
+   "end": 58.44,
+   "duration": 1.64
+  },
+  {
+   "id": "c7s4",
+   "kind": "sentence",
+   "chapter": 7,
+   "index": 4,
+   "text": "Las luces brillan.",
+   "start": 58.84,
+   "end": 60.44,
+   "duration": 1.6
+  },
+  {
+   "id": "c8s1",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 1,
+   "text": "Gracias por la tarde.",
+   "start": 60.84,
+   "end": 62.64,
+   "duration": 1.8
+  },
+  {
+   "id": "c8s2",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 2,
+   "text": "¡Hasta pronto!",
+   "start": 63.04,
+   "end": 64.24,
+   "duration": 1.2
+  },
+  {
+   "id": "c8s3",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 3,
+   "text": "¿Nos vemos otra vez?",
+   "start": 64.64,
+   "end": 66.6,
+   "duration": 1.96
+  },
+  {
+   "id": "c8s4",
+   "kind": "sentence",
+   "chapter": 8,
+   "index": 4,
+   "text": "Buenas noches, Mila.",
+   "start": 67.0,
+   "end": 68.92,
+   "duration": 1.92
+  },
+  {
+   "id": "praise",
+   "kind": "praise",
+   "text": "¡Maravilloso, Finn!",
+   "start": 69.32,
+   "end": 71.16,
+   "duration": 1.84
+  },
+  {
+   "id": "gentle",
+   "kind": "gentle",
+   "text": "¡Casi! Inténtalo otra vez.",
+   "start": 71.56,
+   "end": 74.12,
+   "duration": 2.56
+  },
+  {
+   "id": "obj-spoon",
+   "kind": "object",
+   "text": "la cuchara",
+   "start": 74.52,
+   "end": 75.72,
+   "duration": 1.2
+  },
+  {
+   "id": "obj-cup",
+   "kind": "object",
+   "text": "la taza",
+   "start": 76.12,
+   "end": 77.2,
+   "duration": 1.08
+  },
+  {
+   "id": "obj-candle",
+   "kind": "object",
+   "text": "la vela",
+   "start": 77.6,
+   "end": 78.52,
+   "duration": 0.92
+  },
+  {
+   "id": "obj-cake",
+   "kind": "object",
+   "text": "el pastel",
+   "start": 78.92,
+   "end": 80.12,
+   "duration": 1.2
+  },
+  {
+   "id": "obj-flower",
+   "kind": "object",
+   "text": "las flores",
+   "start": 80.52,
+   "end": 81.84,
+   "duration": 1.32
+  },
+  {
+   "id": "obj-napkin",
+   "kind": "object",
+   "text": "la servilleta",
+   "start": 82.24,
+   "end": 83.68,
+   "duration": 1.44
+  }
+ ]
+}
