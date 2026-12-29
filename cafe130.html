@@ -184,6 +184,9 @@ const SOCIAL=SOCIAL_RAW.map(c=>c.map(phObj));
 let curScen=0;
 function scenPhrases(ci){return curScen===0?CH[ci].p:SCEN[ci][curScen-1]}
 function socialFor(off){return SOCIAL[cur][(curScen+task+(off||0))%4]}
+function cafePool(ci){let pool=CH[ci].p.slice();SCEN[ci].forEach(sc=>sc.forEach(ph=>pool.push(ph)));SOCIAL[ci].forEach(ph=>pool.push(ph));return pool}
+const DIALOG=[[[[8,4],[3,2],[9,17],[16,10],[11,18],[15,6]],[[8,4],[5,6],[7,17],[15,1],[16,19],[13,18]],[[8,4],[9,10],[11,18],[13,1],[15,17],[16,19]],[[12,18],[13,1],[14,17],[15,6],[9,10],[16,19]]],[[[16,0],[17,1],[18,7],[8,9],[2,11],[7,3]],[[16,4],[17,5],[18,6],[8,1],[2,11],[7,3]],[[12,8],[17,9],[2,10],[16,11],[18,7],[19,3]],[[12,13],[17,14],[18,15],[16,0],[2,11],[7,3]]],[[[16,3],[0,9],[2,5],[4,7],[6,1],[18,19]],[[16,4],[17,5],[6,7],[2,1],[18,3],[19,15]],[[17,8],[16,9],[10,11],[0,1],[18,3],[19,7]],[[16,12],[17,13],[14,1],[18,3],[2,5],[19,7]]],[[[16,0],[17,1],[18,2],[19,3],[14,11],[15,7]],[[16,4],[17,6],[5,7],[18,11],[19,3],[15,1]],[[8,9],[18,10],[17,11],[19,3],[14,7],[15,1]],[[12,13],[16,14],[18,3],[19,15],[17,7],[11,1]]],[[[19,0],[16,1],[17,2],[18,3],[12,13],[15,7]],[[19,4],[16,5],[17,6],[18,3],[7,11],[15,1]],[[19,8],[16,9],[17,10],[7,1],[18,3],[15,11]],[[19,12],[16,13],[17,14],[0,3],[18,7],[15,11]]],[[[18,2],[16,0],[17,1],[3,4],[5,6],[19,7]],[[18,4],[5,6],[19,7],[16,2],[17,1],[3,0]],[[18,8],[11,9],[16,10],[3,0],[17,1],[19,15]],[[18,13],[12,14],[15,7],[16,4],[5,6],[19,0]]],[[[16,0],[17,2],[19,3],[1,14],[18,15],[12,13]],[[16,4],[5,6],[17,7],[19,3],[18,15],[1,14]],[[17,8],[9,10],[11,1],[16,0],[19,3],[18,15]],[[12,13],[14,15],[16,0],[17,7],[18,1],[19,3]]],[[[16,4],[17,5],[18,0],[2,9],[10,11],[6,3]],[[18,5],[16,4],[17,0],[2,9],[10,11],[19,1]],[[8,9],[10,11],[19,1],[16,4],[18,0],[6,15]],[[12,13],[16,4],[17,5],[14,3],[19,1],[6,15]]]];
+function dialogPairs(ci){let pool=cafePool(ci);return DIALOG[ci][curScen].map(pr=>({q:pool[pr[0]],a:pool[pr[1]]}))}
 const OBJ=[
 {k:"spoon",x:33,y:75,w:9,h:6,n:{de:"der Löffel",en:"the spoon",es:"la cuchara",id:"sendok",ja:"スプーン",fr:"la cuillère",it:"il cucchiaio"}},
 {k:"cup",x:38,y:68,w:11,h:10,n:{de:"die Tasse",en:"the cup",es:"la taza",id:"cangkir",ja:"カップ",fr:"la tasse",it:"la tazza"}},
@@ -232,7 +235,7 @@ function cafeCtx(){if(!_blingCtx){let AC=window.AudioContext||window.webkitAudio
 function cafeBuffer(lang,who){
  let key=lang+"-"+who;
  if(!_cafeBuffers[key]){
-  let url=(location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+"cafe138-"+key+".mp3?v=cafe-1.2";
+  let url=(location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+"cafe138-"+key+".mp3?v=cafe-1.4";
   _cafeBuffers[key]=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}).then(ab=>cafeCtx().decodeAudioData(ab));
  }
  return _cafeBuffers[key];
@@ -315,7 +318,7 @@ function bar(){$("bar").innerHTML=["Lernen","Üben","Springen"].map(x=>'<div><di
 let _bgMusic=null,_bgAmb=null;
 function bgPref(){try{return JSON.parse(localStorage.getItem("cafe-bg")||'{"music":1,"amb":1}')}catch(e){return{music:1,amb:1}}}
 function bgSave(p){try{localStorage.setItem("cafe-bg",JSON.stringify(p))}catch(e){}}
-function bgUrl(f){return (location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+f+"?v=cafe-1.2"}
+function bgUrl(f){return (location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+f+"?v=cafe-1.4"}
 function bgStart(){
  let p=bgPref();
  if(p.music){if(!_bgMusic){_bgMusic=new Audio(bgUrl("cafe137-musik.mp3"));_bgMusic.loop=true;_bgMusic.volume=0.16;_bgMusic.preload="auto"}
@@ -334,16 +337,16 @@ function home(){bgStart();clearTimeout(_autoTimer);_winToken++;stopSpeech();cur=
 panel.innerHTML='<h1>Das Café der tausend Worte</h1><p class="sub">Finn &amp; Mila · Abenddämmerung</p>'+
 '<div class="card"><div class="row"><span class="pill">♥ '+ui("hearts")+": "+S.hearts+'</span></div><h2>'+ui("start")+'</h2><div class="chap">'+
 CH.map((c,i)=>'<button '+(i+1>S.unlocked?"disabled":"")+' onclick="startChap('+i+')"><b>'+(i+1)+". "+esc(c.t[S.src]||c.t.en)+'</b><br><span class="stars">'+("★".repeat(S.stars[i]||0)+"☆".repeat(3-(S.stars[i]||0)))+'</span>'+(i+1>S.unlocked?"<br>"+ui("locked"):"")+"</button>").join("")+
-'</div>'+bgHTML()+'<p class="sub" style="margin-top:10px">'+(S.src==="de"?"Mila spricht immer die Sprache, die du lernen möchtest. Finn antwortet immer in deiner Sprache. Jede Kategorie hat vier verschiedene Szenarien.":"Mila always speaks the language you want to learn. Finn always answers in your language. Every category has four different scenarios.")+'</p></div>'}
+'</div>'+bgHTML()+'<p class="sub" style="margin-top:10px">'+(S.src==="de"?"Mila spricht immer deine Sprache. Du bist Finn und antwortest in der Sprache, die du lernen möchtest. Jede Kategorie hat vier verschiedene Szenarien.":"Mila always speaks your language. You are Finn and answer in the language you want to learn. Every category has four different scenarios.")+'</p></div>'}
 function tableObjs(ci){let start=(ci+curScen*2)%OBJ.length;let seq=[0,1,2,3,4,5].map(i=>OBJ[(start+i)%OBJ.length]);
  if(seq[0].k===S.lastObj)seq=seq.slice(1).concat(seq[0]);return seq.slice(0,3)}
-function tasksFor(ci){let p=scenPhrases(ci);return[
-{type:"choose",q:p[0],a:p[1]},{type:"build",q:p[2],a:p[3]},{type:"hear",q:p[0],a:p[1]},
-{type:"table",objs:tableObjs(ci)},{type:"detective",q:p[2],a:p[3]},{type:"speak",q:p[2],a:p[3]}]}
+function tasksFor(ci){let d=dialogPairs(ci);return[
+{type:"choose",q:d[0].q,a:d[0].a},{type:"build",q:d[1].q,a:d[1].a},{type:"hear",q:d[2].q,a:d[2].a},
+{type:"table",objs:tableObjs(ci)},{type:"detective",q:d[3].q,a:d[3].a},{type:"choose",q:d[4].q,a:d[4].a},{type:"speak",q:d[5].q,a:d[5].a}]}
 function startChap(i){clearTimeout(_autoTimer);_winToken++;stopSpeech();cur=i;task=0;errors=0;streak=0;
  let last=S.lastScen[i];let opts=[0,1,2,3].filter(x=>x!==last);curScen=opts[Math.floor(Math.random()*opts.length)];
  S.lastScen[i]=curScen;save();show()}
-function head(){return '<div class="meta"><span class="pill">'+(cur+1)+". "+esc(CH[cur].t[S.src]||CH[cur].t.en)+" · "+esc(SCENTITLES[cur][curScen][S.src==="de"?0:1])+'</span><span class="pill">'+(task+1)+" / 6</span><span class=\"pill\">♥ "+S.hearts+"</span></div>"}
+function head(){return '<div class="meta"><span class="pill">'+(cur+1)+". "+esc(CH[cur].t[S.src]||CH[cur].t.en)+" · "+esc(SCENTITLES[cur][curScen][S.src==="de"?0:1])+'</span><span class="pill">'+(task+1)+" / "+tasksFor(cur).length+"</span><span class=\"pill\">♥ "+S.hearts+"</span></div>"}
 let _autoTimer=null,_winToken=0;
 function fb(ok,extra,wait){let f=$("fb");if(!f)return;
  if(ok){f.className="fb";f.innerHTML=wait?'<div class="autowrap"><div class="autobar"><i style="animation-duration:'+wait+'ms"></i></div></div>':"";if(wait)f.classList.add("ok");return}
@@ -352,70 +355,70 @@ function win(extra,el,wait,queuePraise){if(_solved)return;_solved=true;S.hearts+
  let tok=++_winToken;clearTimeout(_autoTimer);
  whenSpeechDone(()=>{if(tok!==_winToken||!_solved)return;fb(true,"",900);_autoTimer=setTimeout(()=>{if(tok===_winToken&&_solved)next()},900)})}
 function lose(hint,queueGentle){errors++;streak=0;fb(false,errors>=2?ui("hint")+": "+esc(hint):"")}
-function next(){clearTimeout(_autoTimer);_winToken++;task++;if(task>=6)return finish();show()}
+function next(){clearTimeout(_autoTimer);_winToken++;task++;if(task>=tasksFor(cur).length)return finish();show()}
 function finish(){let st=errors===0?3:errors<=2?2:1;S.stars[cur]=Math.max(S.stars[cur]||0,st);S.unlocked=Math.max(S.unlocked,Math.min(8,cur+2));save();setHot(false);
 panel.innerHTML='<div class="card">'+head()+'<h2>'+ui("done")+'</h2><p class="stars" style="font-size:34px">'+("★".repeat(st)+"☆".repeat(3-st))+'</p><p>'+ui("album")+": "+esc(CH[cur].t[S.src]||CH[cur].t.en)+" · ♥ "+S.hearts+'</p><button class="btn main" onclick="home()">'+ui("back")+"</button></div>"}
 function show(){setHot(false);built=[];_solved=false;_busy=false;let _ci=cur,_ti=task;let t=tasksFor(cur)[task],ph=t.a||t.q;
 let top='<div class="card">'+head();
 if(t.type==="choose"||t.type==="detective"||t.type==="tone"){
- let _all=[];CH.forEach((c,ci2)=>{for(let sc=0;sc<4;sc++){let pp=sc===0?c.p:SCEN[ci2][sc-1];_all.push(pp[1],pp[3])}});
- let _wrongs=shuffle(_all.filter(x=>x[S.src]!==t.a[S.src]&&x[S.src]!==t.q[S.src])).slice(0,2);
- let opts=shuffle([{x:t.a[S.src],ok:1},{x:_wrongs[0][S.src]},{x:_wrongs[1][S.src]}]);
+ let _all=cafePool(cur);
+ let _wrongs=shuffle(_all.filter(x=>x[S.tgt]!==t.a[S.tgt]&&x[S.tgt]!==t.q[S.tgt])).slice(0,2);
+ let opts=shuffle([{x:t.a[S.tgt],ok:1},{x:_wrongs[0][S.tgt]},{x:_wrongs[1][S.tgt]}]);
  let prompt=ui("choose");
- let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+prompt+'</p><div class="answers">'+
- opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.src,moodFor(t.a),i)).join("")+'</div><div id="reply"></div>'+
- listenBtn("mila",t.q[S.tgt],S.tgt,moodFor(t.q))+'<div id="fb" class="fb"></div></div>';
- window._hint=t.a[S.src];
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
+ let soc="";
+ panel.innerHTML=top+bubble("mila",t.q[S.src],S.src,moodFor(t.q),soc)+'<p class="prompt">'+prompt+'</p><div class="answers">'+
+ opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.tgt,moodFor(t.a),i)).join("")+'</div><div id="reply"></div>'+
+ listenBtn("mila",t.q[S.src],S.src,moodFor(t.q))+'<div id="fb" class="fb"></div></div>';
+ window._hint=t.a[S.tgt];
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.src],S.src,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
 }else if(t.type==="build"){
- let words=S.src==="ja"?t.a.ja.replace(/[。！？]/g,"").match(/.{1,3}/g):t.a[S.src].replace(/[.!?¡¿]/g,"").split(" ");
- window._words=words;window._hint=t.a[S.src];
+ let words=S.tgt==="ja"?t.a.ja.replace(/[。！？]/g,"").match(/.{1,3}/g):t.a[S.tgt].replace(/[.!?¡¿]/g,"").split(" ");
+ window._words=words;window._hint=t.a[S.tgt];
  window._mood=moodFor(ph);
- let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+ui("build")+'</p><div class="built" id="built"><span class="ph" id="builtPh">'+(S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …")+'</span></div><div id="words">'+
+ let soc="";
+ panel.innerHTML=top+bubble("mila",t.q[S.src],S.src,moodFor(t.q),soc)+'<p class="prompt">'+ui("build")+'</p><div class="built" id="built"><span class="ph" id="builtPh">'+(S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …")+'</span></div><div id="words">'+
  shuffle(words.map((w,i)=>[w,i])).map((a,i)=>'<button class="word v'+((task+i)%4)+'" id="w'+a[1]+'" style="transform:rotate('+((i%3)-1)*1.6+'deg)" onclick="addWord('+a[1]+',this)">'+esc(a[0])+"</button>").join("")+'</div>'+
  '<button class="btn" onclick="clearBuild()">'+ui("clear")+'</button><div id="reply"></div><div id="fb" class="fb"></div></div>';
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.src],S.src,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
 }else if(t.type==="hear"){
- let _all2=[];CH.forEach((c,ci2)=>{for(let sc=0;sc<4;sc++){let pp=sc===0?c.p:SCEN[ci2][sc-1];_all2.push(pp[1],pp[3])}});
- let _w2=shuffle(_all2.filter(x=>x[S.src]!==t.a[S.src]&&x[S.src]!==t.q[S.src])).slice(0,2);
- let opts=shuffle([{x:t.a[S.src],ok:1},{x:_w2[0][S.src]},{x:_w2[1][S.src]}]);
- window._hint=t.a[S.src];
- let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+'<p class="prompt">'+ui("hear")+'</p>'+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+
- listenBtn("mila",t.q[S.tgt],S.tgt,moodFor(t.q))+'<div class="answers">'+
- opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.src,"warm",i)).join("")+'</div><div id="reply"></div><div id="fb" class="fb"></div></div>';
- sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"));
+ let _all2=cafePool(cur);
+ let _w2=shuffle(_all2.filter(x=>x[S.tgt]!==t.a[S.tgt]&&x[S.tgt]!==t.q[S.tgt])).slice(0,2);
+ let opts=shuffle([{x:t.a[S.tgt],ok:1},{x:_w2[0][S.tgt]},{x:_w2[1][S.tgt]}]);
+ window._hint=t.a[S.tgt];
+ let soc="";
+ panel.innerHTML=top+'<p class="prompt">'+ui("hear")+'</p>'+bubble("mila",t.q[S.src],S.src,moodFor(t.q),soc)+
+ listenBtn("mila",t.q[S.src],S.src,moodFor(t.q))+'<div class="answers">'+
+ opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.tgt,"warm",i)).join("")+'</div><div id="reply"></div><div id="fb" class="fb"></div></div>';
+ sayPair(soc,t.q[S.src],S.src,"mila",moodFor(t.q),panel.querySelector(".bubble"));
 }else if(t.type==="table"){
  let _objs=t.objs,_oi=0;window._hint=_objs[0].n[S.src];
- let soc=socialFor(0)[S.tgt];
+ let soc="";
  let _renderObj=()=>{let o=_objs[_oi];window._hint=o.n[S.src];
-  panel.innerHTML=top+bubble("mila",o.n[S.tgt],S.tgt,"neugierig",_oi===0?soc:null)+'<p class="prompt">'+ui("tapobj")+" <b>"+esc(o.n[S.src])+"</b> ("+(_oi+1)+" / 3)</p>"+listenBtn("mila",o.n[S.tgt],S.tgt,"neugierig")+'<div id="reply"></div><div id="fb" class="fb"></div></div>'};
+  panel.innerHTML=top+bubble("mila",o.n[S.src],S.src,"neugierig",_oi===0?soc:null)+'<p class="prompt">'+ui("tapobj")+" <b>"+esc(o.n[S.tgt])+"</b> ("+(_oi+1)+" / 3)</p>"+listenBtn("mila",o.n[S.src],S.src,"neugierig")+'<div id="reply"></div><div id="fb" class="fb"></div></div>'};
  _renderObj();
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,_objs[0].n[S.tgt],S.tgt,"mila","neugierig",panel.querySelector(".bubble"))},350);
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,_objs[0].n[S.src],S.src,"mila","neugierig",panel.querySelector(".bubble"))},350);
  setHot(true);hotCb=o=>{if(_solved)return;let target=_objs[_oi];
   if(o.k===target.k){S.lastObj=o.k;save();
-   let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",o.n[S.src],S.src,"begeistert",null);
-   say(o.n[S.src],S.src,"finn","begeistert",null,null,true);_oi++;
+   let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",o.n[S.tgt],S.tgt,"begeistert",null);
+   say(o.n[S.tgt],S.tgt,"finn","begeistert",null,null,true);_oi++;
    if(_oi>=_objs.length){setHot(false);win("",null,1900,true)}
    else{let nxt=_objs[_oi];_renderObj();
-    whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)say(nxt.n[S.tgt],S.tgt,"mila","neugierig",panel.querySelector(".bubble"),null,true)})}
+    whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)say(nxt.n[S.src],S.src,"mila","neugierig",panel.querySelector(".bubble"),null,true)})}
   }else{lose(target.n[S.src],true);
-   say(target.n[S.tgt],S.tgt,"mila","neugierig",null,null,true)}};
+   say(target.n[S.src],S.src,"mila","neugierig",null,null,true)}};
 }else if(t.type==="speak"){
- window._hint=t.a[S.src];
- let soc=socialFor(0)[S.tgt];let socF=socialFor(1)[S.src];
- panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+ui("speak")+'</p>'+bubble("finn",t.a[S.src],S.src,moodFor(t.a),socF)+
- listenBtn("finn",t.a[S.src],S.src,moodFor(t.a))+
+ window._hint=t.a[S.tgt];
+ let soc="";let socF="";
+ panel.innerHTML=top+bubble("mila",t.q[S.src],S.src,moodFor(t.q),soc)+'<p class="prompt">'+ui("speak")+'</p>'+bubble("finn",t.a[S.tgt],S.tgt,moodFor(t.a),socF)+
+ listenBtn("finn",t.a[S.tgt],S.tgt,moodFor(t.a))+
  '<button class="btn main" onclick="mic()">🎤 '+ui("mic")+'</button><button class="btn" onclick="win()">'+ui("nomic")+'</button><div id="fb" class="fb"></div></div>';
- setTimeout(()=>{if(cur===_ci&&task===_ti){sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"));whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)sayPair(socF,t.a[S.src],S.src,"finn",moodFor(t.a),panel.querySelectorAll(".bubble")[1])})}},350);
+ setTimeout(()=>{if(cur===_ci&&task===_ti){sayPair(soc,t.q[S.src],S.src,"mila",moodFor(t.q),panel.querySelector(".bubble"));whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)sayPair(socF,t.a[S.tgt],S.tgt,"finn",moodFor(t.a),panel.querySelectorAll(".bubble")[1])})}},350);
 }}
 function pick(btn){if(_solved||btn.disabled)return;
  let ok=btn.dataset.ok==="1";
  btn.classList.add(ok?"good":"bad");
  if(!ok)btn.disabled=true;
- let soc=socialFor(1)[btn.dataset.lang];
+ let soc="";
  let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",btn.dataset.say,btn.dataset.lang,btn.dataset.mood,soc);
  sayPair(soc,btn.dataset.say,btn.dataset.lang,"finn",btn.dataset.mood,btn);
  if(ok){document.querySelectorAll(".ans").forEach(a=>{a.disabled=true;if(a!==btn)a.classList.add("dim")});
@@ -466,18 +469,18 @@ function clearBuild(){if(_solved)return;built=[];
  trayPlaceholder();let f=$("fb");if(f){f.className="fb";f.innerHTML=""}}
 function checkBuild(){if(_solved)return;
  if(built.length!==window._words.length)return;
- let said=built.map(j=>window._words[j]).join(S.src==="ja"?"":" ");
+ let said=built.map(j=>window._words[j]).join(S.tgt==="ja"?"":" ");
  let ok=built.every((v,i)=>v===i);
- let soc=socialFor(1)[S.src];
- let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",window._hint,S.src,ok?"begeistert":"schuechtern",soc);
- sayPair(soc,window._hint,S.src,"finn",ok?"begeistert":"schuechtern",$("built"));
+ let soc="";
+ let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",window._hint,S.tgt,ok?"begeistert":"schuechtern",soc);
+ sayPair(soc,window._hint,S.tgt,"finn",ok?"begeistert":"schuechtern",$("built"));
  if(ok)win("",$("built"),900,true);
  else{let tray=$("built");if(tray){tray.classList.remove("shake");void tray.offsetWidth;tray.classList.add("shake")}
   lose(window._hint,true)}}
 function mic(){let ph=tasksFor(cur)[task].a;let R=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!R){win();return}let r=new R();r.lang={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"}[S.src];
- r.onresult=e=>{let said=e.results[0][0].transcript.toLowerCase();let want=ph[S.src].toLowerCase().replace(/[.!?¡¿。！？]/g,"");
-  if(said.includes(want.split(" ")[0]))win();else lose(ph[S.src])};
- r.onerror=()=>lose(ph[S.src]);try{r.start()}catch(e){win()}}
+ if(!R){win();return}let r=new R();r.lang={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"}[S.tgt];
+ r.onresult=e=>{let said=e.results[0][0].transcript.toLowerCase();let want=ph[S.tgt].toLowerCase().replace(/[.!?¡¿。！？]/g,"");
+  if(said.includes(want.split(" ")[0]))win();else lose(ph[S.tgt])};
+ r.onerror=()=>lose(ph[S.tgt]);try{r.start()}catch(e){win()}}
 home();
 </script></body></html>
