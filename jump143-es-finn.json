@@ -1,0 +1,1180 @@
+{
+ "version": "1.5",
+ "language": "es",
+ "speaker": "finn",
+ "voice": "avocado_v2:MAI_03",
+ "clips": 292,
+ "duration": 1327.3,
+ "bytes": 10619181,
+ "sha256": "f83f8ccd3c79e8da8f9295dae3a203bb0e8a06cd84f69d155432f473997bb60b",
+ "segments": {
+  "A menudo la opción más cómoda es más barata y rápida, mientras que las consecuencias para el clima solo se ven más tarde. Por eso, las normas claras y las buenas alternativas ayudan más que los simples llamamientos a la conciencia.": [
+   0.5,
+   15.3
+  ],
+  "Al circular no emiten CO2 y son mucho más silenciosos en la ciudad. Siguen siendo problemáticas la fabricación de las baterías y una red eléctrica que debe suministrar suficiente energía limpia en todas partes.": [
+   15.9,
+   30.94
+  ],
+  "Algunas tareas se automatizarán sin duda, sobre todo si siempre se repiten de la misma manera. Al mismo tiempo surgirán nuevas profesiones, porque las personas tendrán que desarrollar, controlar y utilizar bien esa tecnología.": [
+   31.54,
+   46.7
+  ],
+  "Aprendo alemán y matemáticas.": [
+   47.3,
+   50.34
+  ],
+  "Aprendo un idioma.": [
+   50.94,
+   52.74
+  ],
+  "Bailamos juntos.": [
+   53.34,
+   55.1
+  ],
+  "Bebo agua.": [
+   55.7,
+   57.1
+  ],
+  "Cada vez más personas se mudan adonde hay trabajo y buenas conexiones de transporte, pero se construye demasiado poco. Cuando los inversores ven las viviendas solo como una inversión, los precios suben aún más rápido.": [
+   57.7,
+   71.62
+  ],
+  "Caminamos por el bosque.": [
+   72.22,
+   73.94
+  ],
+  "Celebramos esta noche.": [
+   74.54,
+   76.5
+  ],
+  "Cinco más cinco es diez.": [
+   77.1,
+   79.9
+  ],
+  "Claro, te ayudo con gusto.": [
+   80.5,
+   82.42
+  ],
+  "Claro, traigo mi balón.": [
+   83.02,
+   84.9
+  ],
+  "Como pan.": [
+   85.5,
+   86.62
+  ],
+  "Compro la menor cantidad posible de plástico y voy a menudo en bicicleta porque incluso las decisiones pequeñas marcan la diferencia. Además, separo la basura con cuidado.": [
+   87.22,
+   98.22
+  ],
+  "Corre rápido.": [
+   98.82,
+   100.22
+  ],
+  "Cuesta dos euros con cincuenta.": [
+   100.82,
+   103.7
+  ],
+  "Deseo un libro.": [
+   104.3,
+   106.18
+  ],
+  "Duermo en la cama.": [
+   106.78,
+   108.78
+  ],
+  "Durante el sueño el cuerpo se recupera y el cerebro procesa las impresiones del día. Quien duerme demasiado poco de forma permanente se concentra peor y se vuelve más propenso a las enfermedades.": [
+   109.38,
+   122.9
+  ],
+  "El caballo es grande.": [
+   123.5,
+   125.74
+  ],
+  "El cielo es azul.": [
+   126.34,
+   128.18
+  ],
+  "El coche es rojo.": [
+   128.78,
+   130.9
+  ],
+  "El concierto empieza a las ocho.": [
+   131.5,
+   134.42
+  ],
+  "El cuchillo está afilado.": [
+   135.02,
+   137.74
+  ],
+  "El desayuno es a las siete.": [
+   138.34,
+   141.02
+  ],
+  "El dinero ayuda a evitar muchas preocupaciones porque permite vivir con más seguridad y darse algún gusto. Para la verdadera felicidad, sin embargo, son más importantes la salud, el tiempo y las buenas relaciones.": [
+   141.62,
+   156.62
+  ],
+  "El equipo es fuerte.": [
+   157.22,
+   159.54
+  ],
+  "El fin de semana visito a mis amigos.": [
+   160.14,
+   163.14
+  ],
+  "El gato duerme.": [
+   163.74,
+   165.7
+  ],
+  "El jardín es verde.": [
+   166.3,
+   168.3
+  ],
+  "El libro es nuevo.": [
+   168.9,
+   171.54
+  ],
+  "El lunes a las nueve, por favor sé puntual.": [
+   172.14,
+   175.14
+  ],
+  "El perro es rápido.": [
+   175.74,
+   177.74
+  ],
+  "El profesor me ayuda.": [
+   178.34,
+   180.54
+  ],
+  "El regalo es para ti.": [
+   181.14,
+   183.3
+  ],
+  "El río es ancho.": [
+   183.9,
+   185.9
+  ],
+  "El tren lleva retraso.": [
+   186.5,
+   188.74
+  ],
+  "El vestido es bonito.": [
+   189.34,
+   191.26
+  ],
+  "El viento es fuerte.": [
+   191.86,
+   193.86
+  ],
+  "Ella canta muy bien.": [
+   194.46,
+   196.46
+  ],
+  "Ella corre muy rápido.": [
+   197.06,
+   199.38
+  ],
+  "En internet las noticias falsas se difunden muy rápido, y muchas publicaciones son más opinión que información verificada. Por eso, las redacciones serias deben revelar sus fuentes y corregir los errores de forma visible.": [
+   199.98,
+   214.46
+  ],
+  "En invierno hace frío.": [
+   215.06,
+   217.62
+  ],
+  "En principio sí, porque muchas personas ahorran tiempo y pueden concentrarse mejor. Sin embargo, un equipo también necesita encuentros presenciales para no perder la confianza ni las ideas nuevas.": [
+   218.22,
+   231.06
+  ],
+  "Eso es demasiado caro.": [
+   231.66,
+   234.26
+  ],
+  "Espero vivir entonces en otra ciudad y tener un trabajo que realmente me guste. Sin embargo, la familia y la salud son más importantes para mí que el éxito.": [
+   234.86,
+   244.86
+  ],
+  "Esto cuesta diez euros.": [
+   245.46,
+   247.7
+  ],
+  "Estoy bien, gracias. He dormido bien.": [
+   248.3,
+   251.38
+  ],
+  "Estoy bien.": [
+   251.98,
+   253.34
+  ],
+  "Estoy cansado.": [
+   253.94,
+   255.74
+  ],
+  "Estoy feliz.": [
+   256.34,
+   257.78
+  ],
+  "Estoy muy bien, gracias.": [
+   258.38,
+   260.62
+  ],
+  "Estoy orgulloso de ti.": [
+   261.22,
+   263.22
+  ],
+  "Está justo a la vuelta de la esquina, al lado del hotel.": [
+   263.82,
+   267.62
+  ],
+  "Hace sol, pero hace un poco de frío.": [
+   268.22,
+   271.14
+  ],
+  "Hola, estoy bien, gracias.": [
+   271.74,
+   274.06
+  ],
+  "Hola, ¿cómo estás?": [
+   274.66,
+   276.14
+  ],
+  "Hoy aprendo palabras nuevas.": [
+   276.74,
+   279.46
+  ],
+  "Hoy brilla el sol.": [
+   280.06,
+   282.06
+  ],
+  "Hoy hace sol y calor.": [
+   282.66,
+   285.14
+  ],
+  "Juego al fútbol.": [
+   285.74,
+   287.46
+  ],
+  "La ciudad es bonita.": [
+   288.06,
+   290.38
+  ],
+  "La comida está deliciosa.": [
+   290.98,
+   293.78
+  ],
+  "La cuenta, por favor.": [
+   294.38,
+   296.14
+  ],
+  "La familia come junta.": [
+   296.74,
+   299.14
+  ],
+  "La flor es amarilla.": [
+   299.74,
+   302.1
+  ],
+  "La habitación es tranquila.": [
+   302.7,
+   305.5
+  ],
+  "La manzana es roja.": [
+   306.1,
+   308.46
+  ],
+  "La montaña es alta.": [
+   309.06,
+   311.42
+  ],
+  "La olla está en la estufa.": [
+   312.02,
+   314.7
+  ],
+  "La puerta está abierta.": [
+   315.3,
+   317.54
+  ],
+  "La ropa prefiero comprarla en tiendas porque puedo probármela y tocar la tela. Los libros, en cambio, los pido a menudo por internet porque hay más variedad.": [
+   318.14,
+   329.26
+  ],
+  "La tarea está terminada.": [
+   329.86,
+   332.34
+  ],
+  "La taza está llena.": [
+   332.94,
+   335.1
+  ],
+  "Las aplicaciones están diseñadas para que los mensajes nuevos y las pequeñas recompensas retengan constantemente nuestra atención. Quien programa ratos fijos sin pantalla suele notar pronto cuánto se calma su mente.": [
+   335.7,
+   350.66
+  ],
+  "Las flores florecen en el jardín.": [
+   351.26,
+   353.9
+  ],
+  "Llevo una chaqueta azul.": [
+   354.5,
+   356.94
+  ],
+  "Llueve mucho.": [
+   357.54,
+   358.94
+  ],
+  "Lo más difícil es hablar con fluidez porque tengo miedo de cometer errores. Sin embargo, cuando practico regularmente con otras personas, poco a poco se vuelve más fácil.": [
+   359.54,
+   371.46
+  ],
+  "Los autobuses deberían pasar con más frecuencia y también por la noche porque, si no, mucha gente no tiene una alternativa real. También serían importantes unos carriles bici seguros.": [
+   372.06,
+   383.98
+  ],
+  "Los caminos accesibles, los cuidados asequibles y los lugares de encuentro en el barrio ayudan a que nadie se sienta solo. Además, habría que tomar en serio su experiencia en lugar de verlas solo como un coste.": [
+   384.58,
+   397.94
+  ],
+  "Los niños escuchan el idioma todo el día y no tienen miedo de cometer errores. Los adultos, en cambio, tienen poco tiempo, pero aportan experiencia y pueden practicar de forma más específica si perseveran.": [
+   398.54,
+   412.9
+  ],
+  "Los zapatos son nuevos.": [
+   413.5,
+   415.82
+  ],
+  "Me duele el estómago.": [
+   416.42,
+   418.58
+  ],
+  "Me duele la cabeza, voy a descansar un poco.": [
+   419.18,
+   422.98
+  ],
+  "Me duele la cabeza.": [
+   423.58,
+   425.86
+  ],
+  "Me gusta beber agua.": [
+   426.46,
+   428.5
+  ],
+  "Me gusta comer pan con queso y tomar café.": [
+   429.1,
+   432.46
+  ],
+  "Me gusta comer pizza.": [
+   433.06,
+   435.66
+  ],
+  "Me gusta el azul.": [
+   436.26,
+   438.54
+  ],
+  "Me gusta el color verde.": [
+   439.14,
+   441.66
+  ],
+  "Me gusta el contacto con muchas personas diferentes porque así cada día es distinto. Además, aprendo algo nuevo constantemente.": [
+   442.26,
+   451.06
+  ],
+  "Me gusta el queso.": [
+   451.66,
+   453.54
+  ],
+  "Me gusta tocar la guitarra y cantar.": [
+   454.14,
+   457.1
+  ],
+  "Me gustaría viajar a Japón porque me interesan mucho su cultura y su comida. Sobre todo quiero visitar Kioto con tranquilidad.": [
+   457.7,
+   466.46
+  ],
+  "Me llamo Anna.": [
+   467.06,
+   468.5
+  ],
+  "Me llamo Finn.": [
+   469.1,
+   470.86
+  ],
+  "Me llamo {name}.": [
+   471.46,
+   473.34
+  ],
+  "Menos tráfico mejoraría el aire y haría las calles más seguras para los peatones. Pero es imprescindible un transporte público fiable para que también quienes viven fuera puedan llegar bien a la ciudad.": [
+   473.94,
+   487.26
+  ],
+  "Mi afición es escuchar música.": [
+   487.86,
+   490.74
+  ],
+  "Mi animal favorito es el zorro.": [
+   491.34,
+   494.18
+  ],
+  "Mi batería está vacía.": [
+   494.78,
+   497.18
+  ],
+  "Mi casa es pequeña.": [
+   497.78,
+   499.82
+  ],
+  "Mi color favorito es el azul.": [
+   500.42,
+   503.18
+  ],
+  "Mi cumpleaños es en mayo.": [
+   503.78,
+   506.1
+  ],
+  "Mi madre es amable.": [
+   506.7,
+   508.7
+  ],
+  "Mi mano está caliente.": [
+   509.3,
+   511.74
+  ],
+  "Mi padre trabaja hoy.": [
+   512.34,
+   514.5
+  ],
+  "Mis padres viven en un pueblo pequeño cerca de Múnich.": [
+   515.1,
+   519.34
+  ],
+  "Muchas tareas serán más automáticas porque la inteligencia artificial mejora cada vez más. Aun así, el contacto personal seguirá siendo importante, ya que ninguna máquina puede sustituir la confianza.": [
+   519.94,
+   533.46
+  ],
+  "Más tiempo libre podría reducir el estrés y aliviar a las familias sin que el rendimiento disminuya necesariamente. En hospitales o empresas pequeñas, sin embargo, habría que planificar con mucho cuidado para que no queden huecos.": [
+   534.06,
+   549.06
+  ],
+  "Nado en el lago.": [
+   549.66,
+   551.18
+  ],
+  "Necesito leche, huevos y verduras frescas.": [
+   551.78,
+   555.34
+  ],
+  "Necesito más tiempo.": [
+   555.94,
+   558.14
+  ],
+  "Necesito un billete a Berlín.": [
+   558.74,
+   561.5
+  ],
+  "Necesito un billete.": [
+   562.1,
+   564.22
+  ],
+  "Necesito una cita.": [
+   564.82,
+   566.78
+  ],
+  "Necesito una cuchara.": [
+   567.38,
+   569.7
+  ],
+  "No tengas miedo, estoy aquí.": [
+   570.3,
+   572.94
+  ],
+  "No, hoy no llueve.": [
+   573.54,
+   575.58
+  ],
+  "No, mi coche es blanco.": [
+   576.18,
+   578.7
+  ],
+  "No, no estoy cansado. Estoy bien.": [
+   579.3,
+   582.06
+  ],
+  "Normalmente a las siete, luego me ducho.": [
+   582.66,
+   585.58
+  ],
+  "Pago con tarjeta.": [
+   586.18,
+   587.78
+  ],
+  "Para algunos contenidos funciona bien, porque los alumnos pueden trabajar a su propio ritmo. Sin embargo, falta el intercambio directo con los demás, y los niños más pequeños necesitan especialmente esa experiencia compartida.": [
+   588.38,
+   603.02
+  ],
+  "Podría reducir la pobreza y dar a las personas la libertad de realizar también trabajos no remunerados pero importantes. Queda por ver, sin embargo, cómo un Estado puede financiarlo de forma permanente sin descuidar otras tareas.": [
+   603.62,
+   618.78
+  ],
+  "Preferiría vivir en una ciudad grande porque hay más trabajo, cultura y transporte público. Solo me molestaría a veces el ruido.": [
+   619.38,
+   628.54
+  ],
+  "Prefiero aprender en un curso porque puedo hacer preguntas enseguida y me mantengo con más motivación. Uso ejercicios en línea como complemento cuando estoy fuera de casa.": [
+   629.14,
+   640.3
+  ],
+  "Prefiero trabajar desde casa porque me ahorro el desplazamiento y puedo concentrarme mejor. Sin embargo, me gusta ver a mis compañeros en la oficina una vez por semana.": [
+   640.9,
+   651.42
+  ],
+  "Prefiero viajar en tren porque el viaje es más relajante y puedo ver el paisaje. Para distancias muy largas, sin embargo, un vuelo es más práctico.": [
+   652.02,
+   661.94
+  ],
+  "Pueden encargarse del trabajo físico pesado y dar al personal tiempo para conversar. Sin embargo, la cercanía humana y el consuelo no se pueden sustituir, por lo que la tecnología solo debe ser una ayuda.": [
+   662.54,
+   677.14
+  ],
+  "Quiero hablar con la gente y viajar.": [
+   677.74,
+   680.38
+  ],
+  "Quiero hacer deporte tres veces por semana y acostarme más temprano porque a menudo siento cansancio. Los pasos pequeños y regulares son más realistas para mí que un plan grande.": [
+   680.98,
+   693.62
+  ],
+  "Quisiera pedir, por favor.": [
+   694.22,
+   696.18
+  ],
+  "Sería justo, porque el éxito no depende solo de la dirección, sino del trabajo de todos. Además, una participación puede aumentar la motivación y mantener más tiempo a los buenos profesionales en la empresa.": [
+   696.78,
+   709.38
+  ],
+  "Siga todo recto y luego gire a la izquierda en el semáforo.": [
+   709.98,
+   714.46
+  ],
+  "Sigue recto y luego gira a la izquierda.": [
+   715.06,
+   718.22
+  ],
+  "Solo si crecer ya no significa consumir cada vez más materias primas y producir más residuos. Lo decisivo es, por tanto, si los servicios y la economía circular crecen más rápido que el consumo de recursos.": [
+   718.82,
+   732.7
+  ],
+  "Somos siete personas.": [
+   733.3,
+   735.5
+  ],
+  "Son las dos y media.": [
+   736.1,
+   738.42
+  ],
+  "Son las tres.": [
+   739.02,
+   740.66
+  ],
+  "Soy de Alemania.": [
+   741.26,
+   742.9
+  ],
+  "Sí, el año pasado viajé en solitario a Portugal. Al principio sentía nervios, pero conocí a mucha gente amable y gané independencia.": [
+   743.5,
+   753.3
+  ],
+  "Sí, habla más despacio, por favor.": [
+   753.9,
+   756.98
+  ],
+  "Sí, me gusta mucho el pan.": [
+   757.58,
+   759.98
+  ],
+  "Sí, me gustan mucho los perros.": [
+   760.58,
+   763.26
+  ],
+  "Sí, mejor lleva un paraguas.": [
+   763.86,
+   766.7
+  ],
+  "Sí, pero no demasiado picante, si no bebo mucha agua.": [
+   767.3,
+   771.7
+  ],
+  "Sí, por favor. Un café.": [
+   772.3,
+   774.66
+  ],
+  "Sí, porque su producción necesita mucha agua y tierra y perjudica el clima. No hace falta renunciar por completo, pero comer con más conciencia ya ayuda.": [
+   775.26,
+   786.18
+  ],
+  "Sí, porque una mala alimentación genera después costes elevados para el sistema sanitario. Lo decisivo, sin embargo, es que los productos saludables sigan siendo asequibles también para las familias con poco dinero.": [
+   786.78,
+   800.9
+  ],
+  "Sí, quiero hacer un curso de cocina porque en casa siempre preparo los mismos platos. Quizá también conozca allí a gente nueva.": [
+   801.5,
+   810.06
+  ],
+  "Sí, te entiendo bien.": [
+   810.66,
+   812.5
+  ],
+  "Sí, tengo mucha hambre.": [
+   813.1,
+   815.42
+  ],
+  "Sí, tengo un gato.": [
+   816.02,
+   817.82
+  ],
+  "Sí, tengo un perro.": [
+   818.42,
+   820.22
+  ],
+  "Sí, tengo una hermana y un hermano.": [
+   820.82,
+   823.7
+  ],
+  "Sí, tengo una hermana.": [
+   824.3,
+   826.42
+  ],
+  "Sí, un vaso de agua, por favor.": [
+   827.02,
+   829.62
+  ],
+  "Sí, vivo con mis padres.": [
+   830.22,
+   832.38
+  ],
+  "Sí, voy a la escuela todos los días.": [
+   832.98,
+   835.98
+  ],
+  "Te envío una foto.": [
+   836.58,
+   838.54
+  ],
+  "Te llamo.": [
+   839.14,
+   840.06
+  ],
+  "Tengo dos libros.": [
+   840.66,
+   842.58
+  ],
+  "Tengo fiebre.": [
+   843.18,
+   844.5
+  ],
+  "Tengo un hermano.": [
+   845.1,
+   846.66
+  ],
+  "Tengo una pregunta.": [
+   847.26,
+   849.22
+  ],
+  "Tengo una reserva.": [
+   849.82,
+   851.62
+  ],
+  "Tengo veinte años.": [
+   852.22,
+   853.94
+  ],
+  "Toco la guitarra.": [
+   854.54,
+   856.02
+  ],
+  "Todavía no, lo compro en la máquina.": [
+   856.62,
+   859.22
+  ],
+  "Trabajo en la oficina.": [
+   859.82,
+   861.82
+  ],
+  "Trabajo y aprendo un poco cada día.": [
+   862.42,
+   865.38
+  ],
+  "Un poco, necesito dormir.": [
+   865.98,
+   868.66
+  ],
+  "Un precio más alto podría reducir el consumo, porque se harían visibles los costes reales para el medio ambiente y la salud. Al mismo tiempo habría que evitar que los hogares pobres soporten una carga aún mayor.": [
+   869.26,
+   884.1
+  ],
+  "Una prohibición podría proteger a los jóvenes de la presión, el acoso y los contenidos peligrosos. Sin embargo, sería difícil de aplicar, y los jóvenes deben aprender igualmente a usar los medios con espíritu crítico.": [
+   884.7,
+   899.14
+  ],
+  "Una vez olvidé una cita importante porque quería recordarlo todo de memoria. Desde entonces apunto mis citas inmediatamente en un calendario.": [
+   899.74,
+   908.94
+  ],
+  "Veo con los ojos.": [
+   909.54,
+   911.34
+  ],
+  "Veo más desventajas porque muchas personas pasan demasiado tiempo con el móvil y se comparan constantemente. Aun así, son útiles para mantenerse en contacto con los amigos.": [
+   911.94,
+   922.46
+  ],
+  "Veo un pájaro.": [
+   923.06,
+   924.86
+  ],
+  "Viajo en tren.": [
+   925.46,
+   926.94
+  ],
+  "Visito a mis amigos y cocinamos juntos.": [
+   927.54,
+   930.74
+  ],
+  "Vivo en Berlín.": [
+   931.34,
+   933.22
+  ],
+  "Vivo en una ciudad pequeña.": [
+   933.82,
+   936.54
+  ],
+  "Voy a ir a la montaña con unos amigos porque llevamos mucho tiempo queriendo hacer una excursión. Espero que haga buen tiempo.": [
+   937.14,
+   945.5
+  ],
+  "Voy al mar y me quedo allí una semana.": [
+   946.1,
+   949.18
+  ],
+  "¡Feliz cumpleaños!": [
+   949.78,
+   951.78
+  ],
+  "¡Hasta mañana!": [
+   952.38,
+   953.66
+  ],
+  "¡Hemos ganado!": [
+   954.26,
+   955.58
+  ],
+  "¡Que te mejores!": [
+   956.18,
+   957.7
+  ],
+  "¡Sí, hasta mañana!": [
+   958.3,
+   960.06
+  ],
+  "¿A qué hora te levantas por la mañana?": [
+   960.66,
+   963.34
+  ],
+  "¿A qué lugar te gustaría viajar algún día y por qué?": [
+   963.94,
+   967.62
+  ],
+  "¿Adónde vas de vacaciones?": [
+   968.22,
+   970.42
+  ],
+  "¿Crees que deberíamos comer menos carne?": [
+   971.02,
+   974.18
+  ],
+  "¿Crees que el dinero hace más felices a las personas?": [
+   974.78,
+   978.86
+  ],
+  "¿Crees que las redes sociales tienen más ventajas o desventajas?": [
+   979.46,
+   984.3
+  ],
+  "¿Cuál es tu afición?": [
+   984.9,
+   986.86
+  ],
+  "¿Cuál es tu animal favorito?": [
+   987.46,
+   989.94
+  ],
+  "¿Cuál es tu color favorito?": [
+   990.54,
+   992.98
+  ],
+  "¿Cuáles son las mayores ventajas y riesgos de los coches eléctricos?": [
+   993.58,
+   998.58
+  ],
+  "¿Cuándo empieza el curso?": [
+   999.18,
+   1001.7
+  ],
+  "¿Cuándo es tu cumpleaños?": [
+   1002.3,
+   1004.74
+  ],
+  "¿Cuándo sale el tren?": [
+   1005.34,
+   1007.38
+  ],
+  "¿Cuánto cuesta el pan?": [
+   1007.98,
+   1010.22
+  ],
+  "¿Cuánto cuesta esto?": [
+   1010.82,
+   1013.06
+  ],
+  "¿Cuántos años tienes?": [
+   1013.66,
+   1015.98
+  ],
+  "¿Cómo crees que la tecnología cambiará nuestra vida en el futuro?": [
+   1016.58,
+   1021.26
+  ],
+  "¿Cómo estás hoy?": [
+   1021.86,
+   1023.7
+  ],
+  "¿Cómo estás?": [
+   1024.3,
+   1025.38
+  ],
+  "¿Cómo llego al museo?": [
+   1025.98,
+   1028.3
+  ],
+  "¿Cómo puede una sociedad incluir mejor a las personas mayores?": [
+   1028.9,
+   1033.34
+  ],
+  "¿Cómo te llamas?": [
+   1033.94,
+   1035.74
+  ],
+  "¿De dónde eres?": [
+   1036.34,
+   1038.02
+  ],
+  "¿Debería el Estado fomentar más la comida saludable que la no saludable?": [
+   1038.62,
+   1044.34
+  ],
+  "¿Debería recibir cada persona una renta básica incondicional?": [
+   1044.94,
+   1049.82
+  ],
+  "¿Debería ser posible trabajar desde casa en todas las profesiones en las que sea técnicamente viable?": [
+   1050.42,
+   1057.3
+  ],
+  "¿Deberían las ciudades prohibir en gran medida los coches en sus centros?": [
+   1057.9,
+   1062.7
+  ],
+  "¿Deberían las empresas compartir más sus beneficios con los empleados?": [
+   1063.3,
+   1068.18
+  ],
+  "¿Deberían prohibirse las redes sociales a los jóvenes menores de 16 años?": [
+   1068.78,
+   1074.34
+  ],
+  "¿Deberían utilizarse robots en el cuidado de personas enfermas?": [
+   1074.94,
+   1079.26
+  ],
+  "¿Dónde está el hotel?": [
+   1079.86,
+   1082.18
+  ],
+  "¿Dónde está la caja?": [
+   1082.78,
+   1084.98
+  ],
+  "¿Dónde está la estación?": [
+   1085.58,
+   1087.74
+  ],
+  "¿Dónde está la vía tres?": [
+   1088.34,
+   1090.9
+  ],
+  "¿Dónde está mi sombrero?": [
+   1091.5,
+   1093.58
+  ],
+  "¿Dónde te ves dentro de diez años?": [
+   1094.18,
+   1097.02
+  ],
+  "¿Dónde vive tu familia?": [
+   1097.62,
+   1100.02
+  ],
+  "¿Dónde vives?": [
+   1100.62,
+   1102.14
+  ],
+  "¿En vacaciones prefieres viajar en tren o en avión?": [
+   1102.74,
+   1106.26
+  ],
+  "¿Es compatible el crecimiento económico constante con la protección del clima?": [
+   1106.86,
+   1112.02
+  ],
+  "¿Estás bien? Pareces cansado.": [
+   1112.62,
+   1115.38
+  ],
+  "¿Estás cansado?": [
+   1115.98,
+   1117.5
+  ],
+  "¿Has viajado alguna vez en solitario? ¿Cómo fue la experiencia?": [
+   1118.1,
+   1122.7
+  ],
+  "¿Hay wifi?": [
+   1123.3,
+   1124.82
+  ],
+  "¿Juegas al fútbol con nosotros el domingo?": [
+   1125.42,
+   1128.7
+  ],
+  "¿Llueve hoy?": [
+   1129.3,
+   1130.54
+  ],
+  "¿Me entiendes?": [
+   1131.14,
+   1132.5
+  ],
+  "¿Nos vemos mañana?": [
+   1133.1,
+   1134.98
+  ],
+  "¿Por qué a muchas personas les cuesta cambiar sus hábitos por el medio ambiente?": [
+   1135.58,
+   1141.02
+  ],
+  "¿Por qué aprendes este idioma?": [
+   1141.62,
+   1144.18
+  ],
+  "¿Por qué cada vez menos personas confían en las noticias de los medios?": [
+   1144.78,
+   1149.7
+  ],
+  "¿Por qué es tan importante dormir lo suficiente para la salud?": [
+   1150.3,
+   1154.86
+  ],
+  "¿Por qué la vivienda asequible es cada vez más escasa en las grandes ciudades?": [
+   1155.46,
+   1161.62
+  ],
+  "¿Por qué los adultos suelen aprender un idioma extranjero más despacio que los niños?": [
+   1162.22,
+   1167.66
+  ],
+  "¿Por qué muchas personas pasan tanto tiempo con el móvil a pesar de las advertencias?": [
+   1168.26,
+   1174.02
+  ],
+  "¿Preferirías vivir en una ciudad grande o en el campo?": [
+   1174.62,
+   1178.66
+  ],
+  "¿Prefieres aprender por internet o en un curso con otras personas?": [
+   1179.26,
+   1184.18
+  ],
+  "¿Prefieres comprar por internet o en tiendas?": [
+   1184.78,
+   1188.14
+  ],
+  "¿Prefieres trabajar en la oficina o desde casa?": [
+   1188.74,
+   1192.1
+  ],
+  "¿Puede la enseñanza en línea sustituir por completo a las clases en el aula?": [
+   1192.7,
+   1197.86
+  ],
+  "¿Puedes ayudarme?": [
+   1198.46,
+   1200.34
+  ],
+  "¿Puedes contar una situación difícil de la que aprendiste algo?": [
+   1200.94,
+   1205.02
+  ],
+  "¿Puedes oírme?": [
+   1205.62,
+   1207.1
+  ],
+  "¿Quieres beber algo?": [
+   1207.7,
+   1209.62
+  ],
+  "¿Quieres que hable más despacio?": [
+   1210.22,
+   1212.74
+  ],
+  "¿Quieres un café?": [
+   1213.34,
+   1215.06
+  ],
+  "¿Qué aprendes en la escuela?": [
+   1215.66,
+   1218.22
+  ],
+  "¿Qué color te gusta?": [
+   1218.82,
+   1220.86
+  ],
+  "¿Qué compras en el supermercado?": [
+   1221.46,
+   1223.9
+  ],
+  "¿Qué debería mejorar tu ciudad para que la gente use menos el coche?": [
+   1224.5,
+   1229.34
+  ],
+  "¿Qué es lo más difícil para ti al aprender idiomas?": [
+   1229.94,
+   1234.14
+  ],
+  "¿Qué es lo que más te gusta de tu trabajo?": [
+   1234.74,
+   1237.78
+  ],
+  "¿Qué haces el fin de semana?": [
+   1238.38,
+   1240.86
+  ],
+  "¿Qué haces hoy?": [
+   1241.46,
+   1243.18
+  ],
+  "¿Qué haces personalmente para proteger el medio ambiente?": [
+   1243.78,
+   1247.94
+  ],
+  "¿Qué hora es ahora?": [
+   1248.54,
+   1250.38
+  ],
+  "¿Qué planes tienes para el próximo fin de semana?": [
+   1250.98,
+   1254.18
+  ],
+  "¿Qué quieres hacer este año por tu salud?": [
+   1254.78,
+   1258.3
+  ],
+  "¿Qué te gusta beber?": [
+   1258.9,
+   1260.9
+  ],
+  "¿Qué te gusta comer en el desayuno?": [
+   1261.5,
+   1264.46
+  ],
+  "¿Qué te gusta comer?": [
+   1265.06,
+   1266.98
+  ],
+  "¿Qué tiempo hace hoy?": [
+   1267.58,
+   1269.74
+  ],
+  "¿Sustituirá la inteligencia artificial muchos puestos de trabajo en el futuro?": [
+   1270.34,
+   1275.22
+  ],
+  "¿Te gusta el pan?": [
+   1275.82,
+   1277.3
+  ],
+  "¿Te gusta la comida picante?": [
+   1277.9,
+   1280.58
+  ],
+  "¿Te gustan los perros?": [
+   1281.18,
+   1283.18
+  ],
+  "¿Tiene sentido encarecer mucho la carne para proteger el clima?": [
+   1283.78,
+   1288.3
+  ],
+  "¿Tiene sentido una semana laboral de cuatro días para la sociedad en su conjunto?": [
+   1288.9,
+   1294.5
+  ],
+  "¿Tiene una mesa para dos?": [
+   1295.1,
+   1297.58
+  ],
+  "¿Tienes hambre?": [
+   1298.18,
+   1299.38
+  ],
+  "¿Tienes hermanos?": [
+   1299.98,
+   1301.42
+  ],
+  "¿Tienes pensado aprender algo nuevo próximamente?": [
+   1302.02,
+   1305.5
+  ],
+  "¿Tienes sueño?": [
+   1306.1,
+   1307.58
+  ],
+  "¿Tienes una mascota?": [
+   1308.18,
+   1310.14
+  ],
+  "¿Trabajas o vas a la escuela?": [
+   1310.74,
+   1313.02
+  ],
+  "¿Tu coche es rojo?": [
+   1313.62,
+   1315.74
+  ],
+  "¿Va a llover mañana?": [
+   1316.34,
+   1318.3
+  ],
+  "¿Vas a la escuela?": [
+   1318.9,
+   1320.78
+  ],
+  "¿Vives con tu familia?": [
+   1321.38,
+   1323.34
+  ],
+  "¿Ya tienes un billete para el tren?": [
+   1323.94,
+   1326.7
+  ]
+ }
+}
