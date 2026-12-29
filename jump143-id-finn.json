@@ -1,0 +1,1192 @@
+{
+ "version": "1.5",
+ "language": "id",
+ "speaker": "finn",
+ "voice": "avocado_v2:MAI_03",
+ "clips": 295,
+ "duration": 1374.98,
+ "bytes": 11000493,
+ "sha256": "2f320ba201d013320688af2d3f588a303b99389792346be8b20671140082945d",
+ "segments": {
+  "Akankah kecerdasan buatan menggantikan banyak pekerjaan di masa depan?": [
+   0.5,
+   5.26
+  ],
+  "Aku baik-baik saja, terima kasih. Aku tidur nyenyak.": [
+   5.86,
+   10.06
+  ],
+  "Aku bekerja dan belajar sedikit setiap hari.": [
+   10.66,
+   13.86
+  ],
+  "Aku butuh susu, telur, dan sayuran segar.": [
+   14.46,
+   18.5
+  ],
+  "Aku ingin berbicara dengan orang-orang dan bepergian.": [
+   19.1,
+   23.5
+  ],
+  "Aku mengunjungi teman-temanku dan kami memasak bersama.": [
+   24.1,
+   28.22
+  ],
+  "Aku pergi ke pantai dan tinggal di sana selama seminggu.": [
+   28.82,
+   32.98
+  ],
+  "Aku suka bermain gitar dan bernyanyi.": [
+   33.58,
+   36.78
+  ],
+  "Aku suka makan piza.": [
+   37.38,
+   39.98
+  ],
+  "Aku suka makan roti dengan keju dan minum kopi.": [
+   40.58,
+   44.9
+  ],
+  "Aku tinggal di kota kecil.": [
+   45.5,
+   48.3
+  ],
+  "Anak-anak mendengar bahasa itu sepanjang hari dan tidak takut membuat kesalahan. Orang dewasa sebaliknya memiliki sedikit waktu, tetapi membawa pengalaman dan dapat berlatih lebih terarah jika mereka tekun.": [
+   48.9,
+   62.22
+  ],
+  "Angin itu kuat.": [
+   62.82,
+   64.54
+  ],
+  "Anjing itu cepat.": [
+   65.14,
+   67.34
+  ],
+  "Apa hewan favoritmu?": [
+   67.94,
+   69.98
+  ],
+  "Apa hobimu?": [
+   70.58,
+   71.82
+  ],
+  "Apa kabar?": [
+   72.42,
+   73.82
+  ],
+  "Apa kabarmu?": [
+   74.42,
+   75.82
+  ],
+  "Apa keuntungan dan risiko terbesar mobil listrik?": [
+   76.42,
+   80.46
+  ],
+  "Apa rencanamu untuk akhir pekan depan?": [
+   81.06,
+   84.06
+  ],
+  "Apa warna favoritmu?": [
+   84.66,
+   86.62
+  ],
+  "Apa yang harus diperbaiki kotamu agar orang lebih jarang menggunakan mobil?": [
+   87.22,
+   92.74
+  ],
+  "Apa yang ingin kamu lakukan tahun ini untuk kesehatanmu?": [
+   93.34,
+   96.94
+  ],
+  "Apa yang kamu beli di supermarket?": [
+   97.54,
+   100.18
+  ],
+  "Apa yang kamu lakukan di akhir pekan?": [
+   100.78,
+   103.34
+  ],
+  "Apa yang kamu lakukan hari ini?": [
+   103.94,
+   106.3
+  ],
+  "Apa yang kamu lakukan secara pribadi untuk melindungi lingkungan?": [
+   106.9,
+   111.38
+  ],
+  "Apa yang kamu pelajari di sekolah?": [
+   111.98,
+   114.78
+  ],
+  "Apa yang paling kamu sukai dari pekerjaanmu?": [
+   115.38,
+   118.34
+  ],
+  "Apa yang paling sulit bagimu saat belajar bahasa?": [
+   118.94,
+   122.38
+  ],
+  "Apa yang suka kamu makan untuk sarapan?": [
+   122.98,
+   126.22
+  ],
+  "Apakah ada meja untuk dua orang?": [
+   126.82,
+   129.74
+  ],
+  "Apakah ada wifi?": [
+   130.34,
+   132.14
+  ],
+  "Apakah besok akan hujan?": [
+   132.74,
+   135.42
+  ],
+  "Apakah hari ini hujan?": [
+   136.02,
+   138.26
+  ],
+  "Apakah kamu berencana mempelajari sesuatu yang baru dalam waktu dekat?": [
+   138.86,
+   143.54
+  ],
+  "Apakah kamu lapar?": [
+   144.14,
+   146.46
+  ],
+  "Apakah kamu lebih suka bekerja di kantor atau dari rumah?": [
+   147.06,
+   151.62
+  ],
+  "Apakah kamu lebih suka belajar online atau di kursus bersama orang lain?": [
+   152.22,
+   157.42
+  ],
+  "Apakah kamu lebih suka berbelanja online atau di toko?": [
+   158.02,
+   162.14
+  ],
+  "Apakah kamu lebih suka tinggal di kota besar atau di pedesaan?": [
+   162.74,
+   167.46
+  ],
+  "Apakah kamu lelah?": [
+   168.06,
+   169.94
+  ],
+  "Apakah kamu mau kopi?": [
+   170.54,
+   172.82
+  ],
+  "Apakah kamu mau main sepak bola dengan kami hari Minggu?": [
+   173.42,
+   177.34
+  ],
+  "Apakah kamu mengerti aku?": [
+   177.94,
+   180.54
+  ],
+  "Apakah kamu percaya bahwa uang membuat orang lebih bahagia?": [
+   181.14,
+   185.22
+  ],
+  "Apakah kamu pergi ke sekolah?": [
+   185.82,
+   188.38
+  ],
+  "Apakah kamu pernah bepergian sendirian? Bagaimana pengalaman itu?": [
+   188.98,
+   193.42
+  ],
+  "Apakah kamu punya hewan peliharaan?": [
+   194.02,
+   197.02
+  ],
+  "Apakah kamu punya saudara?": [
+   197.62,
+   199.7
+  ],
+  "Apakah kamu sudah punya tiket kereta?": [
+   200.3,
+   203.14
+  ],
+  "Apakah kamu suka anjing?": [
+   203.74,
+   206.06
+  ],
+  "Apakah kamu suka makanan pedas?": [
+   206.66,
+   209.5
+  ],
+  "Apakah kamu suka roti?": [
+   210.1,
+   212.38
+  ],
+  "Apakah kamu tinggal bersama keluargamu?": [
+   212.98,
+   215.94
+  ],
+  "Apakah masuk akal membuat daging jauh lebih mahal untuk melindungi iklim?": [
+   216.54,
+   221.42
+  ],
+  "Apakah minggu kerja empat hari masuk akal bagi masyarakat secara keseluruhan?": [
+   222.02,
+   227.18
+  ],
+  "Apakah mobilmu merah?": [
+   227.78,
+   230.06
+  ],
+  "Apakah pertumbuhan ekonomi yang terus-menerus sejalan dengan perlindungan iklim?": [
+   230.66,
+   235.54
+  ],
+  "Apel itu merah.": [
+   236.14,
+   238.1
+  ],
+  "Aplikasi dirancang agar pesan baru dan hadiah kecil terus-menerus menahan perhatian kita. Orang yang menjadwalkan waktu tetap tanpa layar biasanya segera merasakan pikirannya menjadi jauh lebih tenang.": [
+   238.7,
+   251.78
+  ],
+  "Ayah saya bekerja hari ini.": [
+   252.38,
+   254.7
+  ],
+  "Bagaimana cara ke museum?": [
+   255.3,
+   257.78
+  ],
+  "Bagaimana cuaca hari ini?": [
+   258.38,
+   260.82
+  ],
+  "Bagaimana kabarmu hari ini?": [
+   261.42,
+   263.82
+  ],
+  "Bagaimana masyarakat dapat melibatkan orang lanjut usia dengan lebih baik?": [
+   264.42,
+   269.34
+  ],
+  "Banyak tugas akan menjadi lebih otomatis karena kecerdasan buatan semakin baik. Meski begitu, kontak pribadi tetap penting karena tidak ada mesin yang dapat menggantikan kepercayaan.": [
+   269.94,
+   281.46
+  ],
+  "Baterai saya habis.": [
+   282.06,
+   283.98
+  ],
+  "Beberapa tugas pasti akan diotomatisasi, terutama jika selalu dilakukan dengan cara yang sama. Pada saat yang sama, pekerjaan baru akan muncul karena manusia harus mengembangkan, mengawasi, dan menggunakan teknologi itu dengan bijak.": [
+   284.58,
+   299.54
+  ],
+  "Belum, aku akan membelinya di mesin tiket.": [
+   300.14,
+   303.42
+  ],
+  "Berapa harga roti ini?": [
+   304.02,
+   306.34
+  ],
+  "Berapa harganya?": [
+   306.94,
+   308.62
+  ],
+  "Berapa umurmu?": [
+   309.22,
+   311.22
+  ],
+  "Biasanya jam tujuh, lalu aku mandi.": [
+   311.82,
+   314.9
+  ],
+  "Bisakah kamu membantuku?": [
+   315.5,
+   318.22
+  ],
+  "Bisakah kamu menceritakan situasi sulit yang memberimu pelajaran?": [
+   318.82,
+   323.54
+  ],
+  "Bisakah kamu mendengarku?": [
+   324.14,
+   326.94
+  ],
+  "Bisakah pembelajaran daring menggantikan pembelajaran di kelas sepenuhnya?": [
+   327.54,
+   332.26
+  ],
+  "Buku itu baru.": [
+   332.86,
+   334.78
+  ],
+  "Bunga itu kuning.": [
+   335.38,
+   337.3
+  ],
+  "Bunga-bunga mekar di taman.": [
+   337.9,
+   340.26
+  ],
+  "Bus harus lebih sering beroperasi dan juga pada malam hari karena jika tidak, banyak orang tidak memiliki alternatif nyata. Jalur sepeda yang aman juga penting.": [
+   340.86,
+   350.78
+  ],
+  "Cangkir itu penuh.": [
+   351.38,
+   353.02
+  ],
+  "Cerah, tetapi sedikit dingin.": [
+   353.62,
+   356.66
+  ],
+  "Dengan senang hati, aku akan membawa bolaku.": [
+   357.26,
+   360.62
+  ],
+  "Di akhir pekan aku mengunjungi teman-temanku.": [
+   361.22,
+   364.9
+  ],
+  "Di internet, berita palsu menyebar sangat cepat, dan banyak unggahan lebih merupakan opini daripada informasi yang terverifikasi. Karena itu, redaksi yang serius harus membuka sumber mereka dan mengoreksi kesalahan secara terbuka.": [
+   365.5,
+   380.34
+  ],
+  "Di mana hotelnya?": [
+   380.94,
+   383.18
+  ],
+  "Di mana jalur tiga?": [
+   383.78,
+   385.62
+  ],
+  "Di mana kamu melihat dirimu sepuluh tahun lagi?": [
+   386.22,
+   389.66
+  ],
+  "Di mana kamu tinggal?": [
+   390.26,
+   392.14
+  ],
+  "Di mana kasirnya?": [
+   392.74,
+   394.58
+  ],
+  "Di mana keluargamu tinggal?": [
+   395.18,
+   397.26
+  ],
+  "Di mana stasiun kereta?": [
+   397.86,
+   400.22
+  ],
+  "Di mana stasiunnya?": [
+   400.82,
+   402.7
+  ],
+  "Di mana topi saya?": [
+   403.3,
+   405.78
+  ],
+  "Di musim dingin cuacanya dingin.": [
+   406.38,
+   409.26
+  ],
+  "Dia berlari cepat.": [
+   409.86,
+   411.98
+  ],
+  "Dia berlari sangat cepat.": [
+   412.58,
+   415.38
+  ],
+  "Dia bernyanyi dengan indah.": [
+   415.98,
+   418.66
+  ],
+  "Gaun itu cantik.": [
+   419.26,
+   421.26
+  ],
+  "Gunung itu tinggi.": [
+   421.86,
+   423.7
+  ],
+  "Guru membantu saya.": [
+   424.3,
+   425.94
+  ],
+  "Hadiah ini untukmu.": [
+   426.54,
+   428.78
+  ],
+  "Hal itu dapat mengurangi kemiskinan dan memberi orang kebebasan untuk melakukan pekerjaan yang tidak dibayar tetapi penting. Namun masih belum jelas bagaimana negara dapat membiayainya secara berkelanjutan tanpa mengabaikan tugas lain.": [
+   429.38,
+   444.9
+  ],
+  "Halo, apa kabar?": [
+   445.5,
+   447.46
+  ],
+  "Halo, saya baik-baik saja, terima kasih.": [
+   448.06,
+   451.18
+  ],
+  "Hanya jika pertumbuhan tidak lagi berarti mengonsumsi semakin banyak bahan baku dan menghasilkan lebih banyak sampah. Karena itu yang menentukan adalah apakah layanan dan ekonomi sirkular tumbuh lebih cepat daripada konsumsi sumber daya.": [
+   451.78,
+   466.86
+  ],
+  "Harga yang lebih tinggi dapat mengurangi konsumsi karena biaya sebenarnya bagi lingkungan dan kesehatan menjadi terlihat. Pada saat yang sama, harus dicegah agar rumah tangga miskin tidak semakin terbebani.": [
+   467.46,
+   480.66
+  ],
+  "Harganya dua euro lima puluh sen.": [
+   481.26,
+   484.14
+  ],
+  "Harganya sepuluh euro.": [
+   484.74,
+   486.94
+  ],
+  "Hari Senin jam sembilan, tolong datang tepat waktu.": [
+   487.54,
+   491.66
+  ],
+  "Hari ini aku belajar kata-kata baru.": [
+   492.26,
+   495.38
+  ],
+  "Hari ini cerah dan hangat.": [
+   495.98,
+   498.66
+  ],
+  "Hari ini matahari bersinar.": [
+   499.26,
+   501.86
+  ],
+  "Haruskah kerja dari rumah dimungkinkan untuk semua pekerjaan yang secara teknis bisa melakukannya?": [
+   502.46,
+   508.9
+  ],
+  "Haruskah kota-kota melarang mobil di pusat kota mereka secara luas?": [
+   509.5,
+   514.46
+  ],
+  "Haruskah media sosial dilarang untuk remaja di bawah 16 tahun?": [
+   515.06,
+   519.98
+  ],
+  "Haruskah negara lebih mendorong makanan sehat daripada makanan tidak sehat?": [
+   520.58,
+   525.62
+  ],
+  "Haruskah perusahaan membagikan keuntungan mereka lebih banyak kepada karyawan?": [
+   526.22,
+   531.26
+  ],
+  "Haruskah robot digunakan dalam perawatan orang sakit?": [
+   531.86,
+   535.38
+  ],
+  "Haruskah setiap orang menerima pendapatan dasar tanpa syarat?": [
+   535.98,
+   540.66
+  ],
+  "Hewan favoritku rubah.": [
+   541.26,
+   543.62
+  ],
+  "Hobiku mendengarkan musik.": [
+   544.22,
+   546.54
+  ],
+  "Hujan turun deras.": [
+   547.14,
+   548.86
+  ],
+  "Ibu saya baik.": [
+   549.46,
+   551.14
+  ],
+  "Itu akan adil, karena keberhasilan tidak hanya bergantung pada pimpinan, tetapi juga pada kerja semua orang. Pembagian keuntungan juga dapat meningkatkan motivasi dan membuat tenaga ahli yang baik bertahan lebih lama di perusahaan.": [
+   551.74,
+   566.1
+  ],
+  "Itu terlalu mahal.": [
+   566.7,
+   569.22
+  ],
+  "Jalan lurus, lalu belok kiri di lampu lalu lintas.": [
+   569.82,
+   573.82
+  ],
+  "Jalan lurus, lalu belok kiri.": [
+   574.42,
+   577.3
+  ],
+  "Jalan yang ramah akses, perawatan yang terjangkau, dan tempat berkumpul di lingkungan membantu agar tidak ada yang merasa kesepian. Selain itu, pengalaman mereka harus dihargai, bukan hanya dipandang sebagai beban biaya.": [
+   577.9,
+   592.74
+  ],
+  "Jam berapa kamu bangun pagi?": [
+   593.34,
+   595.98
+  ],
+  "Jam berapa sekarang?": [
+   596.58,
+   598.58
+  ],
+  "Jam setengah tiga.": [
+   599.18,
+   601.02
+  ],
+  "Jangan takut, saya di sini.": [
+   601.62,
+   604.62
+  ],
+  "Kabarku baik, terima kasih.": [
+   605.22,
+   607.38
+  ],
+  "Kamar itu tenang.": [
+   607.98,
+   609.86
+  ],
+  "Kami berjalan di hutan.": [
+   610.46,
+   612.58
+  ],
+  "Kami menang!": [
+   613.18,
+   614.5
+  ],
+  "Kami menari bersama.": [
+   615.1,
+   616.98
+  ],
+  "Kami merayakan malam ini.": [
+   617.58,
+   620.26
+  ],
+  "Kami tujuh orang.": [
+   620.86,
+   622.78
+  ],
+  "Kamu baik-baik saja? Kamu terlihat lelah.": [
+   623.38,
+   626.82
+  ],
+  "Kamu bekerja atau sekolah?": [
+   627.42,
+   630.26
+  ],
+  "Kamu berasal dari mana?": [
+   630.86,
+   633.34
+  ],
+  "Kamu suka makan apa?": [
+   633.94,
+   636.26
+  ],
+  "Kamu suka minum apa?": [
+   636.86,
+   638.9
+  ],
+  "Kapan kereta berangkat?": [
+   639.5,
+   641.9
+  ],
+  "Kapan kursusnya dimulai?": [
+   642.5,
+   644.46
+  ],
+  "Kapan ulang tahunmu?": [
+   645.06,
+   646.66
+  ],
+  "Ke mana kamu ingin bepergian suatu hari nanti dan mengapa?": [
+   647.26,
+   651.74
+  ],
+  "Ke mana kamu pergi saat liburan?": [
+   652.34,
+   655.1
+  ],
+  "Keluarga makan bersama.": [
+   655.7,
+   658.06
+  ],
+  "Kepala saya sakit.": [
+   658.66,
+   660.66
+  ],
+  "Kepalaku sakit, aku akan istirahat sebentar.": [
+   661.26,
+   664.86
+  ],
+  "Kereta terlambat.": [
+   665.46,
+   667.58
+  ],
+  "Konser mulai jam delapan.": [
+   668.18,
+   670.66
+  ],
+  "Kota itu indah.": [
+   671.26,
+   673.3
+  ],
+  "Kucing itu tidur.": [
+   673.9,
+   675.62
+  ],
+  "Kuda itu besar.": [
+   676.22,
+   678.1
+  ],
+  "Lalu lintas yang lebih sedikit akan memperbaiki udara dan membuat jalan lebih aman bagi pejalan kaki. Namun syaratnya adalah transportasi umum yang andal, agar orang dari luar kota juga dapat masuk kota dengan mudah.": [
+   678.7,
+   693.14
+  ],
+  "Langit berwarna biru.": [
+   693.74,
+   696.1
+  ],
+  "Larangan dapat melindungi anak muda dari tekanan, perundungan, dan konten berbahaya. Namun larangan itu sulit diterapkan, dan remaja tetap harus belajar menggunakan media secara kritis.": [
+   696.7,
+   708.58
+  ],
+  "Lebih banyak waktu luang dapat mengurangi stres dan meringankan keluarga tanpa harus menurunkan kinerja. Namun di rumah sakit atau perusahaan kecil, perencanaan harus sangat cermat agar tidak ada celah layanan.": [
+   709.18,
+   722.58
+  ],
+  "Lima tambah lima sama dengan sepuluh.": [
+   723.18,
+   726.22
+  ],
+  "Makanannya lezat.": [
+   726.82,
+   728.9
+  ],
+  "Mau aku bicara lebih pelan?": [
+   729.5,
+   732.38
+  ],
+  "Mau minum sesuatu?": [
+   732.98,
+   735.06
+  ],
+  "Mengapa banyak orang menghabiskan begitu banyak waktu dengan ponsel meskipun ada peringatan?": [
+   735.66,
+   742.14
+  ],
+  "Mengapa banyak orang sulit mengubah kebiasaan mereka demi lingkungan?": [
+   742.74,
+   747.34
+  ],
+  "Mengapa hunian terjangkau semakin langka di kota-kota besar?": [
+   747.94,
+   752.42
+  ],
+  "Mengapa kamu belajar bahasa ini?": [
+   753.02,
+   755.46
+  ],
+  "Mengapa orang dewasa sering belajar bahasa asing lebih lambat daripada anak-anak?": [
+   756.06,
+   761.66
+  ],
+  "Mengapa semakin sedikit orang yang memercayai berita di media?": [
+   762.26,
+   766.5
+  ],
+  "Mengapa tidur yang cukup begitu penting bagi kesehatan?": [
+   767.1,
+   771.46
+  ],
+  "Menurutmu, apakah kita harus makan lebih sedikit daging?": [
+   772.06,
+   776.3
+  ],
+  "Menurutmu, apakah media sosial memiliki lebih banyak keuntungan atau kerugian?": [
+   776.9,
+   782.58
+  ],
+  "Menurutmu, bagaimana teknologi akan mengubah hidup kita di masa depan?": [
+   783.18,
+   788.22
+  ],
+  "Mobil itu merah.": [
+   788.82,
+   790.82
+  ],
+  "Nama saya Anna.": [
+   791.42,
+   793.22
+  ],
+  "Nama saya Finn.": [
+   793.82,
+   795.3
+  ],
+  "Namaku {name}.": [
+   795.9,
+   797.86
+  ],
+  "Orang tuaku tinggal di desa kecil dekat München.": [
+   798.46,
+   801.7
+  ],
+  "Pada dasarnya ya, karena banyak orang dapat menghemat waktu dan bekerja lebih fokus. Namun, sebuah tim juga membutuhkan pertemuan langsung agar kepercayaan dan ide-ide baru tidak hilang.": [
+   802.3,
+   814.5
+  ],
+  "Panci ada di kompor.": [
+   815.1,
+   817.3
+  ],
+  "Perut saya sakit.": [
+   817.9,
+   819.62
+  ],
+  "Pintu itu terbuka.": [
+   820.22,
+   821.9
+  ],
+  "Pisau itu tajam.": [
+   822.5,
+   824.26
+  ],
+  "Robot dapat mengambil alih pekerjaan fisik yang berat dan memberi staf waktu untuk berbincang. Namun kedekatan manusia dan penghiburan tidak dapat digantikan, sehingga teknologi hanya boleh menjadi alat bantu.": [
+   824.86,
+   838.74
+  ],
+  "Rumah saya kecil.": [
+   839.34,
+   841.1
+  ],
+  "Saat digunakan, mobil ini tidak mengeluarkan CO2 dan jauh lebih senyap di kota. Yang tetap bermasalah adalah pembuatan baterai dan jaringan listrik yang harus menyediakan cukup energi bersih di semua tempat.": [
+   841.7,
+   855.58
+  ],
+  "Saat liburan, apakah kamu lebih suka naik kereta atau pesawat?": [
+   856.18,
+   860.9
+  ],
+  "Saat tidur, tubuh memulihkan diri dan otak memproses kesan-kesan sepanjang hari. Orang yang terus-menerus kurang tidur akan lebih sulit berkonsentrasi dan lebih rentan terhadap penyakit.": [
+   861.5,
+   873.9
+  ],
+  "Sampai besok!": [
+   874.5,
+   875.86
+  ],
+  "Sampai jumpa besok?": [
+   876.46,
+   878.5
+  ],
+  "Sarapan jam tujuh.": [
+   879.1,
+   880.82
+  ],
+  "Saya akan pergi ke pegunungan bersama teman-teman karena kami sudah lama ingin mendaki. Semoga cuacanya tetap bagus.": [
+   881.42,
+   889.62
+  ],
+  "Saya bahagia.": [
+   890.22,
+   891.94
+  ],
+  "Saya baik-baik saja.": [
+   892.54,
+   894.54
+  ],
+  "Saya bangga padamu.": [
+   895.14,
+   897.42
+  ],
+  "Saya bayar dengan kartu.": [
+   898.02,
+   900.46
+  ],
+  "Saya bekerja di kantor.": [
+   901.06,
+   903.46
+  ],
+  "Saya belajar bahasa Jerman dan matematika.": [
+   904.06,
+   907.38
+  ],
+  "Saya belajar bahasa.": [
+   907.98,
+   910.38
+  ],
+  "Saya berasal dari Jerman.": [
+   910.98,
+   913.26
+  ],
+  "Saya berenang di danau.": [
+   913.86,
+   915.94
+  ],
+  "Saya berharap saat itu saya tinggal di kota lain dan memiliki pekerjaan yang benar-benar saya sukai. Namun, keluarga dan kesehatan lebih penting bagi saya daripada kesuksesan.": [
+   916.54,
+   928.02
+  ],
+  "Saya bermain gitar.": [
+   928.62,
+   930.62
+  ],
+  "Saya bermain sepak bola.": [
+   931.22,
+   933.18
+  ],
+  "Saya butuh janji temu.": [
+   933.78,
+   936.46
+  ],
+  "Saya butuh lebih banyak waktu.": [
+   937.06,
+   940.02
+  ],
+  "Saya butuh sendok.": [
+   940.62,
+   942.86
+  ],
+  "Saya butuh tiket ke Berlin.": [
+   943.46,
+   946.5
+  ],
+  "Saya butuh tiket.": [
+   947.1,
+   949.14
+  ],
+  "Saya demam.": [
+   949.74,
+   951.26
+  ],
+  "Saya ingin bepergian ke Jepang karena saya sangat tertarik dengan budaya dan makanannya. Terutama, saya ingin mengunjungi Kyoto dengan santai.": [
+   951.86,
+   961.66
+  ],
+  "Saya ingin berolahraga tiga kali seminggu dan tidur lebih awal karena saya sering merasa lelah. Langkah kecil yang teratur lebih realistis bagi saya daripada rencana besar.": [
+   962.26,
+   974.18
+  ],
+  "Saya lebih suka bekerja dari rumah karena saya tidak perlu bepergian dan bisa lebih berkonsentrasi. Namun, saya senang bertemu rekan kerja di kantor seminggu sekali.": [
+   974.78,
+   985.74
+  ],
+  "Saya lebih suka belajar di kursus karena saya bisa langsung bertanya dan tetap lebih termotivasi. Saya juga menggunakan latihan online saat bepergian.": [
+   986.34,
+   996.3
+  ],
+  "Saya lebih suka membeli pakaian di toko karena saya bisa mencobanya dan merasakan bahannya. Sebaliknya, saya sering memesan buku secara online karena pilihannya lebih banyak.": [
+   996.9,
+   1007.9
+  ],
+  "Saya lebih suka naik kereta karena perjalanannya lebih santai dan saya bisa melihat pemandangan. Namun, untuk jarak yang sangat jauh, pesawat lebih praktis.": [
+   1008.5,
+   1019.42
+  ],
+  "Saya lebih suka tinggal di kota besar karena ada lebih banyak pekerjaan, budaya, dan transportasi umum. Hanya kebisingannya yang kadang mengganggu saya.": [
+   1020.02,
+   1030.74
+  ],
+  "Saya lelah.": [
+   1031.34,
+   1033.14
+  ],
+  "Saya makan roti.": [
+   1033.74,
+   1035.66
+  ],
+  "Saya mau pesan, tolong.": [
+   1036.26,
+   1038.94
+  ],
+  "Saya melihat burung.": [
+   1039.54,
+   1041.9
+  ],
+  "Saya melihat dengan mata.": [
+   1042.5,
+   1044.82
+  ],
+  "Saya melihat lebih banyak kerugian karena banyak orang menghabiskan terlalu banyak waktu dengan ponsel dan terus membandingkan diri. Meski begitu, media sosial berguna untuk tetap berhubungan dengan teman.": [
+   1045.42,
+   1058.74
+  ],
+  "Saya memakai jaket biru.": [
+   1059.34,
+   1061.78
+  ],
+  "Saya membeli plastik sesedikit mungkin dan sering bersepeda karena keputusan kecil pun dapat membuat perbedaan. Selain itu, saya memilah sampah dengan cermat.": [
+   1062.38,
+   1073.42
+  ],
+  "Saya meneleponmu.": [
+   1074.02,
+   1075.78
+  ],
+  "Saya menginginkan sebuah buku.": [
+   1076.38,
+   1078.94
+  ],
+  "Saya mengirim foto untukmu.": [
+   1079.54,
+   1081.9
+  ],
+  "Saya minum air.": [
+   1082.5,
+   1084.62
+  ],
+  "Saya naik kereta.": [
+   1085.22,
+   1087.26
+  ],
+  "Saya punya dua buku.": [
+   1087.86,
+   1090.02
+  ],
+  "Saya punya pertanyaan.": [
+   1090.62,
+   1092.86
+  ],
+  "Saya punya reservasi.": [
+   1093.46,
+   1095.54
+  ],
+  "Saya punya saudara laki-laki.": [
+   1096.14,
+   1098.82
+  ],
+  "Saya suka berhubungan dengan banyak orang yang berbeda karena setiap hari jadi terasa berbeda. Selain itu, saya terus belajar hal baru.": [
+   1099.42,
+   1107.66
+  ],
+  "Saya suka keju.": [
+   1108.26,
+   1110.18
+  ],
+  "Saya suka makan pizza.": [
+   1110.78,
+   1113.02
+  ],
+  "Saya suka minum air.": [
+   1113.62,
+   1116.14
+  ],
+  "Saya suka warna biru.": [
+   1116.74,
+   1119.14
+  ],
+  "Saya suka warna hijau.": [
+   1119.74,
+   1122.02
+  ],
+  "Saya tidur di tempat tidur.": [
+   1122.62,
+   1125.34
+  ],
+  "Saya tinggal di Berlin.": [
+   1125.94,
+   1128.3
+  ],
+  "Sedikit, aku perlu tidur.": [
+   1128.9,
+   1131.58
+  ],
+  "Sekarang jam tiga.": [
+   1132.18,
+   1134.34
+  ],
+  "Selamat ulang tahun!": [
+   1134.94,
+   1136.9
+  ],
+  "Semakin banyak orang pindah ke tempat yang memiliki pekerjaan dan akses transportasi yang baik, tetapi pembangunan rumah terlalu sedikit. Jika investor melihat hunian hanya sebagai investasi, harga akan naik lebih cepat lagi.": [
+   1137.5,
+   1152.1
+  ],
+  "Semoga cepat sembuh!": [
+   1152.7,
+   1154.94
+  ],
+  "Sepatu itu baru.": [
+   1155.54,
+   1157.46
+  ],
+  "Sering kali pilihan yang lebih nyaman lebih murah dan lebih cepat, sedangkan dampaknya terhadap iklim baru terlihat kemudian. Karena itu, aturan yang jelas dan alternatif yang baik lebih membantu daripada sekadar imbauan moral.": [
+   1158.06,
+   1172.54
+  ],
+  "Siapa namamu?": [
+   1173.14,
+   1174.98
+  ],
+  "Suatu kali saya lupa janji penting karena saya ingin mengingat semuanya di kepala. Sejak saat itu, saya langsung menulis janji saya di kalender.": [
+   1175.58,
+   1184.86
+  ],
+  "Sungai itu lebar.": [
+   1185.46,
+   1187.54
+  ],
+  "Tagihannya, tolong.": [
+   1188.14,
+   1189.9
+  ],
+  "Taman itu hijau.": [
+   1190.5,
+   1192.34
+  ],
+  "Tangan saya hangat.": [
+   1192.94,
+   1194.74
+  ],
+  "Tentu, aku senang membantumu.": [
+   1195.34,
+   1197.7
+  ],
+  "Tepat di tikungan, di sebelah hotel.": [
+   1198.3,
+   1201.02
+  ],
+  "Tidak, hari ini tidak hujan.": [
+   1201.62,
+   1204.14
+  ],
+  "Tidak, mobil saya putih.": [
+   1204.74,
+   1207.26
+  ],
+  "Tidak, saya tidak lelah. Saya segar.": [
+   1207.86,
+   1211.18
+  ],
+  "Tim itu kuat.": [
+   1211.78,
+   1213.62
+  ],
+  "Tugas itu selesai.": [
+   1214.22,
+   1216.1
+  ],
+  "Uang membantu mengatasi banyak kekhawatiran karena kita bisa hidup lebih aman dan memanjakan diri sesekali. Namun, untuk kebahagiaan sejati, kesehatan, waktu, dan hubungan yang baik lebih penting.": [
+   1216.7,
+   1230.02
+  ],
+  "Ulang tahunku di bulan Mei.": [
+   1230.62,
+   1233.26
+  ],
+  "Umur saya dua puluh tahun.": [
+   1233.86,
+   1236.22
+  ],
+  "Untuk beberapa materi cara ini bekerja dengan baik karena peserta didik dapat belajar sesuai kecepatan mereka sendiri. Namun interaksi langsung dengan orang lain hilang, dan anak-anak yang lebih kecil justru membutuhkan pengalaman bersama itu.": [
+   1236.82,
+   1251.86
+  ],
+  "Warna apa yang kamu suka?": [
+   1252.46,
+   1254.46
+  ],
+  "Warna favoritku biru.": [
+   1255.06,
+   1257.54
+  ],
+  "Ya, aku mengerti kamu dengan baik.": [
+   1258.14,
+   1261.02
+  ],
+  "Ya, aku punya satu saudara perempuan dan satu saudara laki-laki.": [
+   1261.62,
+   1266.46
+  ],
+  "Ya, aku punya satu saudara perempuan.": [
+   1267.06,
+   1270.02
+  ],
+  "Ya, aku punya seekor anjing.": [
+   1270.62,
+   1273.22
+  ],
+  "Ya, aku sangat lapar.": [
+   1273.82,
+   1276.54
+  ],
+  "Ya, boleh. Satu kopi, tolong.": [
+   1277.14,
+   1279.86
+  ],
+  "Ya, karena pola makan yang buruk nantinya menimbulkan biaya tinggi bagi sistem kesehatan. Namun yang terpenting adalah produk sehat tetap terjangkau bagi keluarga berpenghasilan rendah.": [
+   1280.46,
+   1291.74
+  ],
+  "Ya, karena produksinya membutuhkan banyak air dan lahan serta merusak iklim. Kita tidak harus berhenti sepenuhnya, tetapi makan dengan lebih sadar sudah membantu.": [
+   1292.34,
+   1302.22
+  ],
+  "Ya, lebih baik bawa payung.": [
+   1302.82,
+   1305.46
+  ],
+  "Ya, sampai besok!": [
+   1306.06,
+   1308.02
+  ],
+  "Ya, saya ingin mengikuti kursus memasak karena di rumah saya selalu memasak hidangan yang sama. Mungkin saya juga akan bertemu orang baru di sana.": [
+   1308.62,
+   1318.34
+  ],
+  "Ya, saya pergi ke sekolah setiap hari.": [
+   1318.94,
+   1322.1
+  ],
+  "Ya, saya punya satu saudara perempuan dan satu saudara laki-laki.": [
+   1322.7,
+   1327.34
+  ],
+  "Ya, saya punya seekor kucing.": [
+   1327.94,
+   1330.46
+  ],
+  "Ya, saya sangat suka anjing.": [
+   1331.06,
+   1333.78
+  ],
+  "Ya, saya sangat suka roti.": [
+   1334.38,
+   1337.18
+  ],
+  "Ya, saya tinggal bersama orang tua saya.": [
+   1337.78,
+   1340.94
+  ],
+  "Ya, segelas air, tolong.": [
+   1341.54,
+   1343.98
+  ],
+  "Ya, tahun lalu saya bepergian sendirian ke Portugal. Awalnya saya gugup, tetapi saya bertemu banyak orang baik dan menjadi lebih mandiri.": [
+   1344.58,
+   1353.18
+  ],
+  "Ya, tetapi tidak terlalu pedas, kalau tidak aku minum banyak air.": [
+   1353.78,
+   1358.46
+  ],
+  "Ya, tolong bicara lebih pelan.": [
+   1359.06,
+   1362.1
+  ],
+  "Yang paling sulit adalah berbicara dengan lancar karena saya takut membuat kesalahan. Namun, ketika saya berlatih secara teratur dengan orang lain, lama-kelamaan menjadi lebih mudah.": [
+   1362.7,
+   1374.38
+  ]
+ }
+}
