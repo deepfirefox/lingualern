@@ -130,8 +130,8 @@ button{touch-action:manipulation}
 <script>
 "use strict";
 const LANGS={de:"Deutsch",en:"English",es:"Español",id:"Bahasa Indonesia",ja:"日本語",fr:"Français",it:"Italiano"};
-const UI={de:{start:"Kapitel wählen",hearts:"Herzfunken",listen:"Anhören",next:"Weiter",check:"Prüfen",clear:"Zurücksetzen",right:"",wrong:"Fast! Ein lustiges Missverständnis – versuch es noch einmal.",hint:"Tipp",speak:"Sprich den Satz nach",mic:"Mit Mikrofon sprechen",nomic:"Ohne Mikrofon weiter",tapobj:"Tippe den Gegenstand im Bild an:",build:"Baue den Satz in der richtigen Reihenfolge:",choose:"Was sagt Finn am besten?",hear:"Mila sagt etwas. Was meint sie?",detective:"Finn sagt etwas Falsches. Korrigiere ihn!",done:"Kapitel geschafft!",album:"Erinnerungsstück",back:"Zu den Kapiteln",ispeak:"Ich spreche",ilearn:"Ich lerne",locked:"Erst das Kapitel davor schaffen"},
-en:{start:"Choose a chapter",hearts:"Heart sparks",listen:"Listen",next:"Next",check:"Check",clear:"Reset",right:"",wrong:"Almost! A funny misunderstanding – try again.",hint:"Hint",speak:"Repeat the sentence",mic:"Speak with microphone",nomic:"Continue without microphone",tapobj:"Tap the object in the picture:",build:"Build the sentence in the right order:",choose:"What should Finn say?",hear:"Mila says something. What does she mean?",detective:"Finn says something wrong. Correct him!",done:"Chapter complete!",album:"Keepsake",back:"Back to chapters",ispeak:"I speak",ilearn:"I learn",locked:"Finish the previous chapter first"}};
+const UI={de:{start:"Kapitel wählen",hearts:"Herzfunken",listen:"Anhören",next:"Weiter",check:"Prüfen",clear:"Zurücksetzen",right:"",wrong:"Fast! Ein lustiges Missverständnis – versuch es noch einmal.",hint:"Tipp",speak:"Sprich den Satz nach",mic:"Mit Mikrofon sprechen",nomic:"Ohne Mikrofon weiter",tapobj:"Tippe nacheinander drei verschiedene Sachen im Bild an:",build:"Baue Finns Antwort in der richtigen Reihenfolge:",choose:"Mila fragt dich. Was antwortet Finn?",hear:"Mila sagt etwas. Was antwortet Finn?",detective:"Mila fragt dich. Was antwortet Finn?",done:"Kapitel geschafft!",album:"Erinnerungsstück",back:"Zu den Kapiteln",ispeak:"Ich spreche",ilearn:"Ich lerne",locked:"Erst das Kapitel davor schaffen"},
+en:{start:"Choose a chapter",hearts:"Heart sparks",listen:"Listen",next:"Next",check:"Check",clear:"Reset",right:"",wrong:"Almost! A funny misunderstanding – try again.",hint:"Hint",speak:"Repeat the sentence",mic:"Speak with microphone",nomic:"Continue without microphone",tapobj:"Tap three different things in the picture, one after another:",build:"Build Finn's answer in the right order:",choose:"Mila asks you. What does Finn answer?",hear:"Mila says something. What does Finn answer?",detective:"Mila asks you. What does Finn answer?",done:"Chapter complete!",album:"Keepsake",back:"Back to chapters",ispeak:"I speak",ilearn:"I learn",locked:"Finish the previous chapter first"}};
 function ui(k){return (UI[S.src]||UI.en)[k]||UI.en[k]||k}
 const CH=[
 {t:{de:"Ankommen",en:"Arriving",es:"Llegada",id:"Kedatangan",ja:"到着",fr:"Arrivée",it:"Arrivo"},p:[
@@ -191,13 +191,13 @@ const OBJ=[
 {k:"cake",x:50,y:79,w:16,h:9,n:{de:"das Gebäck",en:"the pastry",es:"el pastel",id:"kue",ja:"お菓子",fr:"la pâtisserie",it:"il dolce"}},
 {k:"flower",x:49,y:59,w:10,h:11,n:{de:"die Blumen",en:"the flowers",es:"las flores",id:"bunga",ja:"花",fr:"les fleurs",it:"i fiori"}},
 {k:"napkin",x:64,y:77,w:11,h:7,n:{de:"die Serviette",en:"the napkin",es:"la servilleta",id:"serbet",ja:"ナプキン",fr:"la serviette",it:"il tovagliolo"}}];
-let S={src:"de",tgt:"en",hearts:0,stars:{},unlocked:1,lastScen:{}};
-try{let _c=JSON.parse(localStorage.getItem("cafe-preview")||"{}");if(typeof _c.hearts==="number")S.hearts=_c.hearts;if(_c.stars)S.stars=_c.stars;if(_c.unlocked)S.unlocked=_c.unlocked;if(_c.lastScen)S.lastScen=_c.lastScen}catch(e){}
+let S={src:"de",tgt:"en",hearts:0,stars:{},unlocked:1,lastScen:{},lastObj:""};
+try{let _c=JSON.parse(localStorage.getItem("cafe-preview")||"{}");if(typeof _c.hearts==="number")S.hearts=_c.hearts;if(_c.stars)S.stars=_c.stars;if(_c.unlocked)S.unlocked=_c.unlocked;if(_c.lastScen)S.lastScen=_c.lastScen;if(_c.lastObj)S.lastObj=_c.lastObj}catch(e){}
 try{let _p=JSON.parse(localStorage.getItem("lingualern-v1")||"{}");if(LANGS[_p.src])S.src=_p.src;if(LANGS[_p.tgt])S.tgt=_p.tgt}catch(e){}
 if(S.src===S.tgt)S.tgt=S.src==="de"?"en":"de";
 let cur=null,task=0,errors=0,streak=0,built=[],hotCb=null,_solved=false,_busy=false;
 const $=id=>document.getElementById(id),panel=$("panel");
-function save(){try{localStorage.setItem("cafe-preview",JSON.stringify({hearts:S.hearts,stars:S.stars,unlocked:S.unlocked,lastScen:S.lastScen}))}catch(e){}}
+function save(){try{localStorage.setItem("cafe-preview",JSON.stringify({hearts:S.hearts,stars:S.stars,unlocked:S.unlocked,lastScen:S.lastScen,lastObj:S.lastObj}))}catch(e){}}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
@@ -232,7 +232,7 @@ function cafeCtx(){if(!_blingCtx){let AC=window.AudioContext||window.webkitAudio
 function cafeBuffer(lang,who){
  let key=lang+"-"+who;
  if(!_cafeBuffers[key]){
-  let url=(location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+"cafe138-"+key+".mp3?v=cafe-1.0";
+  let url=(location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+"cafe138-"+key+".mp3?v=cafe-1.2";
   _cafeBuffers[key]=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}).then(ab=>cafeCtx().decodeAudioData(ab));
  }
  return _cafeBuffers[key];
@@ -315,7 +315,7 @@ function bar(){$("bar").innerHTML=["Lernen","Üben","Springen"].map(x=>'<div><di
 let _bgMusic=null,_bgAmb=null;
 function bgPref(){try{return JSON.parse(localStorage.getItem("cafe-bg")||'{"music":1,"amb":1}')}catch(e){return{music:1,amb:1}}}
 function bgSave(p){try{localStorage.setItem("cafe-bg",JSON.stringify(p))}catch(e){}}
-function bgUrl(f){return (location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+f+"?v=cafe-1.0"}
+function bgUrl(f){return (location.protocol==="file:"?"https://deepfirefox.github.io/lingualern/":"")+f+"?v=cafe-1.2"}
 function bgStart(){
  let p=bgPref();
  if(p.music){if(!_bgMusic){_bgMusic=new Audio(bgUrl("cafe137-musik.mp3"));_bgMusic.loop=true;_bgMusic.volume=0.16;_bgMusic.preload="auto"}
@@ -334,10 +334,12 @@ function home(){bgStart();clearTimeout(_autoTimer);_winToken++;stopSpeech();cur=
 panel.innerHTML='<h1>Das Café der tausend Worte</h1><p class="sub">Finn &amp; Mila · Abenddämmerung</p>'+
 '<div class="card"><div class="row"><span class="pill">♥ '+ui("hearts")+": "+S.hearts+'</span></div><h2>'+ui("start")+'</h2><div class="chap">'+
 CH.map((c,i)=>'<button '+(i+1>S.unlocked?"disabled":"")+' onclick="startChap('+i+')"><b>'+(i+1)+". "+esc(c.t[S.src]||c.t.en)+'</b><br><span class="stars">'+("★".repeat(S.stars[i]||0)+"☆".repeat(3-(S.stars[i]||0)))+'</span>'+(i+1>S.unlocked?"<br>"+ui("locked"):"")+"</button>").join("")+
-'</div>'+bgHTML()+'<p class="sub" style="margin-top:10px">'+(S.src==="de"?"Mila spricht von selbst mit dir. Jede Kategorie hat vier verschiedene Szenarien. Wenn du eine Antwort auswählst, liest Finn sie dir vor und darf ausreden, bevor es weitergeht.":"Mila speaks to you by herself. Every category has four different scenarios. When you choose an answer, Finn reads it aloud and finishes speaking before it continues.")+'</p></div>'}
+'</div>'+bgHTML()+'<p class="sub" style="margin-top:10px">'+(S.src==="de"?"Mila spricht immer die Sprache, die du lernen möchtest. Finn antwortet immer in deiner Sprache. Jede Kategorie hat vier verschiedene Szenarien.":"Mila always speaks the language you want to learn. Finn always answers in your language. Every category has four different scenarios.")+'</p></div>'}
+function tableObjs(ci){let start=(ci+curScen*2)%OBJ.length;let seq=[0,1,2,3,4,5].map(i=>OBJ[(start+i)%OBJ.length]);
+ if(seq[0].k===S.lastObj)seq=seq.slice(1).concat(seq[0]);return seq.slice(0,3)}
 function tasksFor(ci){let p=scenPhrases(ci);return[
-{type:"choose",ph:p[0]},{type:"build",ph:p[1]},{type:"hear",ph:p[2]},
-{type:"table",obj:OBJ[(ci+curScen)%OBJ.length]},{type:ci%2?"tone":"detective",ph:p[3]},{type:"speak",ph:p[curScen%4]}]}
+{type:"choose",q:p[0],a:p[1]},{type:"build",q:p[2],a:p[3]},{type:"hear",q:p[0],a:p[1]},
+{type:"table",objs:tableObjs(ci)},{type:"detective",q:p[2],a:p[3]},{type:"speak",q:p[2],a:p[3]}]}
 function startChap(i){clearTimeout(_autoTimer);_winToken++;stopSpeech();cur=i;task=0;errors=0;streak=0;
  let last=S.lastScen[i];let opts=[0,1,2,3].filter(x=>x!==last);curScen=opts[Math.floor(Math.random()*opts.length)];
  S.lastScen[i]=curScen;save();show()}
@@ -353,53 +355,61 @@ function lose(hint,queueGentle){errors++;streak=0;fb(false,errors>=2?ui("hint")+
 function next(){clearTimeout(_autoTimer);_winToken++;task++;if(task>=6)return finish();show()}
 function finish(){let st=errors===0?3:errors<=2?2:1;S.stars[cur]=Math.max(S.stars[cur]||0,st);S.unlocked=Math.max(S.unlocked,Math.min(8,cur+2));save();setHot(false);
 panel.innerHTML='<div class="card">'+head()+'<h2>'+ui("done")+'</h2><p class="stars" style="font-size:34px">'+("★".repeat(st)+"☆".repeat(3-st))+'</p><p>'+ui("album")+": "+esc(CH[cur].t[S.src]||CH[cur].t.en)+" · ♥ "+S.hearts+'</p><button class="btn main" onclick="home()">'+ui("back")+"</button></div>"}
-function show(){setHot(false);built=[];_solved=false;_busy=false;let _ci=cur,_ti=task;let t=tasksFor(cur)[task],ph=t.ph;
+function show(){setHot(false);built=[];_solved=false;_busy=false;let _ci=cur,_ti=task;let t=tasksFor(cur)[task],ph=t.a||t.q;
 let top='<div class="card">'+head();
 if(t.type==="choose"||t.type==="detective"||t.type==="tone"){
- let _pi=scenPhrases(cur).indexOf(ph); 
- let wrong=scenPhrases(cur)[(_pi+1)%4][S.tgt];
-  let wrong2=scenPhrases(cur)[(_pi+2)%4][S.tgt];
- let opts=shuffle([{x:ph[S.tgt],ok:1},{x:wrong},{x:wrong2}]);
- let prompt=t.type==="choose"?ui("choose"):ui("detective");
- if(t.type==="tone")prompt=ui("choose");
- let soc=socialFor(0)[S.src];
- panel.innerHTML=top+bubble("mila",ph[S.src],S.src,moodFor(ph),soc)+'<p class="prompt">'+prompt+'</p><div class="answers">'+
- opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.tgt,moodFor(ph),i)).join("")+'</div><div id="reply"></div>'+
- listenBtn("finn",ph[S.tgt],S.tgt,moodFor(ph))+'<div id="fb" class="fb"></div></div>';
- window._hint=ph[S.tgt];
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,ph[S.src],S.src,"mila",moodFor(ph),panel.querySelector(".bubble"))},350);
+ let _all=[];CH.forEach((c,ci2)=>{for(let sc=0;sc<4;sc++){let pp=sc===0?c.p:SCEN[ci2][sc-1];_all.push(pp[1],pp[3])}});
+ let _wrongs=shuffle(_all.filter(x=>x[S.src]!==t.a[S.src]&&x[S.src]!==t.q[S.src])).slice(0,2);
+ let opts=shuffle([{x:t.a[S.src],ok:1},{x:_wrongs[0][S.src]},{x:_wrongs[1][S.src]}]);
+ let prompt=ui("choose");
+ let soc=socialFor(0)[S.tgt];
+ panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+prompt+'</p><div class="answers">'+
+ opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.src,moodFor(t.a),i)).join("")+'</div><div id="reply"></div>'+
+ listenBtn("mila",t.q[S.tgt],S.tgt,moodFor(t.q))+'<div id="fb" class="fb"></div></div>';
+ window._hint=t.a[S.src];
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
 }else if(t.type==="build"){
- let words=S.tgt==="ja"?ph.ja.replace(/[。！？]/g,"").match(/.{1,3}/g):ph[S.tgt].replace(/[.!?¡¿]/g,"").split(" ");
- window._words=words;window._hint=ph[S.tgt];
+ let words=S.src==="ja"?t.a.ja.replace(/[。！？]/g,"").match(/.{1,3}/g):t.a[S.src].replace(/[.!?¡¿]/g,"").split(" ");
+ window._words=words;window._hint=t.a[S.src];
  window._mood=moodFor(ph);
- let soc=socialFor(0)[S.src];
- panel.innerHTML=top+bubble("mila",ph[S.src],S.src,moodFor(ph),soc)+'<p class="prompt">'+ui("build")+'</p><div class="built" id="built"><span class="ph" id="builtPh">'+(S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …")+'</span></div><div id="words">'+
+ let soc=socialFor(0)[S.tgt];
+ panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+ui("build")+'</p><div class="built" id="built"><span class="ph" id="builtPh">'+(S.src==="de"?"Dein Satz entsteht hier …":"Your sentence grows here …")+'</span></div><div id="words">'+
  shuffle(words.map((w,i)=>[w,i])).map((a,i)=>'<button class="word v'+((task+i)%4)+'" id="w'+a[1]+'" style="transform:rotate('+((i%3)-1)*1.6+'deg)" onclick="addWord('+a[1]+',this)">'+esc(a[0])+"</button>").join("")+'</div>'+
  '<button class="btn" onclick="clearBuild()">'+ui("clear")+'</button><div id="reply"></div><div id="fb" class="fb"></div></div>';
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,ph[S.src],S.src,"mila",moodFor(ph),panel.querySelector(".bubble"))},350);
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"))},350);
 }else if(t.type==="hear"){
- let opts=shuffle([ph,scenPhrases(cur)[(scenPhrases(cur).indexOf(ph)+1)%4],scenPhrases(cur)[(scenPhrases(cur).indexOf(ph)+2)%4]]);
- window._hint=ph[S.src];
+ let _all2=[];CH.forEach((c,ci2)=>{for(let sc=0;sc<4;sc++){let pp=sc===0?c.p:SCEN[ci2][sc-1];_all2.push(pp[1],pp[3])}});
+ let _w2=shuffle(_all2.filter(x=>x[S.src]!==t.a[S.src]&&x[S.src]!==t.q[S.src])).slice(0,2);
+ let opts=shuffle([{x:t.a[S.src],ok:1},{x:_w2[0][S.src]},{x:_w2[1][S.src]}]);
+ window._hint=t.a[S.src];
  let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+'<p class="prompt">'+ui("hear")+'</p>'+bubble("mila",ph[S.tgt],S.tgt,moodFor(ph),soc)+
- listenBtn("mila",ph[S.tgt],S.tgt,moodFor(ph))+'<div class="answers">'+
- opts.map((o,i)=>ansBtn(o[S.src],o===ph,"finn",S.src,"warm",i)).join("")+'</div><div id="reply"></div><div id="fb" class="fb"></div></div>';
- sayPair(soc,ph[S.tgt],S.tgt,"mila",moodFor(ph),panel.querySelector(".bubble"));
+ panel.innerHTML=top+'<p class="prompt">'+ui("hear")+'</p>'+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+
+ listenBtn("mila",t.q[S.tgt],S.tgt,moodFor(t.q))+'<div class="answers">'+
+ opts.map((o,i)=>ansBtn(o.x,o.ok,"finn",S.src,"warm",i)).join("")+'</div><div id="reply"></div><div id="fb" class="fb"></div></div>';
+ sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"));
 }else if(t.type==="table"){
- window._hint=t.obj.n[S.tgt];
+ let _objs=t.objs,_oi=0;window._hint=_objs[0].n[S.src];
  let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+bubble("mila",t.obj.n[S.tgt],S.tgt,"neugierig",soc)+'<p class="prompt">'+ui("tapobj")+" <b>"+esc(t.obj.n[S.src])+'</b></p>'+listenBtn("mila",t.obj.n[S.tgt],S.tgt,"neugierig")+'<div id="fb" class="fb"></div></div>';
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,t.obj.n[S.tgt],S.tgt,"mila","neugierig",panel.querySelector(".bubble"))},350);
- setHot(true);hotCb=o=>{if(_solved)return;
-  say(o.n[S.tgt],S.tgt,"mila",o.k===t.obj.k?"begeistert":"neugierig",null,null,true);
-  if(o.k===t.obj.k){setHot(false);win("",null,1900,true)}else lose(t.obj.n[S.tgt],true)};
+ let _renderObj=()=>{let o=_objs[_oi];window._hint=o.n[S.src];
+  panel.innerHTML=top+bubble("mila",o.n[S.tgt],S.tgt,"neugierig",_oi===0?soc:null)+'<p class="prompt">'+ui("tapobj")+" <b>"+esc(o.n[S.src])+"</b> ("+(_oi+1)+" / 3)</p>"+listenBtn("mila",o.n[S.tgt],S.tgt,"neugierig")+'<div id="reply"></div><div id="fb" class="fb"></div></div>'};
+ _renderObj();
+ setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,_objs[0].n[S.tgt],S.tgt,"mila","neugierig",panel.querySelector(".bubble"))},350);
+ setHot(true);hotCb=o=>{if(_solved)return;let target=_objs[_oi];
+  if(o.k===target.k){S.lastObj=o.k;save();
+   let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",o.n[S.src],S.src,"begeistert",null);
+   say(o.n[S.src],S.src,"finn","begeistert",null,null,true);_oi++;
+   if(_oi>=_objs.length){setHot(false);win("",null,1900,true)}
+   else{let nxt=_objs[_oi];_renderObj();
+    whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)say(nxt.n[S.tgt],S.tgt,"mila","neugierig",panel.querySelector(".bubble"),null,true)})}
+  }else{lose(target.n[S.src],true);
+   say(target.n[S.tgt],S.tgt,"mila","neugierig",null,null,true)}};
 }else if(t.type==="speak"){
- window._hint=ph[S.tgt];
- let soc=socialFor(0)[S.tgt];
- panel.innerHTML=top+'<p class="prompt">'+ui("speak")+'</p>'+bubble("finn",ph[S.tgt],S.tgt,moodFor(ph),soc)+
- listenBtn("finn",ph[S.tgt],S.tgt,moodFor(ph))+
+ window._hint=t.a[S.src];
+ let soc=socialFor(0)[S.tgt];let socF=socialFor(1)[S.src];
+ panel.innerHTML=top+bubble("mila",t.q[S.tgt],S.tgt,moodFor(t.q),soc)+'<p class="prompt">'+ui("speak")+'</p>'+bubble("finn",t.a[S.src],S.src,moodFor(t.a),socF)+
+ listenBtn("finn",t.a[S.src],S.src,moodFor(t.a))+
  '<button class="btn main" onclick="mic()">🎤 '+ui("mic")+'</button><button class="btn" onclick="win()">'+ui("nomic")+'</button><div id="fb" class="fb"></div></div>';
- setTimeout(()=>{if(cur===_ci&&task===_ti)sayPair(soc,ph[S.tgt],S.tgt,"finn",moodFor(ph),panel.querySelector(".bubble"))},350);
+ setTimeout(()=>{if(cur===_ci&&task===_ti){sayPair(soc,t.q[S.tgt],S.tgt,"mila",moodFor(t.q),panel.querySelector(".bubble"));whenSpeechDone(()=>{if(cur===_ci&&task===_ti&&!_solved)sayPair(socF,t.a[S.src],S.src,"finn",moodFor(t.a),panel.querySelectorAll(".bubble")[1])})}},350);
 }}
 function pick(btn){if(_solved||btn.disabled)return;
  let ok=btn.dataset.ok==="1";
@@ -456,18 +466,18 @@ function clearBuild(){if(_solved)return;built=[];
  trayPlaceholder();let f=$("fb");if(f){f.className="fb";f.innerHTML=""}}
 function checkBuild(){if(_solved)return;
  if(built.length!==window._words.length)return;
- let said=built.map(j=>window._words[j]).join(S.tgt==="ja"?"":" ");
+ let said=built.map(j=>window._words[j]).join(S.src==="ja"?"":" ");
  let ok=built.every((v,i)=>v===i);
- let soc=socialFor(1)[S.tgt];
- let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",window._hint,S.tgt,ok?"begeistert":"schuechtern",soc);
- sayPair(soc,window._hint,S.tgt,"finn",ok?"begeistert":"schuechtern",$("built"));
+ let soc=socialFor(1)[S.src];
+ let repEl=$("reply");if(repEl)repEl.innerHTML=bubble("finn",window._hint,S.src,ok?"begeistert":"schuechtern",soc);
+ sayPair(soc,window._hint,S.src,"finn",ok?"begeistert":"schuechtern",$("built"));
  if(ok)win("",$("built"),900,true);
  else{let tray=$("built");if(tray){tray.classList.remove("shake");void tray.offsetWidth;tray.classList.add("shake")}
   lose(window._hint,true)}}
-function mic(){let ph=tasksFor(cur)[task].ph;let R=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!R){win();return}let r=new R();r.lang={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"}[S.tgt];
- r.onresult=e=>{let said=e.results[0][0].transcript.toLowerCase();let want=ph[S.tgt].toLowerCase().replace(/[.!?¡¿。！？]/g,"");
-  if(said.includes(want.split(" ")[0]))win();else lose(ph[S.tgt])};
- r.onerror=()=>lose(ph[S.tgt]);try{r.start()}catch(e){win()}}
+function mic(){let ph=tasksFor(cur)[task].a;let R=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!R){win();return}let r=new R();r.lang={de:"de-DE",en:"en-GB",es:"es-ES",id:"id-ID",ja:"ja-JP",fr:"fr-FR",it:"it-IT"}[S.src];
+ r.onresult=e=>{let said=e.results[0][0].transcript.toLowerCase();let want=ph[S.src].toLowerCase().replace(/[.!?¡¿。！？]/g,"");
+  if(said.includes(want.split(" ")[0]))win();else lose(ph[S.src])};
+ r.onerror=()=>lose(ph[S.src]);try{r.start()}catch(e){win()}}
 home();
 </script></body></html>
